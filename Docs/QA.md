@@ -118,7 +118,7 @@
 | 数据引用检查 | 2026-12-25 通过：0 个错误，提交 e6e43fcc | 未验证 | 未验证 |
 | 授权检查 | 2026-12-25 通过：6200 个二进制文件，提交 e6e43fcc | 未验证 | 未验证 |
 
-Windows 和 Linux 由 `.github/workflows/core.yml` 运行；仓库还没有推送到 GitHub，所以一次都没有跑过。
+Windows 和 Linux 由 `.github/workflows/core.yml` 运行，2026-12-25 推送到 GitHub 后第一次跑。Linux（GCC 13）现在能编译，但还没有全部通过：在本机的 Docker 里 622 项测试有一批失败，已看过的两项是和 Mac 上录下的数值逐位比较（`test_ai_replay`、`test_combat_things`），还有几项因为那次没有挂上房间文件而中断，要以 GitHub 上的结果为准。Windows（MSVC）的编译错误已改，改后的结果还没有看到。这些都只涉及规则代码的测试，不能说明 Windows 版游戏能不能运行。
 
 ### 第三章的模拟：程序说得出什么，什么只有人说得出（2026-12-24，规则和数据是提交 c53bec2 的）
 
