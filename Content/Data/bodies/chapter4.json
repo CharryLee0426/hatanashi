@@ -1,0 +1,42 @@
+{
+  "props": {
+    "SM_RoomRedBanner_A": "SM_BannerPole_A",
+    "SM_RoomRedNobori_A": "SM_BannerPole_A"
+  },
+  "styles": [
+    {"id": "naginata", "strike": "monk_drop"},
+    {"id": "drum", "strike": "drum_stick"},
+    {"id": "higaki", "strike": "higaki_cut_1"}
+  ],
+  "bodies": [
+    {"id": "monk", "style": "naginata", "mesh": "SK_monk"},
+    {"id": "drummer", "names": ["鼓手"], "style": "drum", "mesh": "SK_drummer", "clips": {"move_drummer_beat": "drum_beat", "move_drummer_signal": "drum_signal", "move_drummer_stick": "drum_stick"}},
+    {"id": "higaki", "names": ["绯垣"], "style": "higaki", "mesh": "SK_higaki", "states": {"last_words": "higaki_give", "speaks": "higaki_says", "squats": "hub_squat_still", "at_pole": "higaki_pole", "at_pole_talk": "higaki_pole_talk", "gives_it": "higaki_pole_gives", "gone": "higaki_pole_gone"}, "carries": [{"mesh": "SM_Saihai_A", "bone": "pelvis", "at": [0.16, 0.13, 0.98], "turn": [60, 20, 0], "givenOn": "line_ch4_higaki_defeat_06"}]},
+    {"id": "higaki_in_tent", "style": "hub", "pose": "stand", "mesh": "SK_higaki", "insteadOf": "higaki", "inRooms": ["room_ch4_name_tent"]},
+    {"id": "higaki_by_fire", "style": "hub", "pose": "squat", "mesh": "SK_higaki", "insteadOf": "higaki", "inRooms": ["room_ch4_night_meeting"], "states": {"up": "hub_stand"}, "carries": [{"mesh": "SM_Katana_A", "at": [0.1, -0.62, 0.06], "turn": [0, 12, 0]}, {"mesh": "SM_BannerRolled_A", "at": [0.3, 0.0, 0.5], "turn": [0, 90, 0], "cloth": "/Game/Hata/Maps/Kit/Materials/MI_Room_RedBanner_RedNames.MI_Room_RedBanner_RedNames"}]},
+    {"id": "ally_toothless", "style": "spear", "mesh": "SK_ally_toothless", "states": {"ally_falls": "spear_death_front"}},
+    {"id": "ally_yahei", "style": "spear", "mesh": "SK_ally_yahei", "states": {"ally_falls": "spear_death_front"}},
+    {"id": "ally_saburota", "style": "bundle", "mesh": "SK_ally_saburota", "clips": {"move_ally_shield": "bundle_jab"}, "states": {"ally_shield": "bundle_plant", "ally_falls": "bundle_death_front"}},
+    {"id": "red_wall", "style": "wall", "mesh": "SK_red_wall", "wear": ["SM_RedHat_A", "SM_WhiteCord_A"], "insteadOf": "spear_wall", "inRooms": ["room_ch4_marching_camp", "room_ch4_red_ridge", "room_ch4_name_tent", "room_ch4_horse_fence", "room_ch4_dyke", "room_ch4_red_camp", "room_ch4_red_guard", "room_ch4_flag_field"], "states": {"stands_by": "soldier_stand", "tends": "hub_kneel", "binds": "hub_stand_talk", "gives": "talk_banner"}},
+    {"id": "red_swarmer", "names": ["赤甲兵"], "first": {"room_ch4_name_tent": "red_ladle"}, "unless": "flag_ch4_red_names", "style": "katana", "mesh": "SK_red_swarmer", "wear": ["SM_RedHat_A", "SM_WhiteCord_A"], "insteadOf": "ashigaru_swarmer", "inRooms": ["room_ch4_marching_camp", "room_ch4_red_ridge", "room_ch4_name_tent", "room_ch4_horse_fence", "room_ch4_dyke", "room_ch4_red_camp", "room_ch4_red_guard", "room_ch4_flag_field"], "states": {"stands_by": "soldier_stand", "tends": "hub_kneel", "binds": "hub_stand_talk", "gives": "talk_banner"}},
+    {"id": "red_ladle", "style": "katana", "mesh": "SK_red_ladle", "wear": ["SM_RedHat_A", "SM_WhiteCord_A"], "states": {"stands_by": "soldier_stand", "tends": "hub_kneel", "binds": "hub_stand_talk", "gives": "talk_banner"}},
+    {"id": "embroiderer", "style": "crowd", "pose": "embroider", "mesh": "SK_embroiderer"},
+    {"id": "embroiderer_b", "style": "crowd", "pose": "embroider", "mesh": "SK_embroiderer_b"},
+    {"id": "embroiderer_old", "names": ["绣旗的女人"], "style": "hub", "pose": "embroider", "mesh": "SK_embroiderer_old"},
+    {"id": "embroiderer_c", "style": "crowd", "pose": "embroider", "mesh": "SK_embroiderer_c"},
+    {"id": "red_sitter", "style": "crowd", "pose": "squat", "mesh": "SK_red_sitter"},
+    {"id": "red_sitter_b", "style": "crowd", "pose": "squat", "mesh": "SK_red_sitter_b"},
+    {"id": "ferry_folk", "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_folk_b", "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk_b", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_folk_c", "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk_c", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_saburota", "names": ["三郎太"], "style": "crowd", "pose": "stand", "mesh": "SK_ally_saburota", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_matsukichi", "names": ["松吉"], "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_genkichi", "names": ["源吉"], "style": "crowd", "pose": "stand", "mesh": "SK_ally_genkichi", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_sahei", "names": ["佐平"], "style": "crowd", "pose": "stand", "mesh": "SK_ally_sahei", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_shogo", "names": ["小吾"], "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk_b", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "ferry_tomekichi", "names": ["留吉"], "style": "crowd", "pose": "stand", "mesh": "SK_ferry_folk_c", "states": {"board": "board_boat", "aboard": "hub_squat_still"}},
+    {"id": "toothless_in_camp", "style": "hub", "pose": "bowl_held", "mesh": "SK_ally_toothless", "insteadOf": "toothless", "inRooms": ["room_ch4_marching_camp"]},
+    {"id": "toothless_at_post", "style": "hub", "pose": "stake_last", "mesh": "SK_ally_toothless", "insteadOf": "toothless", "inRooms": ["room_ch4_ferry"], "states": {"gone": "stake_gone"}, "carries": [{"mesh": "SM_AshigaruSpear_A", "at": [0.3, 0.0, 0.42], "turn": [0, 84, 0]}]},
+    {"id": "lean_at_post", "style": "spear", "mesh": "SK_ally_yahei", "insteadOf": "lean_soldier", "inRooms": ["room_ch4_ferry"], "states": {"gone": "spear_death_front"}}
+  ]
+}

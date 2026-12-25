@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Games",
+  "Description": "Hatanashi: a third-person action roguelike set in a fictional land inspired by Japan's Sengoku period.",
+  "Modules": [
+    { "Name": "HataCore", "Type": "Runtime", "LoadingPhase": "PreDefault" },
+    { "Name": "Hatanashi", "Type": "Runtime", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "EnhancedInput", "Enabled": true },
+    { "Name": "NNERuntimeORT", "Enabled": false },
+    { "Name": "NNEDenoiser", "Enabled": false },
+    { "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": ["Editor"] },
+    { "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": ["Editor"] }
+  ],
+  "TargetPlatforms": ["Mac", "Windows"]
+}

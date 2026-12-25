@@ -1,0 +1,434 @@
+{
+ "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/<class>?application_version=5.8, read on 2026-12-21",
+ "note": "Only the names that Tools/Editor uses. A non-empty value is the class of an object that the member holds. Those that only people_assets.py uses were read from the module inside 5.8.4 on 2026-12-22.",
+ "classes": {
+  "AssetImportTask": {
+   "automated": "",
+   "destination_name": "",
+   "destination_path": "",
+   "filename": "",
+   "imported_object_paths": "",
+   "replace_existing": "",
+   "save": ""
+  },
+  "AssetTools": {
+   "create_asset": "",
+   "import_asset_tasks": ""
+  },
+  "AssetToolsHelpers": {
+   "get_asset_tools": ""
+  },
+  "BlendMode": {
+   "BLEND_ALPHA_COMPOSITE": "",
+   "BLEND_MASKED": "",
+   "BLEND_OPAQUE": ""
+  },
+  "BodySetup": {
+   "agg_geom": ""
+  },
+  "Box": {
+   "max": "",
+   "min": ""
+  },
+  "BoxSphereBounds": {
+   "box_extent": "",
+   "origin": ""
+  },
+  "ComponentMobility": {
+   "MOVABLE": ""
+  },
+  "CustomInput": {
+   "input_name": ""
+  },
+  "CustomMaterialOutputType": {
+   "CMOT_FLOAT1": "",
+   "CMOT_FLOAT2": "",
+   "CMOT_FLOAT3": ""
+  },
+  "DataAssetFactory": {
+   "data_asset_class": ""
+  },
+  "DirectionalLight": {
+   "light_component": "DirectionalLightComponent"
+  },
+  "DirectionalLightComponent": {
+   "atmosphere_sun_light": "",
+   "set_mobility": ""
+  },
+  "EditorActorSubsystem": {
+   "spawn_actor_from_class": ""
+  },
+  "EditorAssetLibrary": {
+   "delete_asset": "",
+   "does_asset_exist": "",
+   "get_metadata_tag": "",
+   "load_asset": "",
+   "save_directory": "",
+   "set_metadata_tag": ""
+  },
+  "EditorLoadingAndSavingUtils": {
+   "load_map": "",
+   "new_blank_map": "",
+   "save_map": ""
+  },
+  "ExponentialHeightFog": {},
+  "ImportAssetParameters": {
+   "is_automated": "",
+   "override_pipelines": "",
+   "replace_existing": ""
+  },
+  "InterchangeAssetImportData": {
+   "set_pipelines": ""
+  },
+  "InterchangeBaseNodeContainer": {
+   "get_node": "",
+   "get_nodes": ""
+  },
+  "InterchangeCombineSkeletalMeshesBehavior": {
+   "BY_SKELETON": ""
+  },
+  "InterchangeCombineStaticMeshesBehavior": {
+   "ALL": ""
+  },
+  "InterchangeForceMeshType": {
+   "IFMT_NONE": "",
+   "IFMT_STATIC_MESH": ""
+  },
+  "InterchangeGenericAnimationPipeline": {
+   "import_animations": ""
+  },
+  "InterchangeGenericAssetsPipeline": {
+   "animation_pipeline": "InterchangeGenericAnimationPipeline",
+   "asset_type_sub_folders": "",
+   "common_meshes_properties": "InterchangeGenericCommonMeshesProperties",
+   "common_skeletal_meshes_and_animations_properties": "InterchangeGenericCommonSkeletalMeshesAndAnimationsProperties",
+   "material_pipeline": "InterchangeGenericMaterialPipeline",
+   "mesh_pipeline": "InterchangeGenericMeshPipeline",
+   "scene_name_sub_folder": "",
+   "use_source_name_for_asset": ""
+  },
+  "InterchangeGenericCommonMeshesProperties": {
+   "bake_meshes": "",
+   "force_all_mesh_as_type": "",
+   "import_lods": "",
+   "recompute_normals": "",
+   "vertex_color_import_option": ""
+  },
+  "InterchangeGenericCommonSkeletalMeshesAndAnimationsProperties": {
+   "skeleton": ""
+  },
+  "InterchangeGenericMaterialPipeline": {
+   "create_new_materials": "",
+   "import_materials": "",
+   "reuse_existing_materials": "",
+   "search_location": "",
+   "texture_pipeline": "InterchangeGenericTexturePipeline"
+  },
+  "InterchangeGenericMeshPipeline": {
+   "build_nanite": "",
+   "collision": "",
+   "combine_skeletal_meshes_behavior": "",
+   "combine_static_meshes_behavior": "",
+   "create_physics_asset": "",
+   "fallback_collision_type": "",
+   "import_collision_according_to_mesh_name": "",
+   "import_skeletal_meshes": "",
+   "import_static_meshes": "",
+   "one_convex_hull_per_ucx": ""
+  },
+  "InterchangeGenericTexturePipeline": {
+   "import_textures": ""
+  },
+  "InterchangeManager": {
+   "can_translate_source_data": "",
+   "create_source_data": "",
+   "get_interchange_manager_scripted": "",
+   "import_asset": ""
+  },
+  "InterchangeMaterialSearchLocation": {
+   "ALL_ASSETS": ""
+  },
+  "InterchangeMeshCollision": {
+   "NONE": ""
+  },
+  "InterchangeSceneNode": {
+   "get_display_label": "",
+   "set_display_label": ""
+  },
+  "InterchangeVertexColorImportOption": {
+   "IVCIO_REPLACE": ""
+  },
+  "KAggregateGeom": {
+   "convex_elems": ""
+  },
+  "LinearColor": {},
+  "LocalPositionOrigin": {
+   "INSTANCE": ""
+  },
+  "Material": {
+   "blend_mode": "",
+   "max_world_position_offset_displacement": "",
+   "opacity_mask_clip_value": "",
+   "shading_model": "",
+   "subsurface_profile": "",
+   "translucency_lighting_mode": "",
+   "two_sided": "",
+   "use_material_attributes": ""
+  },
+  "MaterialEditingLibrary": {
+   "clear_all_material_instance_parameters": "",
+   "connect_material_expressions": "",
+   "connect_material_property": "",
+   "create_material_expression": "",
+   "get_material_instance_scalar_parameter_value": "",
+   "recompile_material": "",
+   "set_base_material_usage": "",
+   "set_material_instance_parent": "",
+   "set_material_instance_scalar_parameter_value": "",
+   "set_material_instance_texture_parameter_value": "",
+   "set_material_instance_vector_parameter_value": "",
+   "update_material_instance": ""
+  },
+  "MaterialExpressionAdd": {},
+  "MaterialExpressionCameraPositionWS": {},
+  "MaterialExpressionCollectionParameter": {
+   "collection": "",
+   "parameter_name": ""
+  },
+  "MaterialExpressionComponentMask": {
+   "a": "",
+   "b": "",
+   "g": "",
+   "r": ""
+  },
+  "MaterialExpressionConstant": {
+   "r": ""
+  },
+  "MaterialExpressionCustom": {
+   "code": "",
+   "description": "",
+   "inputs": "",
+   "output_type": ""
+  },
+  "MaterialExpressionEyeAdaptationInverse": {},
+  "MaterialExpressionLocalPosition": {
+   "included_offsets": "",
+   "local_origin": ""
+  },
+  "MaterialExpressionMakeMaterialAttributes": {},
+  "MaterialExpressionScalarParameter": {
+   "default_value": "",
+   "parameter_name": "",
+   "primitive_data_index": "",
+   "use_custom_primitive_data": ""
+  },
+  "MaterialExpressionTextureCoordinate": {
+   "coordinate_index": ""
+  },
+  "MaterialExpressionTextureSampleParameter2D": {
+   "parameter_name": "",
+   "sampler_type": "",
+   "texture": ""
+  },
+  "MaterialExpressionTime": {},
+  "MaterialExpressionTransform": {
+   "transform_source_type": "",
+   "transform_type": ""
+  },
+  "MaterialExpressionTruncateLWC": {},
+  "MaterialExpressionVectorParameter": {
+   "default_value": "",
+   "parameter_name": "",
+   "primitive_data_index": "",
+   "use_custom_primitive_data": ""
+  },
+  "MaterialExpressionVertexColor": {},
+  "MaterialExpressionWorldPosition": {
+   "world_position_shader_offset": ""
+  },
+  "MaterialFactoryNew": {},
+  "MaterialInstanceBasePropertyOverrides": {
+   "blend_mode": "",
+   "override_blend_mode": "",
+   "override_shading_model": "",
+   "override_two_sided": "",
+   "shading_model": "",
+   "two_sided": ""
+  },
+  "MaterialInstanceConstant": {
+   "base_property_overrides": ""
+  },
+  "MaterialInstanceConstantFactoryNew": {},
+  "MaterialProperty": {
+   "MP_AMBIENT_OCCLUSION": "",
+   "MP_ANISOTROPY": "",
+   "MP_BASE_COLOR": "",
+   "MP_EMISSIVE_COLOR": "",
+   "MP_MATERIAL_ATTRIBUTES": "",
+   "MP_METALLIC": "",
+   "MP_NORMAL": "",
+   "MP_OPACITY": "",
+   "MP_OPACITY_MASK": "",
+   "MP_ROUGHNESS": "",
+   "MP_SUBSURFACE_COLOR": ""
+  },
+  "MaterialSamplerType": {
+   "SAMPLERTYPE_COLOR": "",
+   "SAMPLERTYPE_MASKS": "",
+   "SAMPLERTYPE_NORMAL": ""
+  },
+  "MaterialShadingModel": {
+   "MSM_CLOTH": "",
+   "MSM_HAIR": "",
+   "MSM_SUBSURFACE_PROFILE": "",
+   "MSM_TWO_SIDED_FOLIAGE": ""
+  },
+  "MaterialUsage": {
+   "MATUSAGE_NANITE": "",
+   "MATUSAGE_SKELETAL_MESH": ""
+  },
+  "MaterialVectorCoordTransform": {
+   "TRANSFORM_WORLD": ""
+  },
+  "MaterialVectorCoordTransformSource": {
+   "TRANSFORMSOURCE_LOCAL": ""
+  },
+  "MeshNaniteSettings": {
+   "enabled": "",
+   "fallback_percent_triangles": "",
+   "fallback_target": "",
+   "shape_preservation": "",
+   "target_minimum_residency_in_kb": ""
+  },
+  "NaniteFallbackTarget": {
+   "PERCENT_TRIANGLES": ""
+  },
+  "NaniteShapePreservation": {
+   "PRESERVE_AREA": ""
+  },
+  "PerPlatformFloat": {
+   "default": ""
+  },
+  "PlayerStart": {},
+  "PositionIncludedOffsets": {
+   "EXCLUDE_OFFSETS": ""
+  },
+  "Rotator": {},
+  "SkeletalMesh": {
+   "asset_import_data": "InterchangeAssetImportData",
+   "get_imported_bounds": "",
+   "lod_settings": "",
+   "materials": "",
+   "nanite_settings": "MeshNaniteSettings",
+   "skeleton": "Skeleton"
+  },
+  "SkeletalMeshEditorSubsystem": {
+   "get_lod_count": "",
+   "get_lod_material_slot": "",
+   "get_num_sections": "",
+   "get_num_verts": "",
+   "set_section_cast_shadow": ""
+  },
+  "SkeletalMeshLODGroupSettings": {
+   "lod_hysteresis": "",
+   "reduction_settings": "SkeletalMeshOptimizationSettings",
+   "screen_size": ""
+  },
+  "SkeletalMeshLODSettings": {
+   "lod_groups": ""
+  },
+  "SkeletalMeshOptimizationSettings": {
+   "num_of_triangles_percentage": "",
+   "num_of_vert_percentage": ""
+  },
+  "Skeleton": {},
+  "SkeletonModifier": {
+   "get_all_bone_names": "",
+   "get_bone_transform": "",
+   "set_skeletal_mesh": ""
+  },
+  "SkyAtmosphere": {},
+  "SkyLight": {
+   "light_component": "SkyLightComponent"
+  },
+  "SkyLightComponent": {
+   "real_time_capture": "",
+   "set_mobility": ""
+  },
+  "SoundWave": {
+   "looping": ""
+  },
+  "StaticMaterial": {
+   "material_interface": ""
+  },
+  "StaticMesh": {
+   "asset_import_data": "InterchangeAssetImportData",
+   "body_setup": "",
+   "get_bounding_box": "",
+   "get_num_lods": "",
+   "get_num_triangles": "",
+   "nanite_settings": "MeshNaniteSettings",
+   "static_materials": ""
+  },
+  "StaticMeshActor": {
+   "set_actor_label": "",
+   "set_actor_scale3d": "",
+   "static_mesh_component": "StaticMeshComponent"
+  },
+  "StaticMeshComponent": {
+   "set_static_mesh": ""
+  },
+  "SubsurfaceProfile": {
+   "settings": "SubsurfaceProfileStruct"
+  },
+  "SubsurfaceProfileFactory": {},
+  "SubsurfaceProfileStruct": {
+   "enable_burley": "",
+   "enable_mean_free_path": "",
+   "extinction_scale": "",
+   "ior": "",
+   "lobe_mix": "",
+   "mean_free_path_color": "",
+   "mean_free_path_distance": "",
+   "normal_scale": "",
+   "roughness0": "",
+   "roughness1": "",
+   "scattering_distribution": "",
+   "surface_albedo": "",
+   "tint": "",
+   "transmission_tint_color": "",
+   "world_unit_scale": ""
+  },
+  "SystemLibrary": {
+   "execute_console_command": ""
+  },
+  "Texture2D": {
+   "alpha_coverage_thresholds": "",
+   "compression_settings": "",
+   "do_scale_mips_for_alpha_coverage": "",
+   "flip_green_channel": "",
+   "lod_group": "",
+   "srgb": ""
+  },
+  "TextureCompressionSettings": {
+   "TC_DEFAULT": "",
+   "TC_MASKS": "",
+   "TC_NORMALMAP": ""
+  },
+  "TextureGroup": {
+   "TEXTUREGROUP_WORLD": "",
+   "TEXTUREGROUP_WORLD_NORMAL_MAP": ""
+  },
+  "Transform": {
+   "scale3d": ""
+  },
+  "TranslucencyLightingMode": {
+   "TLM_SURFACE_PER_PIXEL_LIGHTING": ""
+  },
+  "Vector": {},
+  "Vector4": {},
+  "WorldPositionIncludedOffsets": {
+   "WPT_CAMERA_RELATIVE": ""
+  }
+ }
+}

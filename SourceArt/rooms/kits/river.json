@@ -1,0 +1,159 @@
+{
+ "SM_RoomRiverBoard_A": {
+  "pivot": "centre on the ground, 1.06 m along X, nothing solid",
+  "posts": [],
+  "triangles": [
+   364
+  ],
+  "size_m": [
+   1.06,
+   0.21,
+   0.033
+  ],
+  "min_m": [
+   -0.53,
+   -0.107,
+   -0.003
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_WoodDark"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverBoards_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   1032
+  ],
+  "size_m": [
+   1.95,
+   0.798,
+   0.067
+  ],
+  "min_m": [
+   -0.975,
+   -0.359,
+   -0.002
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverBoat_A": {
+  "pivot": "pivot and frame of SM_FerryBoat_A: put it where the boat is",
+  "posts": [],
+  "triangles": [
+   11480
+  ],
+  "size_m": [
+   6.373,
+   1.597,
+   0.938
+  ],
+  "min_m": [
+   -3.253,
+   -0.815,
+   0.154
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_WoodDark",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverBoat_B": {
+  "pivot": "as A, in chapter 5: whole but for one board",
+  "posts": [],
+  "triangles": [
+   12136
+  ],
+  "size_m": [
+   6.373,
+   1.566,
+   0.938
+  ],
+  "min_m": [
+   -3.253,
+   -0.783,
+   0.153
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_WoodDark",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverBowl_A": {
+  "pivot": "centre of its foot",
+  "posts": [],
+  "triangles": [
+   1196
+  ],
+  "size_m": [
+   0.124,
+   0.125,
+   0.064
+  ],
+  "min_m": [
+   -0.062,
+   -0.062,
+   0.0
+  ],
+  "materials": [
+   "MI_RedBowl",
+   "MI_RedGruel",
+   "MI_RedSod"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverChopsticks_A": {
+  "pivot": "the grip of the hand, the thin ends at +Z and a little at +X",
+  "posts": [],
+  "triangles": [
+   88
+  ],
+  "size_m": [
+   0.099,
+   0.023,
+   0.205
+  ],
+  "min_m": [
+   -0.034,
+   -0.012,
+   -0.067
+  ],
+  "materials": [
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRiverSleepMat_A": {
+  "pivot": "on the ground under the hips of the man who lies in it, his head at +X; nothing solid",
+  "posts": [],
+  "triangles": [
+   4336
+  ],
+  "size_m": [
+   1.25,
+   0.957,
+   0.36
+  ],
+  "min_m": [
+   -0.717,
+   -0.386,
+   -0.006
+  ],
+  "materials": [
+   "MI_ThatchCut",
+   "MI_Rope",
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ }
+}

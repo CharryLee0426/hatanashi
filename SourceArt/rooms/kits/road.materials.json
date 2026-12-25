@@ -1,0 +1,8 @@
+{
+ "MI_RoomMoon": {"from": "MI_Linen", "tint": [0.02, 0.02, 0.02], "emission": [1.0, 0.97, 0.88, 95.0], "normal_strength": 0.0},
+ "MI_RoomMoonDark": {"from": "MI_Linen", "tint": [0.02, 0.02, 0.02], "emission": [0.90, 0.93, 1.0, 58.0], "normal_strength": 0.0},
+ "MI_RoomOil": {"from": "MI_LacquerBlack", "tint": [0.55, 0.42, 0.25], "roughness_scale": 0.25, "normal_strength": 0.15},
+ "MI_RoomClay": {"from": "MI_MudWall", "tint": [0.58, 0.50, 0.41], "tone_variation": 0.7},
+ "MI_RoomIronPot": {"from": "MI_IronForged", "tint": [0.42, 0.40, 0.38], "roughness_scale": 1.1, "tone_variation": 0.4},
+ "MI_RoomLanternPaper": {"from": "MI_Linen", "tint": [1.0, 0.80, 0.52], "emission": [1.0, 0.44, 0.13, 13.0], "normal_strength": 0.4}
+}

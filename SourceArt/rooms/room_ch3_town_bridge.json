@@ -1,0 +1,63 @@
+{
+ "id": "room_ch3_town_bridge", "map": "/Game/Hata/Maps/Ch3/L_ch3_town_bridge", "kind": "combat", "name": "町桥",
+ "design": {
+  "silhouette": "A long flat bridge with dark rails over a grey river, white storehouses along both banks and their light in the water, and on the right above the roofs the keep in the haze.",
+  "landmark": "The bridge itself: one road of planks that leads straight to the street gate on the other bank.",
+  "fight": "Six metres of planks between two rails and nowhere to step aside: a charge has to be parried, and when the forks come one must not stand still. Whoever gets across has room again.",
+  "story": "The patrol has just come over the bridge. Three people from the boats still kneel at the far end with their baskets beside them, and below the planks the boats with the lord's rice lie at their poles."
+ },
+ "light": {"preset": "overcast", "sky": {"nits": 1950, "turn": 0.70, "horizon": [0.88, 0.97, 1.08], "zenith": [0.90, 0.98, 1.08]}, "sun": {"yaw": -66, "pitch": -46, "lux": 3000, "temperature": 6700, "angle": 8.0}, "fog": {"density": 0.019, "luminance": [940, 1040, 1150]}, "ev": 9.95, "saturation": 0.9},
+ "ground": {"layers": ["street", "swept", "grass", "pebbles"], "noise": 0.03, "seed": 533, "forest": [0.034, 0.040, 0.030], "loose": 1},
+ "hills": {"start": 82, "rise": 40, "open": [[30, 34], [90, 14], [-92, 14], [180, 30]], "horizon": 0.4},
+ "height": [{"path": [[-40, -150], [-10, -62], [-2, -36], [0, -21], [0, -8], [0, 8], [0, 21], [-2, 36], [-10, 62], [-46, 120]], "width": 9.8, "soft": 1.1, "to": -3.6}],
+ "paint": [
+  {"area": [[-90, -60], [-22, -40], [-22, -4.4], [-60, -3.6], [-60, 4.6], [-22, 4.4], [-22, 60], [-90, 90]], "soft": 2.4, "ragged": 1.8, "layer": 2}, {"path": [[-60, 0.4], [-20, 0], [-5, 0]], "width": 3.4, "soft": 1.6, "ragged": 0.8, "layer": 1, "amount": 0.5}, {"path": [[5, 0], [14, 0], [30, 0.4], [60, 3]], "width": 3.0, "soft": 1.6, "ragged": 0.8, "layer": 1, "amount": 0.5}, {"path": [[10, -40], [10, 40]], "width": 2.4, "soft": 1.6, "ragged": 0.8, "layer": 1, "amount": 0.4},
+  {"path": [[-40, -150], [-10, -62], [-2, -36], [0, -21], [0, -8], [0, 8], [0, 21], [-2, 36], [-10, 62], [-46, 120]], "width": 10.6, "soft": 0.5, "ragged": 0.3, "layer": 3}, {"path": [[-6.0, -40], [-6.0, -4.5]], "width": 0.5, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"path": [[-6.0, 4.5], [-6.0, 40]], "width": 0.5, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"path": [[6.2, -40], [6.2, -4.5]], "width": 0.5, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"path": [[6.2, 4.5], [6.2, 40]], "width": 0.5, "soft": 0.7, "ragged": 0.5, "layer": 2},
+  {"at": [-9.0, 1.4], "r": 1.3, "soft": 1.0, "ragged": 0.6, "layer": "wet", "amount": 0.62}, {"at": [8.6, 1.8], "r": 1.1, "soft": 1.0, "ragged": 0.6, "layer": "wet", "amount": 0.6}, {"at": [11.4, -3.0], "r": 1.4, "soft": 1.0, "ragged": 0.7, "layer": "wet", "amount": 0.58}, {"at": [9.6, 7.0], "r": 1.2, "soft": 1.0, "ragged": 0.7, "layer": "wet", "amount": 0.55}, {"path": [[-30, -1.2], [-6, -1.0]], "width": 0.26, "soft": 0.26, "ragged": 0.06, "layer": "wet", "amount": 0.66}, {"path": [[-30, 0.4], [-6, 0.6]], "width": 0.26, "soft": 0.26, "ragged": 0.06, "layer": "wet", "amount": 0.66}, {"path": [[6.4, -1.0], [11, -1.4], [30, -1.0]], "width": 0.26, "soft": 0.26, "ragged": 0.06, "layer": "wet", "amount": 0.62}, {"path": [[6.4, 0.6], [11, 0.2], [30, 0.6]], "width": 0.26, "soft": 0.26, "ragged": 0.06, "layer": "wet", "amount": 0.62}
+ ],
+ "water": [{"path": [[-40, -150], [-10, -62], [-2, -36], [0, -21], [0, -8], [0, 8], [0, 21], [-2, 36], [-10, 62], [-46, 120]], "width": 13.0, "z": -1.75, "look": {"Speed": 0.5, "Rough": 0.32, "Foam": 0.05}}],
+ "decks": [{"area": [[-6.0, -3.2], [6.0, -3.2], [6.0, 3.2], [-6.0, 3.2]], "z": 0.02}],
+ "walk": [[-17.4, -3.2], [-8.4, -3.4], [-7.0, -2.95], [6.6, -2.95], [7.2, -4.2], [7.4, -10.0], [13.4, -10.0], [13.4, 10.0], [7.4, 10.0], [7.2, 4.2], [6.6, 2.95], [-7.0, 2.95], [-8.4, 3.4], [-17.4, 3.4]],
+ "fight": [3.8, 0, 8.0],
+ "cells": [
+  {"cell": "B", "at": [-15.4, -4.6], "yaw": 1, "hang": [["TownNoren_B", -1.9, 0.0, 1.98], ["TownGoods_B", 1.0, -0.9, 0.50], ["TownLantern_A", -0.95, 0.95, 1.98, 0, {"MI_TownLantern": "MI_TownPaper"}]]}, {"cell": "A", "at": [-20.6, -4.7], "yaw": 0},
+  {"cell": "C", "at": [-14.0, 4.7], "yaw": 180, "hang": [["TownNoren_A", 0.60, 0.10, 2.02]]}, {"cell": "A", "at": [-18.2, 4.8], "yaw": 181}, {"cell": "B", "at": [-23.6, 5.0], "yaw": 180, "solid": false}, {"cell": "C", "at": [-28.8, 5.4], "yaw": 181, "solid": false}, {"cell": "A", "at": [-33.2, 5.8], "yaw": 182, "solid": false},
+  {"cell": "C", "at": [14.8, -5.3], "face": 180, "hang": [["TownNoren_A", 0.60, 0.10, 2.02], ["TownLantern_A", 0.05, 0.80, 2.02, 0, {"MI_TownLantern": "MI_TownPaper"}]]}, {"cell": "B", "at": [14.9, -10.4], "face": 181, "hang": [["TownNoren_B", -1.9, 0.0, 1.98], ["TownGoods_A", 0.95, -0.62, 0.50]]},
+  {"cell": "B", "at": [14.8, 6.3], "face": 179, "hang": [["TownNoren_C", 0.95, 0.74, 2.06], ["TownGoods_B", 1.0, -0.9, 0.50], ["TownLantern_A", 0.0, 0.95, 1.98, 0, {"MI_TownLantern": "MI_TownPaper"}]]}, {"cell": "A", "at": [14.9, 11.5], "face": 180},
+  {"cell": "C", "at": [14.8, -17.2], "face": 180, "solid": false}, {"cell": "A", "at": [14.6, -21.4], "face": 180, "solid": false}, {"cell": "B", "at": [14.2, -26.6], "face": 178, "solid": false}, {"cell": "C", "at": [14.8, 16.6], "face": 180, "solid": false}, {"cell": "A", "at": [14.6, 20.8], "face": 181, "solid": false}, {"cell": "B", "at": [14.0, 26.0], "face": 184, "solid": false},
+  {"cell": "A", "at": [-8.6, -21.0], "face": 0, "solid": false}, {"cell": "C", "at": [-8.8, 21.2], "face": 0, "solid": false}, {"cell": "A", "at": [-9.6, 25.6], "face": -4, "solid": false}
+ ],
+ "things": [
+  {"m": "TownBridge_B", "at": [-6.0, 0], "z": 0.02, "yaw": 180}, {"m": "TownBridge_A", "at": [-2.0, 0], "z": 0.02, "yaw": 0}, {"m": "TownBridge_A", "at": [2.0, 0], "z": 0.02, "yaw": 180}, {"m": "TownBridge_B", "at": [6.0, 0], "z": 0.02, "yaw": 0},
+  {"m": "TownKido_A", "at": [14.7, 0], "face": 180, "post": 0.14}, {"m": "TownGateLeaf_A", "at": [14.8, -1.5], "face": 262}, {"m": "TownKido_A", "at": [10.4, -11.2], "face": 90, "post": 0.14}, {"m": "TownKido_A", "at": [10.4, 11.2], "face": -90, "post": 0.14},
+  {"m": "TownStore_A", "at": [-8.6, -11.4], "face": 0}, {"m": "TownStore_B", "at": [-8.8, -16.8], "face": 1}, {"m": "TownStore_B", "at": [-8.7, 9.6], "face": 0}, {"m": "TownStore_A", "at": [-8.8, 15.0], "face": -1},
+  {"m": "TownStore_A", "at": [14.8, -32.4], "face": 178, "solid": false}, {"m": "TownStore_A", "at": [13.0, 32.0], "face": 186, "solid": false}, {"m": "TownStore_A", "at": [-12.0, 32.0], "face": -6, "solid": false}, {"m": "TownStore_A", "at": [-9.6, -26.8], "face": 2, "solid": false},
+  {"m": "FerryBoat_A", "at": [-2.4, -9.6], "z": -1.86, "yaw": 86}, {"m": "FerryBoat_A", "at": [2.6, 9.4], "z": -1.86, "yaw": -82}, {"m": "FerryBoat_A", "at": [3.6, -17.0], "z": -1.86, "yaw": 94, "solid": false},
+  {"m": "TownBales_A", "at": [-2.45, -10.2], "z": -1.74, "yaw": 88, "s": [1.0, 0.86, 1.0], "solid": false}, {"m": "TownBales_A", "at": [2.6, 9.8], "z": -1.74, "yaw": 98, "s": [1.0, 0.86, 1.0], "solid": false},
+  {"m": "TownDyePoles_A", "at": [-7.2, -6.6], "yaw": 92}, {"m": "TownDyeCloth_B", "at": [-7.2, -6.6, 3.386], "yaw": 92}, {"m": "TownTub_A", "at": [-9.4, -4.2], "yaw": 30, "post": 0.45},
+  {"m": "TownLantern_B", "at": [7.1, -3.9], "yaw": 60, "post": 0.12, "mats": {"MI_TownLantern": "MI_TownPaper"}}, {"m": "TownLantern_B", "at": [-7.5, 3.9], "yaw": 200, "post": 0.12, "mats": {"MI_TownLantern": "MI_TownPaper"}},
+  {"m": "TownGoods_C", "at": [12.3, -7.4], "yaw": 92, "post": 0.5}, {"m": "TownGoods_B", "at": [12.6, 9.0], "yaw": 268, "post": 0.5}, {"m": "WoodBucket", "at": [9.5, 5.4], "yaw": 30}, {"m": "LimeBasket_A", "at": [9.4, -5.6], "yaw": 60}, {"m": "TownCart_A", "at": [-10.4, 5.0], "yaw": 4, "post": 0.8}
+ ],
+ "rows": [
+  {"m": "TownFence_A", "pts": [[-7.6, 5.2], [-7.6, 7.4]], "step": 4, "post": false}, {"m": "TownWall_B", "pts": [[-12.0, -5.0], [-8.4, -5.0]], "step": 2, "post": false},
+  {"m": "TownFence_A", "pts": [[6.3, -4.9], [6.3, -12.9]], "step": 4, "s": 0.62, "post": false}
+ ],
+ "sets": [{"set": "keep", "at": [116, 70], "yaw": 31, "mats": {"MI_TownPaperLit": "MI_TownPaper"}}, {"set": "town", "at": [21, 0], "yaw": 0}, {"set": "town", "at": [-24, -34], "yaw": 180}],
+ "people": [{"who": "kneeler_town_b", "does": "crowd_kneel", "at": [8.6, -4.7], "face": 96, "post": 0.4}, {"who": "kneeler_town_c", "does": "crowd_kneel", "at": [10.2, -5.2], "face": 82, "post": 0.4, "s": 1.02}, {"who": "kneeler_town", "does": "crowd_kneel", "at": [8.9, 4.7], "face": -96, "post": 0.4}],
+ "plants": [
+  {"m": "Reeds_A", "path": [[-5.4, -36], [-5.4, -5]], "width": 0.8, "every": 0.9, "s": [0.6, 1.0], "clump": 0.6}, {"m": "Reeds_A", "path": [[-5.4, 5], [-5.4, 36]], "width": 0.8, "every": 0.9, "s": [0.6, 1.0], "clump": 0.6}, {"m": "Reeds_A", "path": [[5.4, 5], [5.4, 30]], "width": 0.8, "every": 0.9, "s": [0.6, 1.0], "clump": 0.6},
+  {"use": "tufts", "path": [[-6.4, -30], [-6.4, -4.6]], "width": 1.0, "every": 0.45, "s": [0.6, 1.3], "clump": 0.3}, {"use": "tufts", "path": [[-6.4, 4.6], [-6.4, 30]], "width": 1.0, "every": 0.45, "s": [0.6, 1.3], "clump": 0.3}, {"use": "tufts", "path": [[6.5, -30], [6.5, -4.6]], "width": 0.8, "every": 0.45, "s": [0.6, 1.2], "clump": 0.4}, {"use": "tufts", "path": [[6.5, 4.6], [6.5, 30]], "width": 0.8, "every": 0.45, "s": [0.6, 1.2], "clump": 0.4},
+  {"use": "stones", "path": [[-5.0, -34], [-5.0, 34]], "width": 0.6, "every": 0.9, "s": [0.2, 0.5]}, {"use": "stones", "path": [[5.2, -34], [5.2, 34]], "width": 0.6, "every": 0.9, "s": [0.2, 0.5]}, {"use": "tufts", "on": 2, "area": [[-60, -30], [-22, -30], [-22, 40], [-60, 40]], "every": 1.3}, {"use": "bushes", "path": [[-36, 12], [-60, 9]], "width": 6}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[7.4, 3.6], [13, 3.6], [13, 9], [7.4, 9]], "every": 2.0},
+  {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [84, 200], "shade": 115, "open": [[30, 30]], "clear": true}
+ ],
+ "lamps": [{"at": [16.5, -10.0, 1.5], "lumens": 4200, "reach": 4.5, "temperature": 6600, "shadow": false}, {"at": [16.4, 5.4, 1.5], "lumens": 4200, "reach": 4.5, "temperature": 6600, "shadow": false}, {"at": [16.2, -5.3, 1.5], "lumens": 3000, "reach": 4.0, "temperature": 6600, "shadow": false}, {"at": [-14.4, -6.2, 1.5], "lumens": 4200, "reach": 4.5, "temperature": 6600, "shadow": false}],
+ "smoke": [{"at": [17.4, 12.0, 3.6], "drift": [-4, 2], "tall": 11, "size": 0.9, "amount": 0.11, "speed": 0.03, "shade": 1.7}, {"at": [-12.6, -21.0, 3.6], "drift": [-4, 2], "tall": 10, "size": 0.9, "amount": 0.10, "speed": 0.03, "shade": 1.7}],
+ "mist": [{"at": [0, 34, -1.7], "size": 12, "amount": 0.34, "drift": [0, -10], "tall": 0.9, "speed": 0.010}, {"at": [0, -34, -1.7], "size": 12, "amount": 0.34, "drift": [0, 10], "tall": 0.9, "speed": 0.010}, {"at": [0, 14, -1.7], "size": 6, "amount": 0.18, "drift": [0, -6], "tall": 0.5, "speed": 0.012}],
+ "markers": {
+  "start": [-11.6, 0, 0],
+  "enemies": [[0.0, -0.8, 180], [3.4, 1.0, 180], [5.2, -1.4, 180], [8.6, 0.6, 180], [8.6, -1.8, 175], [10.4, 2.6, 185], [11.6, -1.0, 180], [1.6, 1.8, 180], [6.8, 1.8, 180], [11.4, 5.6, 200]],
+  "doors": [[10.4, -9.4, 90], [12.6, 0, 180], [10.4, 9.4, -90]],
+  "reward": [5.2, 0.4, 180], "listen": [1.0, 0, 16]
+ },
+ "shots": {"game": [-7.0, 0.0, 0], "fight": [-2.6, 0.0, 0], "wide": {"eye": [-11.5, 8.4, 6.6], "look": [4, -1.0, -0.4], "fov": 78}}
+}

@@ -1,0 +1,6 @@
+{
+ "MI_RoomWorksPaper": {"from": "MI_Paper", "tint": [0.92, 0.86, 0.74], "normal_strength": 0.12, "tone_variation": 0.35, "vary": 0.04},
+ "MI_RoomWorksInk": {"from": "MI_WoodCharred", "tint": [0.1, 0.095, 0.1], "roughness_scale": 1.0, "normal_strength": 0.0, "tone_variation": 0.1, "vary": 0.0},
+ "MI_RoomWorksDaub": {"from": "MI_MudWall", "tint": [0.62, 0.57, 0.52], "roughness_scale": 1.15, "tone_variation": 0.6},
+ "MI_RoomWorksMilk": {"from": "MI_LacquerBlack", "tint": [0.95, 0.94, 0.88], "worn": [0.95, 0.94, 0.88], "roughness_scale": 0.12, "normal_strength": 0.0, "tone_variation": 0.05, "vary": 0.0}
+}

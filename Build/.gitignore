@@ -1,0 +1,5 @@
+# Written by every BuildCookRun
+*.PackageVersionCounter
+FileOpenOrder/
+# Copied from the engine when missing. Delete this line and commit the folder once one of these files is customised.
+/Mac/Resources/

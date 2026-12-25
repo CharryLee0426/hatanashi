@@ -1,0 +1,87 @@
+{
+ "id": "room_ch5_two_armies", "map": "/Game/Hata/Maps/Ch5/L_ch5_two_armies", "kind": "story", "name": "两军一旗",
+ "design": {
+  "silhouette": "A black rank of men and upright spears against the smoke of their own fires, forty paces away over an empty field.",
+  "landmark": "The red banner with all the names on it, planted where he stands; far behind the rank, small on its hill, the keep with two lit windows.",
+  "fight": "Nothing stands in the middle. Whoever comes over has nine metres of open ground to cross, and the three orders are all there is to cover him: a wagon, two heaps of earth and a stack of pulled poles lie at the rim.",
+  "story": "The night after the two banners became one. The red and the white have lain down on their own sides of the road and left it empty between them, and nobody has crossed it yet. Nine men stand in a crooked row, because somebody is about to ask for their names."
+ },
+ "light": {"preset": "night", "ev": 2.55, "sky": {"nits": 4.2, "turn": 0.926, "glow": [1.5, 1.3, 1.3]}, "sun": {"yaw": 152, "pitch": -31, "lux": 9.5, "temperature": 7600}, "sky_scale": 2.4, "fog": {"density": 0.015, "luminance": [0.62, 0.74, 1.0], "start": 9}},
+ "ground": {"layers": ["ridgegrass", "soil", "earthwall", "burnt"], "noise": 0.045, "seed": 911, "forest": [0.04, 0.04, 0.026], "loose": 1},
+ "hills": {"start": 150, "rise": 22, "open": [[-6, 46]], "horizon": 0.32},
+ "height": [
+  {"area": [[-150, -150], [60, -150], [60, 150], [-150, 150]], "soft": 30, "by": 4.6}, {"at": [0, 0], "r": 22, "soft": 62, "to": 0.0}, {"path": [[0, 0], [60, -4], [130, 4]], "width": 30, "soft": 44, "to": [0.0, -1.0]}, {"path": [[-10, 0], [-26, 0.6], [-46, 4], [-80, 8]], "width": 4, "soft": 6, "to": [0.0, 1.4]},
+  {"path": [[-30.5, 348.7], [-157.3, 295.8], [-268.1, 225.0], [-315.6, 96.5], [-348.1, -36.6], [-322.3, -201.4]], "width": 46, "soft": 150, "by": 31}
+ ],
+ "sets": [
+  {"set": "keep", "at": [186, 20], "yaw": 6, "z": 2.0}
+ ],
+ "paint": [
+  {"path": [[-60, 3], [-30, 0.6], [-15, 0], [0, 0], [15, 0], [34, -3], [70, 0], [120, 12]], "width": 5.4, "soft": 2.6, "ragged": 1.8, "layer": 1, "amount": 0.9}, {"at": [4.4, 0], "r": 9.5, "soft": 4.0, "ragged": 2.4, "layer": 1, "amount": 0.8}, {"path": [[-18.5, 0.95], [-9, 1.0], [0, 0.65], [9, 0.95], [18.5, 0.75]], "width": 0.5, "soft": 0.45, "ragged": 0.5, "layer": 2, "amount": 0.8},
+  {"path": [[-18.5, -0.65], [-9, -0.55], [0, -0.95], [9, -0.6], [18.5, -0.75]], "width": 0.45, "soft": 0.45, "ragged": 0.5, "layer": 2, "amount": 0.75}, {"at": [11.2, -5.7], "r": 1.5, "soft": 1.2, "ragged": 0.8, "layer": 2}, {"at": [4.9, 8.2], "r": 1.5, "soft": 1.2, "ragged": 0.8, "layer": 2}, {"at": [-2.0, 8.6], "r": 3.4, "soft": 2.0, "ragged": 1.0, "layer": 1},
+  {"at": [-2.0, -8.6], "r": 3.4, "soft": 2.0, "ragged": 1.0, "layer": 1}, {"at": [24, -7.5], "r": 3.4, "soft": 2.0, "ragged": 1.0, "layer": 1}, {"at": [24, 7.5], "r": 3.4, "soft": 2.0, "ragged": 1.0, "layer": 1}
+ ],
+ "clear": [
+  {"area": [[10, -46], [150, -90], [150, 90], [10, 46]], "soft": 16, "ragged": 6}
+ ],
+ "walk": [[-15.6, -3.2], [-10.5, -5.9], [1.8, -6.5], [3.4, -9.8], [8.0, -10.9], [13.2, -9.0], [16.0, -3.6], [16.0, 3.6], [13.2, 9.0], [8.0, 10.9], [3.4, 9.8], [1.8, 6.3], [-10.5, 5.7], [-15.6, 3.2]],
+ "fight": [4.4, 0, 11.6],
+ "things": [
+  {"m": "WorksSoil_A", "at": [11.2, -5.7], "yaw": 35, "cover": 0, "tag": "stone", "r": 1.15}, {"m": "WorksSoil_A", "at": [4.9, 8.2], "yaw": -70, "cover": 0, "tag": "stone", "r": 1.15}, {"m": "LogPile_A", "at": [11.0, 6.6], "yaw": -52, "cover": 0, "tag": "stone", "r": 1.6, "mats": {"MI_RoomLogFresh": "MI_WoodDark"}}, {"m": "WorksCartDown_A", "at": [5.45, -7.98], "yaw": 192, "cover": 0, "tag": "stone", "r": 1.7},
+  {"m": "RedBanner_A", "at": [-6.35, 3.45], "yaw": 78, "post": 0.06}, {"m": "TownFireBasket_A", "at": [2.35, 7.5], "yaw": 20, "post": 0.35, "shadow": false}, {"m": "TownFireBasket_A", "at": [-7.4, -7.2], "yaw": 50, "post": 0.35, "shadow": false}, {"m": "TownFireBasket_A", "at": [2.5, -7.3], "yaw": -10, "post": 0.35, "shadow": false}, {"m": "TownFireBasket_A", "at": [-9.4, 7.3], "yaw": -10, "post": 0.35, "shadow": false},
+  {"m": "RedBannerPole_A", "at": [8.4, -10.1], "yaw": 10, "s": 0.92, "post": 0.06}, {"m": "RedBannerPole_A", "at": [14.6, -6.4], "yaw": 70, "roll": 3, "s": 0.9, "post": 0.06}, {"m": "RedBannerPole_A", "at": [14.4, 6.6], "yaw": 190, "roll": -2, "s": 0.94, "post": 0.06}, {"m": "RedBannerPole_A", "at": [7.6, 10.1], "yaw": 120, "roll": 2, "s": 0.9, "post": 0.06}, {"m": "RedDrum_A", "at": [-2.6, 10.6], "yaw": 25, "solid": false},
+  {"m": "Shield_A", "at": [0.6, 10.9], "yaw": 10, "solid": false}, {"m": "Shield_A", "at": [1.6, 10.6], "yaw": -14, "solid": false}, {"m": "RoadMat_A", "at": [-3.4, -8.7], "yaw": 40}, {"m": "RoadMat_A", "at": [-0.5, -9.6], "yaw": 120}, {"m": "RoadBales_A", "at": [-5.6, -10.2], "yaw": 20, "solid": false}, {"m": "LimeBundle_A", "at": [0.9, -8.9], "yaw": 150, "solid": false}, {"m": "RoadMat_A", "at": [-4.8, 8.6], "yaw": 70},
+  {"m": "RoadMat_A", "at": [-0.6, 8.9], "yaw": 110}
+ ],
+ "fires": [
+  {"at": [2.35, 7.5, 1.28], "size": 0.42, "lumens": 3300, "reach": 13, "lift": 0.35, "shadow": true}, {"at": [-7.4, -7.2, 1.28], "size": 0.42, "lumens": 2300, "reach": 11, "lift": 0.35, "shadow": true}, {"at": [2.5, -7.3, 1.28], "size": 0.4, "lumens": 2300, "reach": 11, "lift": 0.35, "shadow": false}, {"at": [-9.4, 7.3, 1.28], "size": 0.4, "lumens": 1700, "reach": 10, "lift": 0.35, "shadow": false},
+  {"at": [27.5, -9.5, 0.1], "size": 1.0, "lumens": 11000, "reach": 22, "lift": 0.8, "shadow": true}, {"at": [28.5, 8.5, 0.1], "size": 1.0, "lumens": 11000, "reach": 22, "lift": 0.8, "shadow": true}
+ ],
+ "smoke": [
+  {"at": [27.5, -9.5, 0.9], "drift": [-2.0, 5.5], "tall": 8, "size": 1.7, "amount": 0.42, "speed": 0.05, "shade": 1.4}, {"at": [28.5, 8.5, 0.9], "drift": [-1.0, 6.5], "tall": 9, "size": 1.8, "amount": 0.42, "speed": 0.05, "shade": 1.4}
+ ],
+ "embers": [
+  {"at": [27.5, -9.5, 0.7], "r": 0.6, "tall": 5}, {"at": [28.5, 8.5, 0.7], "r": 0.6, "tall": 5}
+ ],
+ "mist": [
+  {"at": [32, 0, 0.5], "size": 18, "amount": 0.36, "drift": [1, 9], "tall": 3.4, "speed": 0.012}, {"at": [60, -26, 0.5], "size": 34, "amount": 0.3, "drift": [4, 16], "tall": 4, "speed": 0.006}, {"at": [64, 30, 0.5], "size": 34, "amount": 0.3, "drift": [4, 16], "tall": 4, "speed": 0.006}, {"at": [-6, 62, 0.4], "size": 46, "amount": 0.2, "drift": [26, 2], "tall": 1.5, "speed": 0.005},
+  {"at": [-6, -62, 0.4], "size": 46, "amount": 0.2, "drift": [26, 2], "tall": 1.5, "speed": 0.005}
+ ],
+ "people": [
+  {"who": "ferry_folk", "does": "hub_squat", "at": [-5.0, -8.3], "face": 60, "then": {"when": "line_ch5_room_armies_13", "at": [-4.1, -1.5], "face": 14, "does": "hub_stand", "post": 0.35}}, {"who": "sugino_villager", "does": "hub_stand", "at": [-3.7, -7.7], "face": 80, "then": {"when": "line_ch5_room_armies_13", "at": [-2.5, 1.5], "face": -8, "does": "hub_stand", "post": 0.35}},
+  {"who": "porter", "does": "hub_squat_still", "at": [-2.5, -8.7], "face": 70, "then": {"when": "line_ch5_room_armies_13", "at": [-2.3, 2.6], "face": -20, "does": "hub_stand", "post": 0.35}}, {"who": "ferry_folk_b", "does": "hub_slouch", "at": [-1.4, -7.8], "face": 95, "then": {"when": "line_ch5_room_armies_13", "at": [-0.9, -2.8], "face": 24, "does": "hub_stand", "post": 0.35}},
+  {"who": "kneeler_town", "does": "hub_stand", "at": [-0.3, -8.5], "face": 100, "then": {"when": "line_ch5_room_armies_13", "at": [-1.2, -1.8], "face": 2, "does": "hub_stand", "post": 0.35}}, {"who": "ferry_folk_c", "does": "hub_squat", "at": [0.9, -7.7], "face": 110, "then": {"when": "line_ch5_room_armies_13", "at": [0.5, 1.5], "face": -6, "does": "hub_stand", "post": 0.35}},
+  {"who": "kneeler_town_b", "does": "hub_stand", "at": [-1.9, -10.0], "face": 80, "then": {"when": "line_ch5_room_armies_13", "at": [2.2, -4.4], "face": 30, "does": "hub_stand", "post": 0.35}}, {"who": "red_swarmer", "does": "soldier_stand", "at": [-5.6, 7.6], "face": -60, "then": {"when": "line_ch5_room_armies_13", "at": [-4.9, -0.8], "face": -4, "does": "soldier_stand", "post": 0.35}},
+  {"who": "red_wall", "does": "hub_squat_still", "at": [-4.3, 8.5], "face": -70, "then": {"when": "line_ch5_room_armies_13", "at": [-4.8, -2.2], "face": 20, "does": "soldier_stand", "post": 0.35}}, {"who": "red_sitter", "does": "hub_squat", "at": [-3.1, 7.5], "face": -80, "then": {"when": "line_ch5_room_armies_13", "at": [-1.6, 2.0], "face": -14, "does": "hub_stand", "post": 0.35}},
+  {"who": "red_ladle", "does": "soldier_stand", "at": [-1.9, 8.3], "face": -90, "then": {"when": "line_ch5_room_armies_13", "at": [-0.3, -2.0], "face": 8, "does": "soldier_stand", "post": 0.35}}, {"who": "red_sitter_b", "does": "hub_slouch", "at": [-0.7, 7.6], "face": -100, "then": {"when": "line_ch5_room_armies_13", "at": [1.4, -4.8], "face": 40, "does": "hub_stand", "post": 0.35}},
+  {"who": "red_swarmer", "does": "soldier_stand", "at": [0.6, 8.4], "face": -110, "then": {"when": "line_ch5_room_armies_13", "at": [1.2, 0.8], "face": 4, "does": "soldier_stand", "post": 0.35}}, {"who": "red_wall", "does": "soldier_stand", "at": [-0.2, 10.0], "face": -95, "then": {"when": "line_ch5_room_armies_13", "at": [1.9, 4.4], "face": -24, "does": "soldier_stand", "post": 0.35}},
+  {"who": "sentry", "does": "soldier_stand", "at": [21.4, -10.6], "face": 177, "holds": "AshigaruSpear_A", "s": 1.0}, {"who": "sentry_b", "does": "soldier_stand", "at": [21.1, -8.3], "face": 182, "holds": "AshigaruSpear_A", "s": 0.98}, {"who": "sentry", "does": "soldier_stand", "at": [21.5, -6.1], "face": 184, "holds": "AshigaruSpear_A", "s": 1.02},
+  {"who": "sentry_b", "does": "soldier_stand", "at": [21.2, -3.8], "face": 178, "holds": "AshigaruSpear_A", "s": 0.99}, {"who": "sentry", "does": "soldier_stand", "at": [21.4, 3.6], "face": 177, "holds": "AshigaruSpear_A", "s": 1.0}, {"who": "sentry_b", "does": "soldier_stand", "at": [21.2, 5.9], "face": 182, "holds": "AshigaruSpear_A", "s": 0.98},
+  {"who": "sentry", "does": "soldier_stand", "at": [21.6, 8.1], "face": 184, "holds": "AshigaruSpear_A", "s": 1.02}, {"who": "sentry_b", "does": "soldier_stand", "at": [21.3, 10.5], "face": 178, "holds": "AshigaruSpear_A", "s": 0.99}
+ ],
+ "rows": [
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[33.6, -19.7], [33.6, -8.3]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[36.0, -19.7], [36.0, -8.3]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false},
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[38.4, -19.7], [38.4, -8.3]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[33.6, 7.3], [33.6, 18.7]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false},
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[36.0, 7.3], [36.0, 18.7]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[38.4, 7.3], [38.4, 18.7]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false},
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[44.6, -32.65], [44.6, -19.35]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[47.0, -32.65], [47.0, -19.35]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false},
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[49.4, -32.65], [49.4, -19.35]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[45.6, 17.35], [45.6, 30.65]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false},
+  {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[48.0, 17.35], [48.0, 30.65]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}, {"m": "RedBannerPole_A", "s": 0.86, "vary": 0.09, "pts": [[50.4, 17.35], [50.4, 30.65]], "step": 1.9, "turn": 0, "loose": [0.14, 180], "post": false, "solid": false}
+ ],
+ "plants": [
+  {"use": "tufts", "on": 0, "area": [[-15, -15], [15, -15], [15, 15], [-15, 15]], "every": 0.5, "s": [0.7, 1.3], "clump": 0.4, "not": [{"path": [[-60, 3], [-30, 0.6], [0, 0], [34, -3], [70, 0]], "width": 4.6, "soft": 1.2}]},
+  {"use": "tufts", "on": 1, "area": [[-13, -11], [13, -11], [13, 11], [-13, 11]], "every": 1.5, "s": [0.4, 0.8], "clump": 0.5, "seed": 4, "not": [{"path": [[-60, 3], [-30, 0.6], [0, 0], [34, -3], [70, 0]], "width": 4.6, "soft": 1.2}]}, {"use": "tufts", "ring": [14, 34], "every": 0.8, "s": [1.0, 1.9], "clump": 0.35, "seed": 5, "not": [{"path": [[-60, 3], [-30, 0.6], [0, 0], [34, -3], [70, 0]], "width": 4.6, "soft": 1.2}]},
+  {"use": "tufts", "ring": [34, 70], "every": 1.8, "s": [1.4, 2.4], "clump": 0.3, "seed": 6, "not": [{"path": [[-60, 3], [-30, 0.6], [0, 0], [34, -3], [70, 0]], "width": 4.6, "soft": 1.2}]}, {"use": "susuki", "ring": [15, 56], "every": 3.1, "s": [0.7, 1.1], "clump": 0.6, "seed": 8, "not": [{"path": [[-60, 3], [-30, 0.6], [0, 0], [34, -3], [70, 0]], "width": 4.6, "soft": 1.2}]},
+  {"use": "stones", "ring": [11, 24], "every": 5.5, "s": [0.08, 0.2], "mats": {"MI_Stone": "MI_StoneMossy"}}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [-2, -9], "r": 3.4, "every": 1.5}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [-2, 9], "r": 3.4, "every": 1.5, "seed": 3},
+  {"use": "cedars", "ring": [165, 330], "every": 7.5, "clump": 0.74, "shade": 100, "clear": true, "open": [[-38, 76]], "mats": {"MI_LeafCedar": "MI_RoomLeafCedarDark"}}
+ ],
+ "markers": {
+  "start": [-9.0, 0.0, 0],
+  "enemies": [[10.6, -1.3, 180], [10.6, 1.3, 180], [10.7, -3.7, 178], [10.7, 3.7, 182], [12.4, 0.0, 180], [8.0, -5.6, 165], [8.0, 5.4, 195], [13.8, 2.2, 180], [13.8, -2.2, 180]],
+  "doors": [[14.0, -4.2, 180], [15.0, 0, 180], [14.0, 4.2, 180]],
+  "npcs": [{"id": "勘太", "at": [-6.7, 2.75, -10]}, {"id": "柊木", "at": [-10.6, -1.9, 12]}],
+  "points": [{"id": "roster", "order": 0, "at": [-8.3, -4.5], "yaw": 58, "r": 0.4}, {"id": "roster", "order": 1, "at": [-7.4, -4.8], "yaw": 64, "r": 0.4}, {"id": "roster", "order": 2, "at": [-6.5, -4.4], "yaw": 70, "r": 0.4}, {"id": "roster", "order": 3, "at": [-5.7, -4.9], "yaw": 60, "r": 0.4}, {"id": "roster", "order": 4, "at": [-4.8, -4.5], "yaw": 72, "r": 0.4}, {"id": "roster", "order": 5, "at": [-3.9, -4.9], "yaw": 66, "r": 0.4}, {"id": "roster", "order": 6, "at": [-3.1, -4.6], "yaw": 75, "r": 0.4}, {"id": "roster", "order": 7, "at": [-2.2, -5.0], "yaw": 70, "r": 0.4}, {"id": "roster", "order": 8, "at": [-1.3, -4.6], "yaw": 78, "r": 0.4}],
+  "reward": [4.0, 0, 180],
+  "listen": [2, 0, 19]
+ },
+ "shots": {"game": [0.0, -0.4, 4], "fight": [4.0, -3.0, 30], "wide": {"eye": [-18, -7.5, 6.2], "look": [3, 1.0, 0.6], "fov": 74}}
+}

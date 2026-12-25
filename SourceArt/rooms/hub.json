@@ -1,0 +1,57 @@
+{
+ "id": "hub", "map": "/Game/Hata/Maps/L_Hub", "kind": "hub", "name": "三途渡荒寺",
+ "design": {
+  "silhouette": "A roof with a sagging ridge in white mist, the dark line of a landing, water with no far bank.",
+  "landmark": "The ruined hall with one lamp burning under its eaves.",
+  "fight": "No enemies. One loop leads from the hall past the boat to the cairns and back, short enough to walk in half a minute.",
+  "story": "Jakushu fills the lamp in the hall, Kahei planes a board for a boat that has no crossing to make, a child piles stones by the water, Yoichi throws dice beside the path."
+ },
+ "light": {"preset": "mist", "sky": {"nits": 480, "horizon": [0.92, 0.97, 1.03], "glow": [130, 108, 80], "cap": 1300}, "sky_scale": 1.9, "sun": {"lux": 1500, "temperature": 5000}, "fog": {"density": 0.052, "luminance": [300, 328, 356], "glow": [110, 88, 62]}, "ev": 9.75, "warmth": 6000},
+ "ground": {"layers": ["earth", "pebbles", "grass", "stone"], "noise": 0.05, "seed": 228, "forest": [0.040, 0.046, 0.032]},
+ "hills": {"start": 30, "rise": 36, "open": [[90, 78]], "horizon": 0.25},
+ "height": [
+  {"at": [4.0, -7.0], "r": 7.5, "soft": 3.0, "to": 0.45}, {"area": [[-44, 8.4], [-12, 8.0], [0, 9.0], [12, 7.6], [44, 8.4], [44, 14], [-44, 14]], "soft": 3.2, "to": -0.42}, {"area": [[-160, 14.4], [160, 14.4], [160, 160], [-160, 160]], "soft": 4.0, "to": -2.2}, {"path": [[-34, -1], [-14, 0], [0, 1.2], [12, 1.4], [34, 1]], "width": 3.4, "soft": 2.4, "to": 0.0}
+ ],
+ "paint": [
+  {"area": [[-60, -60], [60, -60], [60, 4.4], [-60, 4.4]], "soft": 2.0, "ragged": 1.6, "layer": 2}, {"area": [[-160, 6.6], [160, 6.4], [160, 160], [-160, 160]], "soft": 2.2, "ragged": 1.6, "layer": 1}, {"path": [[-34, -1], [-14, 0], [0, 1.2], [12, 1.4], [34, 1]], "width": 2.4, "soft": 1.6, "ragged": 1.0, "layer": 0}, {"path": [[2.6, 0.6], [4, -2.6]], "width": 2.0, "soft": 1.4, "ragged": 0.8, "layer": 0}, {"path": [[-3, 1.0], [-2.4, 7]], "width": 1.4, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.9}, {"at": [4, -6.8], "r": 6.4, "soft": 1.8, "ragged": 1.0, "layer": 0, "amount": 0.9},
+  {"area": [[-160, 9.0], [160, 9.0], [160, 14], [-160, 14]], "soft": 1.6, "layer": "wet", "amount": 0.42}, {"at": [-7.4, 0.8], "r": 0.8, "soft": 1.3, "layer": "wet", "amount": 0.7}
+ ],
+ "water": [{"path": [[-240, 90], [240, 90]], "width": 160, "z": -0.50, "look": {"Speed": 0.35, "Rough": 0.35, "Foam": 0.10}}],
+ "walk": [[-13.6, -2.8], [-9.0, -4.0], [-6.4, -9.0], [-3.0, -12.4], [11.0, -12.4], [12.4, -6.0], [16.4, -2.4], [16.6, 4.4], [12.6, 6.6], [10.4, 9.6], [-3.6, 9.8], [-10.8, 8.4], [-13.6, 4.0]],
+ "fight": [0, 0, 9.0],
+ "things": [
+  {"m": "TempleOld", "at": [4.0, -7.0], "face": 90, "post": 0.25}, {"m": "Altar_B", "at": [4.0, -10.0, 0.25], "face": 90, "post": 0.7}, {"m": "Lamp", "at": [4.1, -3.9, 0.25], "yaw": 0, "s": 1.1, "solid": false}, {"m": "WoodBucket", "at": [1.7, -3.6, 0.25], "yaw": 0, "solid": false}, {"m": "StoneBlock_A", "at": [4.0, -1.5], "yaw": 0, "s": [1.6, 0.6, 0.28], "solid": false}, {"m": "Lantern", "at": [0.6, 0.0], "yaw": 0, "post": 0.35}, {"m": "Lantern", "at": [7.4, -0.2], "yaw": 40, "post": 0.35}, {"m": "JizoStatue", "at": [10.8, -1.2], "face": 100, "post": 0.35}, {"m": "JizoStatue", "at": [11.6, -1.3], "face": 96, "s": 0.85, "post": 0.35}, {"m": "JizoStatue", "at": [12.3, -1.2], "face": 90, "s": 0.95, "post": 0.35},
+  {"m": "FerryLanding", "at": [6.8, 10.8], "face": 90}, {"m": "FerryBoat", "at": [-0.4, 7.4, 0.30], "yaw": 8, "roll": 0, "blocks": ["flag_game_ended"]}, {"m": "StoneBlock_B", "at": [-2.4, 7.1], "yaw": 80, "s": [0.5, 1.2, 0.6], "post": 0.6}, {"m": "StoneBlock_B", "at": [1.6, 7.7], "yaw": 100, "s": [0.5, 1.2, 0.6], "post": 0.6}, {"m": "Post_C", "at": [-0.4, 5.6, 0.06], "yaw": 10, "pitch": 89, "s": [0.4, 0.4, 0.9], "solid": false}, {"m": "WoodBucket", "at": [1.9, 6.0], "yaw": 20, "solid": false},
+  {"m": "WorksPlanks", "at": [-3.9, 4.9], "yaw": 24, "from": 2, "blocks": ["flag_game_ended"], "note": "the boat goes on: planks for the next strakes"}, {"m": "WorksStrakes", "at": [-0.4, 7.4, 0.30], "yaw": 8, "solid": false, "from": 2, "until": 2, "note": "in the frame of the boat: one strake more"}, {"m": "WorksPaperLitter", "at": [3.1, 5.2], "yaw": 30, "s": 1.05, "solid": false, "from": 2, "until": 2, "note": "what is left of the pages that were torn up"}, {"m": "WorksPaperLitter", "at": [-1.9, 4.2], "yaw": 200, "s": 1.0, "solid": false, "from": 2, "until": 2},
+  {"m": "CastleBoatHalf_A", "at": [-0.4, 7.4, 0.30], "yaw": 8, "solid": false, "from": 3, "until": 3, "note": "in the frame of the boat: half of it is planked, and the next strake is held by its clamps"}, {"m": "WorksPaperLitter", "at": [3.0, 4.6], "yaw": 70, "s": 1.05, "solid": false, "from": 3, "until": 3, "note": "pages torn out of the great ledger"}, {"m": "CastleThread_A", "at": [2.9, 6.9], "yaw": 24, "s": 1.15, "solid": false, "from": 3, "until": 3, "note": "red thread, washed up on the stones"}, {"m": "CastleRope_A", "at": [4.7, 7.9], "yaw": -22, "solid": false, "from": 3, "until": 3, "note": "white rope on driftwood"},
+  {"m": "RiverBoat_A", "at": [-0.4, 7.4, 0.3], "yaw": 8, "solid": false, "from": 4, "until": 4, "note": "in the frame of the boat: eight parts of ten, six boards of her floor are from the temple"},
+  {"m": "RiverBoards_A", "at": [-5.1, 6.3, 0.02], "yaw": 28, "solid": false, "from": 4, "until": 4, "note": "two more boards of the temple hall"},
+  {"m": "CastleThread_A", "at": [2.9, 6.9], "yaw": 24, "s": 1.15, "solid": false, "from": 4, "until": 4, "note": "red thread from the banners: every day more of it is washed ashore"}, {"m": "CastleThread_A", "at": [4.3, 8.5], "yaw": 160, "s": 1.25, "solid": false, "from": 4, "until": 4}, {"m": "CastleThread_A", "at": [-6.1, 6.5], "yaw": 70, "s": 1.15, "solid": false, "from": 4, "until": 4, "note": "where the child picks it up"}, {"m": "CastleThread_A", "at": [1.7, 9.0], "yaw": 100, "s": 1.2, "solid": false, "from": 4, "until": 4}, {"m": "CastleThread_A", "at": [-4.4, 8.3], "yaw": 210, "s": 1.3, "solid": false, "from": 4, "until": 4},
+  {"m": "CastleRope_A", "at": [5.6, 7.7], "yaw": 35, "solid": false, "from": 4, "until": 4, "note": "the white cords of those who changed sides"}, {"m": "CastleRope_A", "at": [7.6, 8.3], "yaw": -50, "s": 0.9, "solid": false, "from": 4, "until": 4},
+  {"m": "RiverBoat_B", "at": [-0.4, 7.4, 0.30], "yaw": 8, "solid": false, "from": 5, "blocks": ["flag_game_ended"], "note": "in the frame of the boat: whole, but for one board on the side to the river"},
+  {"m": "LimeRope_A", "at": [3.3, 7.2, 0.01], "yaw": 30, "solid": false, "from": 5, "blocks": ["flag_game_ended"], "note": "she is finished and still tied up"},
+  {"m": "Lamp", "at": [2.5, -3.9, 0.25], "yaw": 75, "s": 1.1, "solid": false, "from": 5, "note": "one lamp more in the temple: to see the writing by"},
+  {"m": "RiverBoard_A", "at": [0.5, 5.62, 0.02], "yaw": -14, "solid": false, "from": 5, "blocks": ["flag_game_ended"], "note": "the one that is missing: he sits on it"},
+  {"m": "StakeShavings_A", "at": [1.5, 5.1], "yaw": 40, "solid": false, "from": 5, "note": "the last that he planed"},
+  {"m": "CastleThread_A", "at": [-6.1, 6.5], "yaw": 70, "s": 1.15, "solid": false, "from": 5, "note": "less of it every day now, and the child has laid it all on one heap"}, {"m": "CastleThread_A", "at": [-6.6, 6.9], "yaw": 160, "s": 1.05, "solid": false, "from": 5},
+  {"m": "FerryBoat", "at": [11.0, 147.34], "z": -0.74, "yaw": 164, "solid": false, "needs": ["flag_game_ended"], "note": "after the end: on the other side, where the ending leaves her (HataFlowEnding.cpp, FarBank)"},
+  {"m": "RiverBoat_B", "at": [11.0, 147.34], "z": -0.74, "yaw": 164, "solid": false, "needs": ["flag_game_ended"]},
+  {"m": "SM_Dice_A", "at": [13.0, 11.79, 0.79], "on": [6.8, 10.8], "yaw": 25, "solid": false, "needs": ["flag_game_ended", "flag_met_yoichi"], "note": "on the pile with the rope, where the ending puts them"},
+  {"m": "Cairns", "at": [-7.6, 7.0], "yaw": 0, "s": 1.1, "solid": false}, {"m": "Cairns", "at": [-6.0, 7.8], "yaw": 120, "s": 0.9, "solid": false}, {"m": "Cairns", "at": [-9.0, 6.4], "yaw": 200, "s": 0.8, "solid": false}, {"m": "Cairns", "at": [9.6, 8.2], "yaw": 60, "s": 0.8, "solid": false},
+  {"m": "WoodBucket", "at": [-6.0, -2.6, 0.35], "yaw": 0, "s": 1.2, "roll": 180, "solid": false}, {"m": "StoneBlock_A", "at": [-6.9, -3.4], "yaw": 30, "s": 0.7, "post": 0.45}, {"m": "TreeZelkova", "at": [-5.6, -7.2], "yaw": 80, "s": 1.15, "post": 0.6}, {"m": "TreeCedar_A", "at": [13.4, -8.8], "yaw": 0}, {"m": "TreeCedar_B", "at": [-9.8, -7.4], "yaw": 60}, {"m": "TempleGate", "at": [15.4, 1.2], "face": 180, "post": 0.3}, {"m": "Gravestone", "at": [11.4, -4.4], "face": 120, "roll": 6, "post": 0.35}, {"m": "Gravestone", "at": [11.6, -5.6], "face": 110, "roll": -5, "post": 0.35}
+ ],
+ "rows": [{"m": "StoneWall", "pts": [[15.4, -2.4], [13.6, -7]], "step": 2.2, "s": 0.8}, {"m": "FenceBamboo", "pts": [[15.6, 4.8], [13.2, 7.4]], "step": 1.9, "s": 0.9}],
+ "plants": [
+  {"use": "tufts", "on": 2, "area": [[-26, -26], [26, -26], [26, 6], [-26, 6]]}, {"use": "susuki", "path": [[-24, 5.6], [-11.4, 7.4]], "width": 3, "clump": 0.3}, {"use": "susuki", "path": [[11.8, 8.4], [24, 6.4]], "width": 3, "clump": 0.3}, {"use": "susuki", "path": [[-16, -4], [-8, -9]], "width": 3, "clump": 0.4}, {"use": "ferns", "on": 2, "area": [[-20, -20], [20, -20], [20, 2], [-20, 2]]}, {"use": "litter", "at": [-5.0, -6.0], "r": 5, "every": 1.0}, {"use": "stones", "area": [[-28, 7.6], [28, 7.6], [28, 12], [-28, 12]], "every": 1.9, "s": [0.2, 0.7]}, {"m": ["RockRiver_B", "RockRiver_A"], "area": [[-14, 6.4], [14, 6.4], [14, 10], [-14, 10]], "every": 0.9, "s": [0.10, 0.28], "clump": 0.5, "dz": -0.02},
+  {"use": "bushes", "path": [[-24, -8], [-12, -14], [4, -17], [22, -12]], "width": 6}, {"use": "cedars", "ring": [20, 120], "every": 5.4, "open": [[90, 88]], "clear": true, "far": [[38, "TreeCedar", "CedarMid"], [70, "CedarMid", "CedarFar"]], "shade": 75}
+ ],
+ "lamps": [{"at": [4.1, -3.9, 0.72], "lumens": 2600, "reach": 9, "source": 0.12}, {"at": [0.6, 0.0, 1.05], "lumens": 700, "reach": 5, "source": 0.1, "shadow": false}],
+ "mist": [{"at": [-10, 26, -0.3], "size": 14, "amount": 0.30, "drift": [26, -3], "tall": 1.4, "speed": 0.010}, {"at": [-14, 13, -0.4], "size": 6, "amount": 0.16, "drift": [24, -2], "tall": 0.8, "speed": 0.014}],
+ "markers": {
+  "start": [-10.8, 0.6, 6], "enemies": [], "doors": [[15.2, 1.2, 180]],
+  "npcs": [{"id": "寂舟", "at": [3.0, -4.0, 90]}, {"id": "与市", "at": [-5.9, -1.7, 100]}, {"id": "嘉平", "at": [0.4, 5.8, 80]}, {"id": "孩子", "at": [-7.0, 6.0, 110]}, {"id": "豁牙", "at": [6.2, -2.9, 90]},
+   {"id": "搬来的孩子", "at": [4.8, -2.85, 90]}, {"id": "阿铃", "at": [9.0, 2.4, 190]}],
+  "reward": [2.4, 1.6, 180], "listen": [2, 2, 14]
+ },
+ "shots": {"game": [-7.4, 0.8, -4], "fight": [-3.6, 3.6, 30], "close": [1.4, 1.2, -58], "wide": {"eye": [-10, 12.5, 5.0], "look": [3, -3, 1.4], "fov": 74}}
+}

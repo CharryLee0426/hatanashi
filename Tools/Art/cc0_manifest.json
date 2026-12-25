@@ -1,0 +1,834 @@
+{
+ "note": "Pinned CC0 sources. Normal maps are DirectX (Y-) for Unreal.",
+ "assets": [
+  {
+   "name": "ThatchWeathered",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "riet_01",
+   "page": "https://polyhaven.com/a/riet_01",
+   "author": "Rob Tuytel",
+   "tile_metres": 2.5,
+   "parts": [
+    {
+     "file": "T_ThatchWeathered_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/riet_01/riet_01_diff_2k.jpg",
+     "md5": "5992cb4d0065e3bfdb83fde0d7982594",
+     "sha256": "75aa1978e4a675d693de0e834689c6dae28bad35af92f32426873a50129864de"
+    },
+    {
+     "file": "T_ThatchWeathered_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/riet_01/riet_01_nor_dx_2k.jpg",
+     "md5": "d22f052a7489113dd195b40c2417c1ec",
+     "sha256": "2c32caf4ec93b7e3cf443ecf115911cee037032e46e77d879c38dc979874decf"
+    },
+    {
+     "file": "T_ThatchWeathered_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/riet_01/riet_01_arm_2k.jpg",
+     "md5": "5e02a1753896c086496a42401afa7719",
+     "sha256": "de725ae59db2b586ea8bce4f7342693954dd40b33aaba354ae3418644328aeb2"
+    }
+   ]
+  },
+  {
+   "name": "WoodGrey",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "brown_planks_03",
+   "page": "https://polyhaven.com/a/brown_planks_03",
+   "author": "Rob Tuytel",
+   "tile_metres": 1.0,
+   "parts": [
+    {
+     "file": "T_WoodGrey_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_planks_03/brown_planks_03_diff_2k.jpg",
+     "md5": "6b571a7ad07c745b34a1d93cb793a075",
+     "sha256": "1140ceac531c2dfe2e714357e34cd81cce62878ced24fa711b87c4ca24416058"
+    },
+    {
+     "file": "T_WoodGrey_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_planks_03/brown_planks_03_nor_dx_2k.jpg",
+     "md5": "1f6500433d2bb6accfe0be8ab310bff8",
+     "sha256": "bf0027197b403c65e8e4528fbf47baa17d968bfd090be29368e65dc366375a4f"
+    },
+    {
+     "file": "T_WoodGrey_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_planks_03/brown_planks_03_arm_2k.jpg",
+     "md5": "e6873e993041a5d7163bab4d938e759f",
+     "sha256": "ee1e6f626913af7b56268ac396d887b941f27efc85006f0ec22b416e5d50e570"
+    }
+   ]
+  },
+  {
+   "name": "WoodDark",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "weathered_brown_planks",
+   "page": "https://polyhaven.com/a/weathered_brown_planks",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "tile_metres": 1.8,
+   "parts": [
+    {
+     "file": "T_WoodDark_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_diff_2k.jpg",
+     "md5": "31317a56abbee4fbf7018d9f41180827",
+     "sha256": "070ebc4c56a6729ca73a791f7cd3bab7670eb03bfa9ac0218864a554228bcc30"
+    },
+    {
+     "file": "T_WoodDark_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_nor_dx_2k.jpg",
+     "md5": "ab89463ca6861d3c27e865781416317f",
+     "sha256": "0a37a723213cdb4a62f6f15f710724ab815874965641e54004c5c6f924e97f7f"
+    },
+    {
+     "file": "T_WoodDark_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/weathered_brown_planks/weathered_brown_planks_arm_2k.jpg",
+     "md5": "81d1484978af6d86496418447ece786b",
+     "sha256": "61fbdcbd05b7fd66f11f691833dbca6fe458038e97695cfd4b8a96c4e0425311"
+    }
+   ]
+  },
+  {
+   "name": "MudWet",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "brown_mud_03",
+   "page": "https://polyhaven.com/a/brown_mud_03",
+   "author": "Rob Tuytel",
+   "tile_metres": 1.3,
+   "parts": [
+    {
+     "file": "T_MudWet_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_diff_2k.jpg",
+     "md5": "c3eabb7f0e13ef63091d632c03228163",
+     "sha256": "57a87dae26769677578ab53b8829fe9b1e4dfec1ae1726f2942ce99fc73f400b"
+    },
+    {
+     "file": "T_MudWet_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_nor_dx_2k.jpg",
+     "md5": "01b622993acd5336838912b196fa2112",
+     "sha256": "9c7c9a7a47d28ce1a29aee834fa5c5afe210ef206390a329bc09476e13f30ddc"
+    },
+    {
+     "file": "T_MudWet_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_03/brown_mud_03_arm_2k.jpg",
+     "md5": "4e92d4c6b9766c4692317c8f6afa1a5e",
+     "sha256": "29dae9a0c85cb0b91bd8c9b878d184f36363472212bd6a02662f415627f06992"
+    }
+   ]
+  },
+  {
+   "name": "PaddySoil",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "brown_mud_02",
+   "page": "https://polyhaven.com/a/brown_mud_02",
+   "author": "Rob Tuytel",
+   "tile_metres": 1.3,
+   "parts": [
+    {
+     "file": "T_PaddySoil_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_diff_2k.jpg",
+     "md5": "a2dd06f0df9ce45cc0c5abdd6c1629b2",
+     "sha256": "5c735b1df784ab1990f4e209c55d27fa4e7a19508e40484ed5aa783266783726"
+    },
+    {
+     "file": "T_PaddySoil_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_nor_dx_2k.jpg",
+     "md5": "06f17ad703a25e62882d62dadc4c4bcf",
+     "sha256": "137ba24d476c0c698718a3f97a761214b9cfe1284fa4e78a37f1b6716762fbdb"
+    },
+    {
+     "file": "T_PaddySoil_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_02/brown_mud_02_arm_2k.jpg",
+     "md5": "1fda11c430cca29b3dcd51636f088557",
+     "sha256": "3a36675669ede2c2a85062b0201372acbafdfe14ae5e48efae3a2af85b039212"
+    }
+   ]
+  },
+  {
+   "name": "GroundBurnt",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "burned_ground_01",
+   "page": "https://polyhaven.com/a/burned_ground_01",
+   "author": "Rob Tuytel",
+   "tile_metres": 1.0,
+   "parts": [
+    {
+     "file": "T_GroundBurnt_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/burned_ground_01/burned_ground_01_diff_2k.jpg",
+     "md5": "4a7e6f863ebfa0dde4386c45a97a09ac",
+     "sha256": "3d7f67558e6ec57a50b56e196c37665ea4a1b3d7f8dc4049618f9002e08c109d"
+    },
+    {
+     "file": "T_GroundBurnt_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/burned_ground_01/burned_ground_01_nor_dx_2k.jpg",
+     "md5": "7cdb34a23ec644e447af7c4da3f3a32e",
+     "sha256": "227ccf4aefcaa546d23b8bf0147749329a279fdc9907e8cdcd5b90487095ea69"
+    },
+    {
+     "file": "T_GroundBurnt_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/burned_ground_01/burned_ground_01_arm_2k.jpg",
+     "md5": "7018eb4bd204571efad4eabb16ebd3c5",
+     "sha256": "74b8f7e351ed268c009457f9f2586632eb9339e08fe48a677c29a90783b19878"
+    }
+   ]
+  },
+  {
+   "name": "GrassWithered",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "withered_grass",
+   "page": "https://polyhaven.com/a/withered_grass",
+   "author": "Charlotte Baglioni",
+   "tile_metres": 2.0,
+   "parts": [
+    {
+     "file": "T_GrassWithered_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_diff_2k.jpg",
+     "md5": "503d5c7262c46351e5b0acdcc90dd30b",
+     "sha256": "0cf0fca68cbf4277199a2b9b7b3a8013357e4087247b1367f86d4a53b4fafa7e"
+    },
+    {
+     "file": "T_GrassWithered_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_nor_dx_2k.jpg",
+     "md5": "bafa7de23f1d210bf4a6546a6b84f44c",
+     "sha256": "ce7acf1b8436562d8edaa06bd79b56c724632a755041c414ce40093303753951"
+    },
+    {
+     "file": "T_GrassWithered_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/withered_grass/withered_grass_arm_2k.jpg",
+     "md5": "8d649cc74868ffaf11b34970ee2ff058",
+     "sha256": "0b4bfb6549a56c48f7239be7f520124b38e7842188b8d1d53b0a376686c40371"
+    }
+   ]
+  },
+  {
+   "name": "Stone",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "rock_boulder_dry",
+   "page": "https://polyhaven.com/a/rock_boulder_dry",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "tile_metres": 1.8,
+   "parts": [
+    {
+     "file": "T_Stone_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_dry/rock_boulder_dry_diff_2k.jpg",
+     "md5": "fbc9cf377db427f54381f463c0639e1f",
+     "sha256": "c66de7f7b48ef1ba542c17af780787ca6d43da2160a46ff3544dd9fcdf65ca30"
+    },
+    {
+     "file": "T_Stone_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_dry/rock_boulder_dry_nor_dx_2k.jpg",
+     "md5": "42754245d4c684620f263449cc6561d2",
+     "sha256": "d95f1b4972e7d83ab4b02688b28661b60b60f8991b50d4ea6e989e3221d01f47"
+    },
+    {
+     "file": "T_Stone_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_boulder_dry/rock_boulder_dry_arm_2k.jpg",
+     "md5": "acee3a43c7fc3bbe79c343cb3bb3b113",
+     "sha256": "9ef398eebef2a9477daa6a260ebe85003de0790bb7d8f7e5fd0d80b6943ea70e"
+    }
+   ]
+  },
+  {
+   "name": "BarkZelkova",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "japanese_zelkova_bark",
+   "page": "https://polyhaven.com/a/japanese_zelkova_bark",
+   "author": "Charlotte Baglioni",
+   "tile_metres": 1.8,
+   "parts": [
+    {
+     "file": "T_BarkZelkova_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_diff_2k.jpg",
+     "md5": "7c8131ad1a75ed8bf051386cd8dc44da",
+     "sha256": "143408857be7c593583e9a382988dca59b4043ab137b2444750fcb6f3ec0ea16"
+    },
+    {
+     "file": "T_BarkZelkova_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_nor_dx_2k.jpg",
+     "md5": "622826d171a002ae20808a844b3bdedf",
+     "sha256": "99cef73e8c8caa28532ae910e674dd9b15a3b91cc2fdfc5286d684f11ab1e2e5"
+    },
+    {
+     "file": "T_BarkZelkova_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_zelkova_bark/japanese_zelkova_bark_arm_2k.jpg",
+     "md5": "a5b0edc317ed539dee3f8ceb54f827ee",
+     "sha256": "ba27cbd75b1cb34b02a1cbbda9cb9d3330bdc259d0d420202cc2681e42ebfedf"
+    }
+   ]
+  },
+  {
+   "name": "IronRust",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "rust_coarse_01",
+   "page": "https://polyhaven.com/a/rust_coarse_01",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "tile_metres": 2.2,
+   "parts": [
+    {
+     "file": "T_IronRust_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rust_coarse_01/rust_coarse_01_diff_2k.jpg",
+     "md5": "c1f3d0f3e8ea08bfed17bd27a5bb4a45",
+     "sha256": "5b8801674fa53ff1b6f7853300f50aa7a1b31e69278554803bd957fe9fa7e392"
+    },
+    {
+     "file": "T_IronRust_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rust_coarse_01/rust_coarse_01_nor_dx_2k.jpg",
+     "md5": "483449fd1003164f867c2e442c5f539a",
+     "sha256": "33f39b5025035c6634da178b6af48867fbec9b74906886819c8923aaa8465e4e"
+    },
+    {
+     "file": "T_IronRust_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rust_coarse_01/rust_coarse_01_arm_2k.jpg",
+     "md5": "85be306b28a377c9a60217d107c3dcdf",
+     "sha256": "22f10597662e8d5268f79960d23c4a03790a2083f9f05d0680c3535152b26843"
+    }
+   ]
+  },
+  {
+   "name": "LinenIndigo",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "rough_linen",
+   "page": "https://polyhaven.com/a/rough_linen",
+   "author": "colormass, Rico Cilliers",
+   "tile_metres": 0.271,
+   "parts": [
+    {
+     "file": "LinenIndigo_2052_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_diff_2k.jpg",
+     "md5": "1287d4d1183c511e4adc55b8d006d763",
+     "sha256": "e71016e08dfebea1dd4e8a2a675e3b617a889a782af782f1abb795906f4db1b4",
+     "commit": false
+    },
+    {
+     "file": "LinenIndigo_2052_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_nor_dx_2k.jpg",
+     "md5": "e02b99570768b4a902f108b514437f82",
+     "sha256": "88ff1e7c4c5fb4a36f23d72c7a665173f6492114376d4414ab534f70f3e6ce9a",
+     "commit": false
+    },
+    {
+     "file": "LinenIndigo_2052_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_linen/rough_linen_arm_2k.jpg",
+     "md5": "e78a9e39e81a973cba797adfd83f9d88",
+     "sha256": "c5f29705fc1843c15f48ca187bec1d8b61bccb5859cbbf9a8b793eb172f0593b",
+     "commit": false
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_LinenIndigo_D.jpg",
+     "op": "resize",
+     "source": "LinenIndigo_2052_D.jpg",
+     "size": [
+      2048,
+      2048
+     ],
+     "sha256": "3efab9999285deae69fc0f258e7b560d36f81e3507ed09c6c8ba3b2faed3952a"
+    },
+    {
+     "file": "T_LinenIndigo_N.jpg",
+     "op": "resize",
+     "source": "LinenIndigo_2052_N.jpg",
+     "size": [
+      2048,
+      2048
+     ],
+     "sha256": "033a6c0d9c74539d0a09f0a11de167c088a6f7828a7095b84aa623b9ffd406ff"
+    },
+    {
+     "file": "T_LinenIndigo_ORM.jpg",
+     "op": "resize",
+     "source": "LinenIndigo_2052_ORM.jpg",
+     "size": [
+      2048,
+      2048
+     ],
+     "sha256": "1ac43c0e6ac5384497aa427585cb248f35cda9c0f6fc4b48a8fc8d260497eedf"
+    }
+   ]
+  },
+  {
+   "name": "Hemp",
+   "kind": "texture",
+   "provider": "polyhaven",
+   "asset": "hessian_380",
+   "page": "https://polyhaven.com/a/hessian_380",
+   "author": "colormass, Rico Cilliers",
+   "tile_metres": 0.274,
+   "parts": [
+    {
+     "file": "T_Hemp_D.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_diff_2k.jpg",
+     "md5": "4d5384ae026bfbe4aafe22c164e79e7a",
+     "sha256": "14a21d84cdd20cb3c64457b070d1ce220496e25652de063709ceed2ab453ee09"
+    },
+    {
+     "file": "T_Hemp_N.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_nor_dx_2k.jpg",
+     "md5": "f4753474c14811e4a0d9f41279ca9e59",
+     "sha256": "049978ddf7bddc4b6f57ad030d9dfd56ad5f9a0013244f6d9cca5240ec34ab70"
+    },
+    {
+     "file": "T_Hemp_ORM.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hessian_380/hessian_380_arm_2k.jpg",
+     "md5": "df0f76b2245077b85eba9a62866cd10e",
+     "sha256": "f37593fcc2e247b360aa8f6244618ca95c87d6b8caf3a6de5a97a5b1fa742b19"
+    }
+   ]
+  },
+  {
+   "name": "ThatchCut",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "ThatchedRoof001A",
+   "page": "https://ambientcg.com/a/ThatchedRoof001A",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=ThatchedRoof001A_2K-JPG.zip",
+   "archive": "ThatchedRoof001A_2K-JPG.zip",
+   "sha256": "05631e8dcf50fc6969638ac2c2ba9a5066ea0ed26ae05c15b3f7950857b382eb",
+   "parts": [
+    {
+     "file": "T_ThatchCut_D.jpg",
+     "member": "ThatchedRoof001A_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "267ae86a8fb25cbe0ada4eaecf535949dc300d6a4ca8ed3601847bad14539884"
+    },
+    {
+     "file": "T_ThatchCut_N.jpg",
+     "member": "ThatchedRoof001A_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "b453592b2db1dfc0997cfa94359df91cd299f1dc45013fb0ce2cb23c35203f45"
+    },
+    {
+     "file": "ThatchCut_Roughness.jpg",
+     "member": "ThatchedRoof001A_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "84d1e2739bca3be8aa75821883ff6039bf8ea7d542d4c59b3e51fa9a69b92254"
+    },
+    {
+     "file": "ThatchCut_AmbientOcclusion.jpg",
+     "member": "ThatchedRoof001A_2K-JPG_AmbientOcclusion.jpg",
+     "commit": false,
+     "sha256": "6effb969625d111808342b96401f0cce35e25d7472fc71f452222126ae1a2509"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_ThatchCut_ORM.jpg",
+     "op": "pack",
+     "roughness": "ThatchCut_Roughness.jpg",
+     "occlusion": "ThatchCut_AmbientOcclusion.jpg",
+     "sha256": "e98bfb958061aa1bf1e8adeb387e2aded393d6aee2fa1437dfd6836e6a2713e6"
+    }
+   ]
+  },
+  {
+   "name": "MudWall",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Ground071",
+   "page": "https://ambientcg.com/a/Ground071",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Ground071_2K-JPG.zip",
+   "archive": "Ground071_2K-JPG.zip",
+   "sha256": "5c741f38408b90e5afbaffb0c9059729ca917235d5d4b1ba61bb8a502c802c26",
+   "parts": [
+    {
+     "file": "T_MudWall_D.jpg",
+     "member": "Ground071_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "e842a27e8a832e27eb04b4f7886db45099af952099f8b57d300552e75c808b1d"
+    },
+    {
+     "file": "T_MudWall_N.jpg",
+     "member": "Ground071_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "b1257ee2b98f6286979118936acf66fa48932b17ab644cf823b5885e5f396c02"
+    },
+    {
+     "file": "MudWall_Roughness.jpg",
+     "member": "Ground071_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "e7821425eb9f1bdd6ca545cd254ae6c3ef2a3a0485c8a2ec326b1b923564bdfb"
+    },
+    {
+     "file": "MudWall_AmbientOcclusion.jpg",
+     "member": "Ground071_2K-JPG_AmbientOcclusion.jpg",
+     "commit": false,
+     "sha256": "d7019c2ff1169d9e127477ffa9905e495edd89b8bb118c372f03c6f77e949f0e"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_MudWall_ORM.jpg",
+     "op": "pack",
+     "roughness": "MudWall_Roughness.jpg",
+     "occlusion": "MudWall_AmbientOcclusion.jpg",
+     "sha256": "631a800941600e6e25c5012d8d589ec34b153f4108e47f97bbbb3c5a03db4f91"
+    }
+   ]
+  },
+  {
+   "name": "PlasterAged",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Plaster007",
+   "page": "https://ambientcg.com/a/Plaster007",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Plaster007_2K-JPG.zip",
+   "archive": "Plaster007_2K-JPG.zip",
+   "sha256": "3dab115cfc492ca0ca0e2ec989a9dd1ccb3681b76c3eb3d0ac069192998a231c",
+   "parts": [
+    {
+     "file": "T_PlasterAged_D.jpg",
+     "member": "Plaster007_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "8beca526f03dfaa073a806d1adbab4a4134892914a409c023fddafeb6b970b23"
+    },
+    {
+     "file": "T_PlasterAged_N.jpg",
+     "member": "Plaster007_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "186e62be04865587c9ae035686f05028559f8d2e6fef79b24e74f8c98ad2c5f7"
+    },
+    {
+     "file": "PlasterAged_Roughness.jpg",
+     "member": "Plaster007_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "77844313b7f1b67bd86c7c10bc9e53377511812eeedd1e32242a060f4c3b9d86"
+    },
+    {
+     "file": "PlasterAged_AmbientOcclusion.jpg",
+     "member": "Plaster007_2K-JPG_AmbientOcclusion.jpg",
+     "commit": false,
+     "sha256": "407018b4272f2fc0aaadee7e8d20e8ca3bcc15bb9adce9820cf3ea4a436ed469"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_PlasterAged_ORM.jpg",
+     "op": "pack",
+     "roughness": "PlasterAged_Roughness.jpg",
+     "occlusion": "PlasterAged_AmbientOcclusion.jpg",
+     "sha256": "0ddb1846a2f08a7e9f9fcec77af49683fa8fce11ef94d742fd04974e64a1d4da"
+    }
+   ]
+  },
+  {
+   "name": "IronForged",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Metal021",
+   "page": "https://ambientcg.com/a/Metal021",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Metal021_2K-JPG.zip",
+   "archive": "Metal021_2K-JPG.zip",
+   "sha256": "ac6a3ec4531304248f19b09df30dcd6b30779f804d902537364c5fad3f379f85",
+   "parts": [
+    {
+     "file": "T_IronForged_D.jpg",
+     "member": "Metal021_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "84f5f017c4fae4fb381b4d59f13fbf29e7d622568b3a1f037f8a453b50d50454"
+    },
+    {
+     "file": "T_IronForged_N.jpg",
+     "member": "Metal021_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "94ba1bab29774ca8d6ebfbbb75d6110a1747c5b7d860b8bc54133867fab2793b"
+    },
+    {
+     "file": "IronForged_Roughness.jpg",
+     "member": "Metal021_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "1104f0807361730e7d46ca399609b6884c65d774765cae8b9cdc5679620fe69a"
+    },
+    {
+     "file": "IronForged_Metalness.jpg",
+     "member": "Metal021_2K-JPG_Metalness.jpg",
+     "commit": false,
+     "sha256": "56da078ad1398fd25a48fbcbe30ff4ee2396b53a22f57caa8deca4f48783df49"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_IronForged_ORM.jpg",
+     "op": "pack",
+     "roughness": "IronForged_Roughness.jpg",
+     "metalness": "IronForged_Metalness.jpg",
+     "sha256": "0bb44b5d828c985b3878d12947cb3e6959c7ae2b57507278e6e0ec29fec82556"
+    }
+   ]
+  },
+  {
+   "name": "SteelBlade",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Metal055A",
+   "page": "https://ambientcg.com/a/Metal055A",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Metal055A_2K-JPG.zip",
+   "archive": "Metal055A_2K-JPG.zip",
+   "sha256": "f3d4d3e7b5fbe47ee311f760b22d81fbd677a824f04c2c93a9d9aaa57fc4614f",
+   "parts": [
+    {
+     "file": "T_SteelBlade_D.jpg",
+     "member": "Metal055A_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "89d22cbcfcb93f99d8a701e3a3c5b0f3f4d1ab94111ab5eff57fee3fdded3c13"
+    },
+    {
+     "file": "T_SteelBlade_N.jpg",
+     "member": "Metal055A_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "5f9a1f5344760fd77648c010c07d0c69c73018c9a0a553a46f0c165f973fed9b"
+    },
+    {
+     "file": "SteelBlade_Roughness.jpg",
+     "member": "Metal055A_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "b35d7663ba7a7028d007a667961d72b1ca34a541c10d28d00c833147f3ecebba"
+    },
+    {
+     "file": "SteelBlade_Metalness.jpg",
+     "member": "Metal055A_2K-JPG_Metalness.jpg",
+     "commit": false,
+     "sha256": "2cfd01d8098740b27796d5cdd4202446834821d20b4db6d00190cf3927689ca8"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_SteelBlade_ORM.jpg",
+     "op": "pack",
+     "roughness": "SteelBlade_Roughness.jpg",
+     "metalness": "SteelBlade_Metalness.jpg",
+     "sha256": "5b304e98ac4eb13103af10b84900604ead82cfd99df1a7a83a0b406ee183ca25"
+    }
+   ]
+  },
+  {
+   "name": "Lacquer",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Metal063",
+   "page": "https://ambientcg.com/a/Metal063",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Metal063_2K-JPG.zip",
+   "archive": "Metal063_2K-JPG.zip",
+   "sha256": "4c4a995457002ff5288c337254893d3bd42bdd13cecba3e3dadf84e71ebae4a6",
+   "parts": [
+    {
+     "file": "T_Lacquer_D.jpg",
+     "member": "Metal063_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "c6c93446af0620f65594fc9472d9f347983a7686b6e4509b084b0ecc10d7c2ac"
+    },
+    {
+     "file": "T_Lacquer_N.jpg",
+     "member": "Metal063_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "a807cb730c40f92b5495333591ee200ab0ab8c50b95c3026eff0895647e12542"
+    },
+    {
+     "file": "Lacquer_Roughness.jpg",
+     "member": "Metal063_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "32ce62d9bf51cc2690211a57856650b169400409e73c9cb31ebd0d7a2f7bdd2b"
+    },
+    {
+     "file": "Lacquer_Metalness.jpg",
+     "member": "Metal063_2K-JPG_Metalness.jpg",
+     "commit": false,
+     "sha256": "9f85ff589e2260aad853118a5a1efb80a9a252e7831a9942fcc6a4d8db4900cb"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_Lacquer_ORM.jpg",
+     "op": "pack",
+     "roughness": "Lacquer_Roughness.jpg",
+     "metalness": "Lacquer_Metalness.jpg",
+     "sha256": "068c1d8014fe3626803d8a654f905c3ca51c0bc81bd7ecaaadf2b94055686c6d"
+    }
+   ]
+  },
+  {
+   "name": "Rope",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Rope001",
+   "page": "https://ambientcg.com/a/Rope001",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Rope001_2K-JPG.zip",
+   "archive": "Rope001_2K-JPG.zip",
+   "sha256": "598e49d2007e02e3d801050c33617e9359df4a91f94dfd98cb5dee36548ab9db",
+   "parts": [
+    {
+     "file": "T_Rope_D.jpg",
+     "member": "Rope001_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "b3c6341dd0dbda13747fa4c652eb53a3774900368899b89bb1286475a13a4808"
+    },
+    {
+     "file": "T_Rope_N.jpg",
+     "member": "Rope001_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "a9c4ceef4ef13321ab2033f6716637cff7cc3e47b111a95cd6d792ba6af4fc3b"
+    },
+    {
+     "file": "Rope_Roughness.jpg",
+     "member": "Rope001_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "73bfe960cf7210623b9c11fd8da1a090115dfa075d946d4bb3177de2cfb52cfb"
+    },
+    {
+     "file": "Rope_Metalness.jpg",
+     "member": "Rope001_2K-JPG_Metalness.jpg",
+     "commit": false,
+     "sha256": "b2875438bec606de909a3211fb014b5d9f58760e5f08edb5091a1e9f0ec65da6"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_Rope_ORM.jpg",
+     "op": "pack",
+     "roughness": "Rope_Roughness.jpg",
+     "metalness": "Rope_Metalness.jpg",
+     "sha256": "5ac4a7cae70458971139019fd1cab412d2982b7237129d908a48a297bd3bbf83"
+    }
+   ]
+  },
+  {
+   "name": "Linen",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Fabric066",
+   "page": "https://ambientcg.com/a/Fabric066",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Fabric066_2K-JPG.zip",
+   "archive": "Fabric066_2K-JPG.zip",
+   "sha256": "7af520fce64a91a7c0eeb89a6b4e02d0c57da8c886a44ec2b5d8624eb4688be6",
+   "parts": [
+    {
+     "file": "T_Linen_D.jpg",
+     "member": "Fabric066_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "2ba824b87d5bb850ffaf57f12ab51cd6a8d35f8489d8e1efb4735c1e04d97657"
+    },
+    {
+     "file": "T_Linen_N.jpg",
+     "member": "Fabric066_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "183bc867e881c6cc1dd87b3e01a7deb7bbc1dd44e9366a676c2c8827116fecb9"
+    },
+    {
+     "file": "Linen_Roughness.jpg",
+     "member": "Fabric066_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "75a5d49541674b28e3269105ab0b34f4fb9cf9509c98c0b9d2a0c6045ea41a5f"
+    },
+    {
+     "file": "Linen_AmbientOcclusion.jpg",
+     "member": "Fabric066_2K-JPG_AmbientOcclusion.jpg",
+     "commit": false,
+     "sha256": "1f85bb2cde688c2989615c3e3415ce91303c8c21dabd4cc39253529d20ab0350"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_Linen_ORM.jpg",
+     "op": "pack",
+     "roughness": "Linen_Roughness.jpg",
+     "occlusion": "Linen_AmbientOcclusion.jpg",
+     "sha256": "24c9d61cca464b58d822cfefac0c41eeb78b8906811b08c7b295999b0ddffe69"
+    }
+   ]
+  },
+  {
+   "name": "Bamboo",
+   "kind": "texture",
+   "provider": "ambientcg",
+   "asset": "Bamboo001C",
+   "page": "https://ambientcg.com/a/Bamboo001C",
+   "author": "ambientCG",
+   "url": "https://ambientcg.com/get?file=Bamboo001C_2K-JPG.zip",
+   "archive": "Bamboo001C_2K-JPG.zip",
+   "sha256": "c7a1d25bbf87996c2aa9b0ebc506dc8b553b1d59c2be836f9d799793b6cd94b5",
+   "parts": [
+    {
+     "file": "T_Bamboo_D.jpg",
+     "member": "Bamboo001C_2K-JPG_Color.jpg",
+     "commit": true,
+     "sha256": "8f4622087d7412f2d4fcd843be044e34f3bdbf0e4647cfdf01257d9bb4036c57"
+    },
+    {
+     "file": "T_Bamboo_N.jpg",
+     "member": "Bamboo001C_2K-JPG_NormalDX.jpg",
+     "commit": true,
+     "sha256": "032825c9145ead13eada6354b140c16c2da9c013695dcd33a8fe0a38d847629d"
+    },
+    {
+     "file": "Bamboo_Roughness.jpg",
+     "member": "Bamboo001C_2K-JPG_Roughness.jpg",
+     "commit": false,
+     "sha256": "eb33922b13ca3bac8044a788dc141284b8dcb438f72fcbf502b42f91e38428c8"
+    },
+    {
+     "file": "Bamboo_AmbientOcclusion.jpg",
+     "member": "Bamboo001C_2K-JPG_AmbientOcclusion.jpg",
+     "commit": false,
+     "sha256": "564c05cc3f48fc5b94f4964f2e288decf8db25272af401b181445fb406fdb9f9"
+    }
+   ],
+   "derived": [
+    {
+     "file": "T_Bamboo_ORM.jpg",
+     "op": "pack",
+     "roughness": "Bamboo_Roughness.jpg",
+     "occlusion": "Bamboo_AmbientOcclusion.jpg",
+     "sha256": "21294b7dca61d40fde97317901fe05558aa3ccdc43d23a93cf81ee55bf7024cf"
+    }
+   ]
+  },
+  {
+   "name": "OvercastDay",
+   "kind": "hdri",
+   "provider": "polyhaven",
+   "asset": "overcast_soil",
+   "page": "https://polyhaven.com/a/overcast_soil",
+   "author": "Sergej Majboroda",
+   "parts": [
+    {
+     "file": "HDRI_OvercastDay.hdr",
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/overcast_soil_2k.hdr",
+     "md5": "2ce2de5d4e7a31286e249ccec631707b",
+     "sha256": "fca17ff8eb5836bf954deaf3d5b8feb7b42b4aedd614fe88fc4996be6bae21a9"
+    }
+   ]
+  },
+  {
+   "name": "MoonNight",
+   "kind": "hdri",
+   "provider": "polyhaven",
+   "asset": "kloppenheim_02_puresky",
+   "page": "https://polyhaven.com/a/kloppenheim_02_puresky",
+   "author": "Greg Zaal, Jarod Guest",
+   "parts": [
+    {
+     "file": "HDRI_MoonNight.hdr",
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/kloppenheim_02_puresky_2k.hdr",
+     "md5": "60bfe04a56522962933359cf4410f32c",
+     "sha256": "e06091a38c4c778b06123ba13dca8f2c91a21c13c14eec91048c5003815d21b8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "id": "room_ch4_horse_fence", "map": "/Game/Hata/Maps/Ch4/L_ch4_horse_fence", "kind": "combat", "name": "马防栅",
+ "design": {
+  "silhouette": "A bare plain under a white sky, cut from one side to the other by a comb of pointed posts. Nothing else stands upright in this land.",
+  "landmark": "The gap in the middle of the fence, wide enough for one man at a run, and next to it the dark door of a house among the pale rails.",
+  "fight": "A charge ends at the rails, an arrow flies through them. The flag stands inside, where the bow reaches it, or outside, where the horsemen do; and round either end of the fence somebody can always come.",
+  "story": "They built it last night out of what the village had. A house door with a hole for the cat is nailed between two posts, and the post beside it was somebody's gatepost: a sparrow is cut into its back. The cart with the rest of the houses is still being unloaded."
+ },
+ "light": {"preset": "overcast", "sky": {"nits": 2500, "turn": 0.82, "horizon": [0.96, 0.98, 1], "zenith": [0.93, 0.97, 1.05], "cap": 12000, "low": 0.175}, "sun": {"yaw": -60, "pitch": -52, "lux": 3600, "temperature": 6000, "angle": 8}, "fog": {"density": 0.012, "falloff": 0.05, "luminance": [1180, 1240, 1290], "start": 8, "max": 0.96}, "ev": 10.45, "saturation": 0.92},
+ "ground": {"layers": ["soil", "ridgegrass", "mud", "stone"], "noise": 0.05, "seed": 457, "forest": [0.04, 0.044, 0.03], "loose": 1},
+ "hills": {"start": 120, "rise": 26, "open": [[0, 60], [180, 60]], "horizon": 0.46},
+ "height": [
+  {"at": [0, 0], "r": 13, "soft": 8, "to": 0}, {"path": [[5.4, -120], [5.4, -46], [5.4, -16.5]], "width": 0.8, "soft": 1.4, "by": -0.55}, {"path": [[5.4, 16.5], [5.4, 46], [5.4, 120]], "width": 0.8, "soft": 1.4, "by": -0.55},
+  {"at": [38, -34], "r": 8, "soft": 26, "by": 2.4}, {"at": [52, 26], "r": 9, "soft": 30, "by": 2.8}, {"at": [-34, 30], "r": 8, "soft": 26, "by": 2}, {"at": [-30, -36], "r": 8, "soft": 24, "by": 2.2}
+ ],
+ "paint": [
+  {"area": [[-70, -70], [-14, -70], [-16, -20], [-14, -11], [-70, -9]], "soft": 3, "ragged": 2, "layer": 1}, {"area": [[-70, 9], [-14, 11], [-16, 24], [-14, 80], [-70, 80]], "soft": 3, "ragged": 2, "layer": 1},
+  {"area": [[8, -90], [100, -90], [100, -20], [34, -16], [14, -12.5]], "soft": 4, "ragged": 3, "layer": 1, "amount": 0.9},
+  {"area": [[14, 13], [34, 20], [100, 26], [100, 100], [10, 100]], "soft": 4, "ragged": 3, "layer": 1, "amount": 0.9},
+  {"path": [[4, -6], [10, -9.4], [17, -13], [30, -17], [50, -19]], "width": 1.5, "soft": 1.5, "layer": 2, "ragged": 0.7, "amount": 0.85},
+  {"path": [[-22, 0.4], [-10, 0], [2, 0], [14, 0.3], [26, 1.6], [44, 1], [70, 4]], "width": 1.9, "soft": 1.5, "layer": 2, "ragged": 0.7, "amount": 0.85},
+  {"path": [[4, 6], [10, 9.2], [17, 13.4], [28, 19], [46, 24]], "width": 1.5, "soft": 1.5, "layer": 2, "ragged": 0.7, "amount": 0.85},
+  {"path": [[3.2, -10], [3.2, 10]], "width": 1.5, "soft": 1.4, "ragged": 1, "layer": 2, "amount": 0.6}, {"at": [5.6, -2.2], "r": 0.9, "soft": 1.2, "ragged": 1.0, "layer": "wet", "amount": 0.8},
+  {"at": [-3.6, 2.4], "r": 0.7, "soft": 1.2, "ragged": 0.92, "layer": "wet", "amount": 0.75}, {"at": [8.8, 3.4], "r": 1.1, "soft": 1.2, "ragged": 1.0, "layer": "wet", "amount": 0.8}, {"at": [-8, -1.8], "r": 0.6, "soft": 1, "ragged": 0.86, "layer": "wet", "amount": 0.7},
+  {"path": [[5.4, -60], [5.4, -17]], "width": 0.5, "soft": 0.7, "layer": "wet", "amount": 0.85}, {"path": [[5.4, 17], [5.4, 60]], "width": 0.5, "soft": 0.7, "layer": "wet", "amount": 0.85}
+ ],
+ "clear": [
+  {"area": [[-70, -70], [110, -70], [110, 70], [-70, 70]], "soft": 12, "ragged": 5}
+ ],
+ "walk": [[-18.2, -2.8], [-14, -4], [-11.6, -8.6], [-7, -11.4], [0, -12.2], [6, -11.8], [11, -9.8], [14, -7], [15.6, -2.6], [15.6, 3], [14, 7.4], [11, 10.2], [6, 12], [0, 12.4], [-7, 11.4], [-11.6, 8.4], [-14, 4.2], [-18.2, 3.4]],
+ "fight": [0.8, 0, 10.6],
+ "things": [
+  {"m": "RedFence_D", "at": [1.8, -1.25], "yaw": -90}, {"m": "RedFence_A", "at": [1.8, -5.25], "yaw": -90}, {"m": "RedFence_A", "at": [1.8, 5.25], "yaw": -90}, {"m": "RedFence_A", "at": [1.8, 9.25], "yaw": -90},
+  {"m": "RedFence_A", "at": [1.8, -14.6], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [1.8, -18.6], "yaw": -90, "solid": false}, {"m": "RedFence_C", "at": [1.92, -22.6], "yaw": -88.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.62, -26.6], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [1.8, -30.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.1, -34.6], "yaw": -88.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, -42.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.28, -46.6], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [1.26, -50.6], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, -54.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.46, -58.6], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [1.08, -62.6], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, -66.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.64, -70.6], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [0.9, -74.6], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, -78.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.82, -82.6], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [0.72, -86.6], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, -90.6], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [1.8, 18.8], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [1.8, 22.8], "yaw": -90, "solid": false},
+  {"m": "RedFence_A", "at": [1.92, 26.8], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [1.62, 30.8], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [2.1, 38.8], "yaw": -88.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.44, 42.8], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [1.8, 46.8], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.28, 50.8], "yaw": -88.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.26, 54.8], "yaw": -91.5, "solid": false}, {"m": "RedFence_A", "at": [1.8, 58.8], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [1.08, 66.8], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, 70.8], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.64, 74.8], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [0.9, 78.8], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, 82.8], "yaw": -90, "solid": false}, {"m": "RedFence_A", "at": [2.82, 86.8], "yaw": -88.5, "solid": false}, {"m": "RedFence_A", "at": [0.72, 90.8], "yaw": -91.5, "solid": false},
+  {"m": "RedFence_A", "at": [1.8, 94.8], "yaw": -90, "solid": false}, {"m": "LogPile_A", "at": [-5, -6.4], "yaw": 74, "cover": 0, "r": 1.15},
+  {"m": "RockRiver_C", "at": [-4.4, 6.6], "yaw": 30, "s": 1.05, "cover": 0, "r": 1.1, "mats": {"MI_Stone": "MI_StoneMossy"}}, {"m": "WorksSoil_A", "at": [7, 3.6], "yaw": 20, "cover": 0, "r": 1},
+  {"m": "RoadBales_B", "at": [7.3, -5.1], "yaw": 78, "cover": 0, "r": 0.95}, {"m": "Cart_A", "at": [-8.6, 8.6], "yaw": -28, "post": 1},
+  {"m": "RoadGateLeaf_A", "at": [-8.9, 8.1, 0.86], "yaw": -30, "pitch": 0, "roll": 88, "solid": false}, {"m": "RoadGateLeaf_A", "at": [-8.7, 8.5, 0.98], "yaw": -24, "roll": 88, "solid": false, "s": 0.94},
+  {"m": "WorksPlanks_A", "at": [-7, 10.6], "yaw": -14, "post": 0.8}, {"m": "RedStool_A", "at": [-6, 9.2], "yaw": 60, "solid": false}, {"m": "WoodBucket", "at": [-1.6, -10.6], "yaw": 10, "post": 0.2},
+  {"m": "NawaLoop_A", "at": [0.6, -2, 0.03], "yaw": 40, "solid": false}, {"m": "NawaLoop_A", "at": [-0.2, 3.2, 0.03], "yaw": 140, "solid": false}, {"m": "RedFence_B", "at": [-11.4, -9.6], "yaw": 36, "solid": false},
+  {"m": "Cairns_A", "at": [24, 4.4], "yaw": 30, "solid": false}, {"m": "StakeOld_A", "at": [-3.6, -9.6, 0.06], "yaw": 96, "pitch": 90, "s": 1.3, "solid": false},
+  {"m": "StakeOld_A", "at": [-3.36, -9.65, 0.08], "yaw": 99, "pitch": 90, "s": 1.3, "solid": false}, {"m": "StakeOld_A", "at": [-3.12, -9.7, 0.06], "yaw": 102, "pitch": 90, "s": 1.3, "solid": false},
+  {"m": "StakeOld_A", "at": [-2.88, -9.75, 0.08], "yaw": 96, "pitch": 90, "s": 1.3, "solid": false}, {"m": "StakeOld_A", "at": [-2.64, -9.8, 0.06], "yaw": 99, "pitch": 90, "s": 1.3, "solid": false},
+  {"m": "StakeOld_A", "at": [-2.4, -9.85, 0.08], "yaw": 102, "pitch": 90, "s": 1.3, "solid": false}, {"m": "StakeOld_A", "at": [-2.16, -9.9, 0.06], "yaw": 96, "pitch": 90, "s": 1.3, "solid": false},
+  {"m": "Shield", "at": [-1.2, 6.6], "face": 10, "post": 0.45}, {"m": "Shield", "at": [-0.6, -7.4], "face": -6, "post": 0.45}, {"m": "RiceBale", "at": [-1.9, 7.6], "yaw": 30, "post": 0.4}
+ ],
+ "rows": [],
+ "plants": [
+  {"m": "RiceStubble", "area": [[-13, -20], [16, -20], [16, 20], [-13, 20]], "every": 0.42, "line": 0, "s": [0.8, 1.25], "not": [{"path": [[4, -6], [10, -9.4], [17, -13], [30, -17], [50, -19]], "width": 1.8, "soft": 0.9}, {"path": [[-22, 0.4], [-10, 0], [2, 0], [14, 0.3], [26, 1.6], [44, 1], [70, 4]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6], [10, 9.2], [17, 13.4], [28, 19], [46, 24]], "width": 1.8, "soft": 0.9}, {"path": [[1.8, -10], [1.8, 10]], "width": 1.2, "soft": 0.8}]},
+  {"m": "RiceStubble", "area": [[16, -16], [48, -24], [48, 30], [16, 18]], "every": 0.78, "line": 0, "s": [1, 1.5], "not": [{"path": [[4, -6], [10, -9.4], [17, -13], [30, -17], [50, -19]], "width": 1.8, "soft": 0.9}, {"path": [[-22, 0.4], [-10, 0], [2, 0], [14, 0.3], [26, 1.6], [44, 1], [70, 4]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6], [10, 9.2], [17, 13.4], [28, 19], [46, 24]], "width": 1.8, "soft": 0.9}], "seed": 3},
+  {"m": "RiceStubble", "area": [[-13, 20], [16, 20], [34, 60], [-13, 60]], "every": 0.95, "line": 0, "s": [1, 1.5], "seed": 5},
+  {"m": "RiceStubble", "area": [[-13, -20], [16, -20], [34, -60], [-13, -60]], "every": 0.95, "line": 0, "s": [1, 1.5], "seed": 6},
+  {"use": "tufts", "path": [[1.8, -14], [1.8, -60]], "width": 1.4, "every": 0.6, "s": [0.8, 1.6], "clump": 0.3}, {"use": "tufts", "path": [[1.8, 14], [1.8, 60]], "width": 1.4, "every": 0.6, "s": [0.8, 1.6], "clump": 0.3, "seed": 2},
+  {"use": "tufts", "on": 1, "area": [[-34, -34], [40, -34], [40, 34], [-34, 34]], "every": 0.75, "s": [0.9, 1.9], "clump": 0.35, "seed": 7, "not": [{"path": [[4, -6], [10, -9.4], [17, -13], [30, -17], [50, -19]], "width": 1.8, "soft": 0.9}, {"path": [[-22, 0.4], [-10, 0], [2, 0], [14, 0.3], [26, 1.6], [44, 1], [70, 4]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6], [10, 9.2], [17, 13.4], [28, 19], [46, 24]], "width": 1.8, "soft": 0.9}]},
+  {"use": "susuki", "on": 1, "area": [[-34, -34], [50, -40], [50, 40], [-34, 34]], "every": 1.5, "clump": 0.6, "s": [0.8, 1.3], "seed": 8, "not": [{"path": [[4, -6], [10, -9.4], [17, -13], [30, -17], [50, -19]], "width": 1.8, "soft": 0.9}, {"path": [[-22, 0.4], [-10, 0], [2, 0], [14, 0.3], [26, 1.6], [44, 1], [70, 4]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6], [10, 9.2], [17, 13.4], [28, 19], [46, 24]], "width": 1.8, "soft": 0.9}]},
+  {"use": "tufts", "area": [[-11, -11], [14, -11], [14, 11], [-11, 11]], "every": 1.3, "s": [0.4, 0.9], "clump": 0.6, "seed": 9},
+  {"use": "susuki", "ring": [44, 95], "every": 3.2, "clump": 0.55, "s": [1.1, 1.9], "seed": 10, "open": [[0, 30]]},
+  {"use": "cedars", "ring": [165, 300], "every": 8.5, "open": [[0, 34], [180, 24]], "mats": {"MI_LeafCedar": "MI_RoomLeafCedarDark"}}
+ ],
+ "smoke": [
+  {"at": [70, 38, 2], "drift": [9, -4], "tall": 26, "size": 4, "amount": 0.22, "speed": 0.02, "shade": 0.55}, {"at": [88, -30, 2], "drift": [10, -4], "tall": 30, "size": 4.5, "amount": 0.2, "speed": 0.02, "shade": 0.55}
+ ],
+ "markers": {
+  "start": [-12, 0.4, 0],
+  "enemies": [[8.4, 0.6, 180], [11.8, -3.6, 175], [5.4, -5.6, 165], [11.4, 4.2, 185], [5.6, 5.4, 195], [9.4, -7, 160], [9.2, 7.8, 200], [13.2, 0.4, 180], [3.6, -9.8, 130], [3.8, 9.9, 230]],
+  "doors": [[11.4, -7.8, 155], [14.4, 0.3, 180], [11.4, 8.2, 205]],
+  "look": [{"id": "line_ch4_room_fence_01", "at": [1.7, -3.62, 0.85]}, {"id": "line_ch4_room_fence_cat_01", "at": [1.75, -3.38, 0.18]}],
+  "reward": [-3, 0.4, 0],
+  "listen": [0, 0, 16]
+ },
+ "shots": {
+  "game": [-7, 0.2, 0],
+  "fight": [-2.2, -1.2, -12],
+  "close": [-0.4, -3, -12],
+  "wide": {"eye": [-14, 8, 7], "look": [4, -1, 0.6], "fov": 80}
+ }
+}

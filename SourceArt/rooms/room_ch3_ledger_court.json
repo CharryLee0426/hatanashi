@@ -1,0 +1,73 @@
+{
+ "id": "room_ch3_ledger_court",
+ "map": "/Game/Hata/Maps/Ch3/L_ch3_ledger_court",
+ "kind": "boss",
+ "name": "账所中庭",
+ "design": {
+  "silhouette": "White sand under the moon, shut in by a dark gallery on one side and the great dry wall of the keep on the other, with four stone lanterns at its corners.",
+  "landmark": "The empty raked square itself; there is nothing in it but the marks of the rake.",
+  "fight": "Nothing to stand behind for them or for him, and two who fight as one: the sand shows every step, the lanterns light both, and one has to get them out of line.",
+  "story": "The sand was raked for the night and nobody was to cross it before the morning. The gallery is dark but for one lamp that somebody has put down and forgotten, and the paper doors stand open a hand wide."
+ },
+ "light": {"preset": "night", "ev": 2.45, "sky": {"nits": 4.6, "turn": 0.2375}, "sun": {"yaw": 40, "pitch": -34, "lux": 11.5, "temperature": 7600, "angle": 0.6}, "sky_scale": 2.2, "fog": {"density": 0.008, "luminance": [0.5, 0.62, 0.88]}},
+ "ground": {"layers": ["grass", "gravel", "lime", "stone"], "noise": 0.012, "seed": 719, "forest": [0.03, 0.036, 0.028], "loose": 1},
+ "hills": {"start": 70, "rise": 26, "horizon": 0.5},
+ "height": [
+  {"area": [[-60, -60], [60, -60], [60, 60], [-60, 60]], "soft": 2.0, "to": 0.0}
+ ],
+ "paint": [
+  {"area": [[-16, -14], [15, -14], [15, 13.2], [-16, 13.2]], "soft": 0.4, "layer": 1}, {"area": [[-13.2, -11], [12.4, -11], [12.4, 11], [-13.2, 11]], "soft": 0.25, "layer": 2}, {"path": [[-60, 0], [-15, 0]], "width": 2.2, "soft": 0.8, "ragged": 0.4, "layer": 1}, {"path": [[-14, 12.0], [12, 12.0]], "width": 0.35, "soft": 0.4, "ragged": 0.3, "layer": 0, "amount": 0.8}
+ ],
+ "walk": [[-14.6, -1.5], [-13.2, -2.2], [-13.2, -10.7], [12.0, -10.7], [12.0, 10.7], [-13.2, 10.7], [-13.2, 2.2], [-14.6, 1.5]],
+ "fight": [0.6, 0.0, 11.0],
+ "things": [
+  {"m": "KeepShoji_B", "at": [-14, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [-14, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-14, -12.9], "z": 0.45}, {"m": "KeepFusuma_A", "at": [-12, -12.9], "z": 0.45}, {"m": "KeepHeader_C", "at": [-12, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-12, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [-10, -12.9], "z": 0.45},
+  {"m": "KeepHeader_D", "at": [-10, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-10, -12.9], "z": 0.45}, {"m": "KeepWall_B", "at": [-8, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [-8, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-8, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [-6, -12.9], "z": 0.45}, {"m": "KeepHeader_C", "at": [-6, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-6, -12.9], "z": 0.45},
+  {"m": "KeepShoji_A", "at": [-4, -12.9], "z": 0.45}, {"m": "KeepHeader_D", "at": [-4, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-4, -12.9], "z": 0.45}, {"m": "KeepFusuma_A", "at": [-2, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [-2, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [-2, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [0, -12.9], "z": 0.45}, {"m": "KeepHeader_C", "at": [0, -12.9], "z": 0.45},
+  {"m": "KeepPost_A", "at": [0, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [2, -12.9], "z": 0.45}, {"m": "KeepHeader_D", "at": [2, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [2, -12.9], "z": 0.45}, {"m": "KeepWall_B", "at": [4, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [4, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [4, -12.9], "z": 0.45}, {"m": "KeepFusuma_A", "at": [6, -12.9], "z": 0.45},
+  {"m": "KeepHeader_C", "at": [6, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [6, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [8, -12.9], "z": 0.45}, {"m": "KeepHeader_D", "at": [8, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [8, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [10, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [10, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [10, -12.9], "z": 0.45},
+  {"m": "KeepFusuma_A", "at": [12, -12.9], "z": 0.45}, {"m": "KeepHeader_C", "at": [12, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [12, -12.9], "z": 0.45}, {"m": "KeepShoji_B", "at": [14, -12.9], "z": 0.45}, {"m": "KeepHeader_D", "at": [14, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [14, -12.9], "z": 0.45}, {"m": "KeepWall_B", "at": [16, -12.9], "z": 0.45}, {"m": "KeepHeader_A", "at": [16, -12.9], "z": 0.45},
+  {"m": "KeepPost_A", "at": [16, -12.9], "z": 0.45}, {"m": "KeepPost_A", "at": [18, -12.9], "z": 0.45}, {"m": "KeepBeam_B", "at": [-14, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [-10, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [-6, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [-2, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [2, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [6, -12.9], "z": 4.05},
+  {"m": "KeepBeam_B", "at": [10, -12.9], "z": 4.05}, {"m": "KeepBeam_B", "at": [14, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [-14, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [-14, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [-10, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [-10, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [-6, -12.9], "solid": true},
+  {"m": "KeepEaves_A", "at": [-6, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [-2, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [-2, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [2, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [2, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [6, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [6, -12.9], "z": 4.05},
+  {"m": "KeepVeranda_A", "at": [10, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [10, -12.9], "z": 4.05}, {"m": "KeepVeranda_A", "at": [14, -12.9], "solid": true}, {"m": "KeepEaves_A", "at": [14, -12.9], "z": 4.05}, {"m": "KeepSandEdge_A", "at": [-14, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-12, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-10, -11.1], "solid": false},
+  {"m": "KeepSandEdge_A", "at": [-8, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-6, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-4, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-2, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [0, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [2, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [4, -11.1], "solid": false},
+  {"m": "KeepSandEdge_A", "at": [6, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [8, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [10, -11.1], "solid": false}, {"m": "KeepSandEdge_A", "at": [-12, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [-10, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [-8, 11.1], "yaw": 180, "solid": false},
+  {"m": "KeepSandEdge_A", "at": [-6, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [-4, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [-2, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [0, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [2, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [4, 11.1], "yaw": 180, "solid": false},
+  {"m": "KeepSandEdge_A", "at": [6, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [8, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [10, 11.1], "yaw": 180, "solid": false}, {"m": "KeepSandEdge_A", "at": [12, 11.1], "yaw": 180, "solid": false}, {"m": "KeepStoneWall_A", "at": [14.4, -20], "yaw": 90}, {"m": "KeepStoneWall_B", "at": [14.4, -14], "yaw": 90},
+  {"m": "KeepStoneWall_A", "at": [14.4, -8], "yaw": 90}, {"m": "KeepStoneWall_B", "at": [14.4, -2], "yaw": 90}, {"m": "KeepStoneWall_A", "at": [14.4, 4], "yaw": 90}, {"m": "KeepStoneWall_B", "at": [14.4, 10], "yaw": 90}, {"m": "KeepStoneWall_A", "at": [14.4, 16], "yaw": 90}, {"m": "KeepSandEdge_A", "at": [12.5, -11], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, -9], "yaw": 90, "solid": false},
+  {"m": "KeepSandEdge_A", "at": [12.5, -7], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, -5], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, -3], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, -1], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, 1], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, 3], "yaw": 90, "solid": false},
+  {"m": "KeepSandEdge_A", "at": [12.5, 5], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, 7], "yaw": 90, "solid": false}, {"m": "KeepSandEdge_A", "at": [12.5, 9], "yaw": 90, "solid": false}, {"m": "StakeSand_A", "at": [-10.6, -8], "solid": false}, {"m": "StakeSand_A", "at": [-10.6, -4], "solid": false}, {"m": "StakeSand_A", "at": [-10.6, 0], "yaw": 180, "solid": false},
+  {"m": "StakeSand_A", "at": [-10.6, 4], "solid": false}, {"m": "StakeSand_A", "at": [-10.6, 8], "solid": false}, {"m": "StakeSand_A", "at": [-6.6, -8], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [-6.6, -4], "solid": false}, {"m": "StakeSand_A", "at": [-6.6, 0], "solid": false}, {"m": "StakeSand_A", "at": [-6.6, 4], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [-6.6, 8], "solid": false},
+  {"m": "StakeSand_A", "at": [-2.6, -8], "solid": false}, {"m": "StakeSand_A", "at": [-2.6, -4], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [-2.6, 0], "solid": false}, {"m": "StakeSand_A", "at": [-2.6, 4], "solid": false}, {"m": "StakeSand_A", "at": [-2.6, 8], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [1.4, -8], "solid": false}, {"m": "StakeSand_A", "at": [1.4, -4], "solid": false},
+  {"m": "StakeSand_A", "at": [1.4, 0], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [1.4, 4], "solid": false}, {"m": "StakeSand_A", "at": [1.4, 8], "solid": false}, {"m": "StakeSand_A", "at": [5.4, -8], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [5.4, -4], "solid": false}, {"m": "StakeSand_A", "at": [5.4, 0], "solid": false}, {"m": "StakeSand_A", "at": [5.4, 4], "yaw": 180, "solid": false},
+  {"m": "StakeSand_A", "at": [5.4, 8], "solid": false}, {"m": "StakeSand_A", "at": [9.4, -8], "solid": false}, {"m": "StakeSand_A", "at": [9.4, -4], "yaw": 180, "solid": false}, {"m": "StakeSand_A", "at": [9.4, 0], "solid": false}, {"m": "StakeSand_A", "at": [9.4, 4], "solid": false}, {"m": "StakeSand_A", "at": [9.4, 8], "yaw": 180, "solid": false}, {"m": "TownMudWall_A", "at": [-14, 12.9]},
+  {"m": "TownMudWall_D", "at": [-10, 12.9]}, {"m": "TownMudWall_E", "at": [-6, 12.9]}, {"m": "TownMudWall_A", "at": [-2, 12.9]}, {"m": "TownMudWall_D", "at": [2, 12.9]}, {"m": "TownMudWall_E", "at": [6, 12.9]}, {"m": "TownMudWall_A", "at": [10, 12.9]}, {"m": "TownMudGate_A", "at": [-15.4, 0], "yaw": 90}, {"m": "TownMudWall_A", "at": [-15.6, 2.4], "yaw": 90}, {"m": "TownMudWall_D", "at": [-15.6, 6.4], "yaw": 90},
+  {"m": "TownMudWall_E", "at": [-15.6, 10.4], "yaw": 90}, {"m": "TownMudWall_D", "at": [-15.6, -6.4], "yaw": 90}, {"m": "TownMudWall_A", "at": [-15.6, -10.4], "yaw": 90}, {"m": "KeepLantern_A", "at": [-6.6, -9], "yaw": 274.2, "post": 0.4}, {"m": "KeepLantern_A", "at": [9.6, -8.8], "yaw": 124.8, "post": 0.4}, {"m": "KeepLantern_A", "at": [9.6, 8.8], "yaw": 124.8, "post": 0.4},
+  {"m": "KeepLantern_A", "at": [-6.6, 9], "yaw": 274.2, "post": 0.4}, {"m": "KeepAndon_A", "at": [2.6, -12.2], "yaw": 12, "z": 0.45, "solid": false}, {"m": "TownFireBasket_A", "at": [-12.4, -3.6], "yaw": 288, "post": 0.35}, {"m": "TownFireBasket_A", "at": [-12.4, 3.6], "yaw": 72, "post": 0.35}, {"m": "RoadTree", "at": [3.5, 15.4], "yaw": 100, "s": 0.85, "solid": false}
+ ],
+ "sets": [
+  {"set": "keep", "at": [131, -10], "yaw": 0}, {"set": "town", "at": [4, 30], "yaw": 90}
+ ],
+ "plants": [
+  {"m": ["RoomCedarMid_A", "RoomCedarMid_C"], "ring": [30, 130], "every": 6.5, "s": [0.75, 1.15], "clump": 0.6, "outside": true, "open": [[-5, 62], [90, 40]], "shut": 200}
+ ],
+ "fires": [{"at": [-12.4, -3.6, 1.25], "size": 0.5, "lumens": 900, "reach": 9, "shadow": false}, {"at": [-12.4, 3.6, 1.25], "size": 0.5, "lumens": 900, "reach": 9, "shadow": false}],
+ "lamps": [
+  {"at": [-6.6, -9, 1.33], "lumens": 900, "reach": 9, "temperature": 2300, "source": 0.14, "shadow": false}, {"at": [9.6, -8.8, 1.33], "lumens": 900, "reach": 9, "temperature": 2300, "source": 0.14, "shadow": false}, {"at": [9.6, 8.8, 1.33], "lumens": 900, "reach": 9, "temperature": 2300, "source": 0.14, "shadow": false},
+  {"at": [-6.6, 9, 1.33], "lumens": 900, "reach": 9, "temperature": 2300, "source": 0.14, "shadow": false}, {"at": [2.6, -12.2, 1.07], "lumens": 300, "reach": 9, "temperature": 2400, "source": 0.12, "shadow": false}
+ ],
+ "markers": {
+  "start": [-8.6, 0.0, 0],
+  "enemies": [[4.0, -2.5, 180], [4.0, 2.5, 180], [7.5, 0.0, 180], [6.0, -6.0, 160], [6.0, 6.0, 200], [-1.0, 7.0, 230], [-1.0, -7.0, 130], [9.6, 3.0, 185]],
+  "doors": [],
+  "look": [],
+  "reward": [2.0, 0.0, 180],
+  "listen": [1, 0, 14]
+ },
+ "shots": {
+  "game": [-8.6, 0.0, 0],
+  "fight": [-3.0, 0.0, 0],
+  "wide": {"eye": [-12.4, 8.8, 5.6], "look": [4, -3, 0.8], "fov": 78}
+ }
+}

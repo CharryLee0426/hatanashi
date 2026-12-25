@@ -1,0 +1,418 @@
+{
+ "SM_RoomWorksBarePole_A": {
+  "pivot": "pole on the ground, arm to +X",
+  "posts": [
+   [
+    0.02,
+    0.005,
+    0.09
+   ]
+  ],
+  "triangles": [
+   5036
+  ],
+  "size_m": [
+   1.022,
+   0.123,
+   6.401
+  ],
+  "min_m": [
+   -0.125,
+   -0.055,
+   -0.351
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_BambooPale",
+   "MI_LimeWoodDark",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksBooks_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   45216
+  ],
+  "size_m": [
+   2.6,
+   2.392,
+   0.712
+  ],
+  "min_m": [
+   -1.3,
+   -1.196,
+   -0.07
+  ],
+  "materials": [
+   "MI_RoomAsh",
+   "MI_Paper",
+   "MI_HempDyed",
+   "MI_Linen",
+   "MI_WoodCharred",
+   "MI_RoomWorksPaper",
+   "MI_LimeGlow"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksCartDown_A": {
+  "pivot": "between the bed and what ran out of it, on the ground, shafts to +X, the bed open to -Y",
+  "posts": [],
+  "triangles": [
+   19606
+  ],
+  "size_m": [
+   5.097,
+   2.945,
+   1.851
+  ],
+  "min_m": [
+   -2.625,
+   -1.818,
+   -0.072
+  ],
+  "materials": [
+   "MI_LimeWood",
+   "MI_LimeWoodDark",
+   "MI_LimeWhite",
+   "MI_LimeRock",
+   "MI_LimeRockWarm"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomWorksCauldron_A": {
+  "pivot": "centre on the ground, mouth of the fire to -Y",
+  "posts": [],
+  "triangles": [
+   12258
+  ],
+  "size_m": [
+   1.937,
+   1.991,
+   1.218
+  ],
+  "min_m": [
+   -0.795,
+   -1.197,
+   -0.12
+  ],
+  "materials": [
+   "MI_RoomWorksDaub",
+   "MI_LimeRockBurnt",
+   "MI_LimeWhite",
+   "MI_LimeGlow",
+   "MI_WoodCharred",
+   "MI_IronForged",
+   "MI_RoomStillWater",
+   "MI_LimeWood",
+   "MI_BarkCedar",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksDesk_A": {
+  "pivot": "centre on the floor, the writer sits at -Y",
+  "posts": [],
+  "triangles": [
+   3444
+  ],
+  "size_m": [
+   1.04,
+   0.569,
+   0.349
+  ],
+  "min_m": [
+   -0.52,
+   -0.285,
+   0.001
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_RoomWorksPaper",
+   "MI_RoomWorksInk",
+   "MI_LimeRockBurnt",
+   "MI_BambooPale",
+   "MI_LacquerBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksGraves_A": {
+  "pivot": "centre of the pile on the ground, front to -Y, two more lean on a wall 1 m behind it",
+  "posts": [],
+  "triangles": [
+   18308
+  ],
+  "size_m": [
+   1.423,
+   1.462,
+   0.965
+  ],
+  "min_m": [
+   -0.818,
+   -0.451,
+   -0.022
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomWorksPage_A": {
+  "pivot": "centre on the ground, top of the writing to +Y",
+  "posts": [],
+  "triangles": [
+   7728
+  ],
+  "size_m": [
+   0.4,
+   0.72,
+   0.032
+  ],
+  "min_m": [
+   -0.2,
+   -0.36,
+   0.005
+  ],
+  "materials": [
+   "MI_RoomWorksPaper",
+   "MI_WoodCharred",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksPage_B": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   7836
+  ],
+  "size_m": [
+   0.4,
+   0.72,
+   0.029
+  ],
+  "min_m": [
+   -0.2,
+   -0.36,
+   0.004
+  ],
+  "materials": [
+   "MI_RoomWorksPaper",
+   "MI_WoodCharred",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksPage_C": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   8124
+  ],
+  "size_m": [
+   0.4,
+   0.72,
+   0.023
+  ],
+  "min_m": [
+   -0.2,
+   -0.36,
+   0.004
+  ],
+  "materials": [
+   "MI_RoomWorksPaper",
+   "MI_WoodCharred",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksPaperLitter_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   57164
+  ],
+  "size_m": [
+   3.247,
+   3.26,
+   0.143
+  ],
+  "min_m": [
+   -1.599,
+   -1.703,
+   -0.003
+  ],
+  "materials": [
+   "MI_RoomWorksPaper",
+   "MI_WoodCharred",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksPlanks_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [],
+  "triangles": [
+   4368
+  ],
+  "size_m": [
+   3.585,
+   1.31,
+   0.787
+  ],
+  "min_m": [
+   -1.772,
+   -0.522,
+   -0.029
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksSandalRack_A": {
+  "pivot": "centre on the ground, along X, front to -Y",
+  "posts": [],
+  "triangles": [
+   41252
+  ],
+  "size_m": [
+   2.482,
+   0.76,
+   2.223
+  ],
+  "min_m": [
+   -1.241,
+   -0.38,
+   -0.301
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_BambooPale",
+   "MI_Rope",
+   "MI_LimeCord"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksShelf_A": {
+  "pivot": "centre on the floor, front to -Y",
+  "posts": [],
+  "triangles": [
+   10644
+  ],
+  "size_m": [
+   1.76,
+   0.945,
+   1.62
+  ],
+  "min_m": [
+   -0.88,
+   -0.73,
+   0.0
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_RoomWorksPaper",
+   "MI_RoomWorksInk",
+   "MI_Paper",
+   "MI_HempDyed",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksSoil_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   5584
+  ],
+  "size_m": [
+   2.47,
+   2.019,
+   1.319
+  ],
+  "min_m": [
+   -1.235,
+   -1.01,
+   -0.088
+  ],
+  "materials": [
+   "MI_LimeEarth",
+   "MI_StrawGold",
+   "MI_LimeRockBurnt",
+   "MI_ClayBaked",
+   "MI_LimeWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomWorksSpill_A": {
+  "pivot": "centre on the ground, the way runs along X and the small feet go to +X; puddle at (0.30, 0.02), 0.6 by 0.4 m half across, the ground below it is painted wet by the room",
+  "posts": [],
+  "triangles": [
+   159542
+  ],
+  "size_m": [
+   5.636,
+   3.253,
+   0.082
+  ],
+  "min_m": [
+   -2.843,
+   -1.608,
+   -0.017
+  ],
+  "materials": [
+   "MI_RoomWorksMilk",
+   "MI_LimeClay",
+   "MI_LimeWhite",
+   "MI_LimeEarth"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksStrakes_A": {
+  "pivot": "pivot and frame of SM_FerryBoat_A: put it where the boat is",
+  "posts": [],
+  "triangles": [
+   4440
+  ],
+  "size_m": [
+   5.999,
+   1.549,
+   0.745
+  ],
+  "min_m": [
+   -3.253,
+   -0.775,
+   0.154
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomWorksYardLine_A": {
+  "pivot": "middle of the ground that it goes round, 19.2 m along X, 10.8 m along Y; poured afresh at -X",
+  "posts": [],
+  "triangles": [
+   20822
+  ],
+  "size_m": [
+   19.534,
+   11.146,
+   0.024
+  ],
+  "min_m": [
+   -9.72,
+   -5.596,
+   -0.004
+  ],
+  "materials": [
+   "MI_LimeWhite"
+  ],
+  "collision_hulls": 0
+ }
+}

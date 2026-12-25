@@ -1,0 +1,14 @@
+{
+  "things": [
+    {"tag": "bamboo", "mesh": "SM_RoomLimeBundle_A", "broken": "SM_RoomLimeBundle_B", "turn": 90},
+    {"tag": "stone", "mesh": "SM_RoomLimeStack_B"},
+    {"tag": "keg", "mesh": "SM_RoomLimeKeg_A"},
+    {"tag": "rack", "mesh": "SM_RoomLimeMatchRack_A", "broken": "SM_RoomLimeMatchRack_B", "turn": 90},
+    {"tag": "shelf", "mesh": "SM_RoomKeepShelf_A", "broken": "SM_RoomKeepShelfBroken_A", "turn": 90},
+    {"tag": "cabinet", "mesh": "SM_RoomKeepShelf_B", "broken": "SM_RoomKeepShelfBroken_B", "turn": 90},
+    {"tag": "stake", "hangs": ["SM_Mound_Bowl_A", "SM_Mound_Sickle_A", "SM_Mound_Sandal_A", "SM_Mound_Comb_A", "SM_Mound_Coin_A", "SM_Mound_Flute_A"]},
+    {"tag": "horse", "mesh": "SM_RoomRedHorse_A"},
+    {"tag": "cart", "mesh": "SM_RoomRedCart_B", "broken": "SM_RoomRedCart_C"},
+    {"tag": "pillar", "mesh": "SM_RoomKeepGreatPost_C"}
+  ]
+}

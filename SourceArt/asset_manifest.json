@@ -1,0 +1,7206 @@
+{
+ "SK_Sakichi_A": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_Sakichi_A",
+  "triangle_budget": 300000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   299999,
+   69993,
+   21996
+  ],
+  "size_m": [
+   1.074,
+   0.548,
+   1.655
+  ],
+  "min_m": [
+   -0.537,
+   -0.349,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiBrow",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiHead",
+   "MI_SakichiLash",
+   "MI_SakichiSkin",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_Sakichi_B": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_Sakichi_B",
+  "triangle_budget": 300000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   299999,
+   69995,
+   21926
+  ],
+  "size_m": [
+   1.074,
+   0.548,
+   1.655
+  ],
+  "min_m": [
+   -0.537,
+   -0.349,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiBrow",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiHead",
+   "MI_SakichiLash",
+   "MI_SakichiSkin",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold",
+   "MI_WearThreadHemp",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_Sakichi_C": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_Sakichi_C",
+  "triangle_budget": 300000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   292508,
+   69975,
+   21898
+  ],
+  "size_m": [
+   1.074,
+   0.548,
+   1.655
+  ],
+  "min_m": [
+   -0.537,
+   -0.349,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiBrow",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiHead",
+   "MI_SakichiLash",
+   "MI_SakichiSkin",
+   "MI_WearClothGrey",
+   "MI_WearClothSoot",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold",
+   "MI_WearThreadHemp",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_Sakichi_D": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_Sakichi_D",
+  "triangle_budget": 300000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   296128,
+   69971,
+   21931
+  ],
+  "size_m": [
+   1.074,
+   0.548,
+   1.655
+  ],
+  "min_m": [
+   -0.537,
+   -0.349,
+   0.0
+  ],
+  "materials": [
+   "MI_NearEye",
+   "MI_SakichiBrow",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SakichiNearHead",
+   "MI_SakichiSkin",
+   "MI_WearClothGrey",
+   "MI_WearClothSoot",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold",
+   "MI_WearThreadHemp",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_alin": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_alin",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23998,
+   7995
+  ],
+  "size_m": [
+   0.94,
+   0.675,
+   1.571
+  ],
+  "min_m": [
+   -0.47,
+   -0.298,
+   0.0
+  ],
+  "materials": [
+   "MI_AlinHead",
+   "MI_AlinSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothFadedRed",
+   "MI_WearClothOchre",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_alin_ledger": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_alin_ledger",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7997
+  ],
+  "size_m": [
+   0.94,
+   0.408,
+   1.56
+  ],
+  "min_m": [
+   -0.47,
+   -0.298,
+   0.012
+  ],
+  "materials": [
+   "MI_AlinInkHead",
+   "MI_AlinInkSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothFadedRed",
+   "MI_WearClothOchre",
+   "MI_WearHempPale",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_choshichi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_choshichi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23967,
+   7968
+  ],
+  "size_m": [
+   1.029,
+   0.526,
+   1.62
+  ],
+  "min_m": [
+   -0.515,
+   -0.338,
+   -0.0
+  ],
+  "materials": [
+   "MI_PorterHead",
+   "MI_PorterSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearRope",
+   "MI_WearSedge",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_genkichi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_genkichi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7965
+  ],
+  "size_m": [
+   1.033,
+   0.667,
+   1.642
+  ],
+  "min_m": [
+   -0.517,
+   -0.337,
+   -0.0
+  ],
+  "materials": [
+   "MI_FerryFolkCHead",
+   "MI_FerryFolkCSkin",
+   "MI_HairGrey",
+   "MI_HairStreak",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothGrey",
+   "MI_WearClothOchre",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearIronForged",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_kogo": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_kogo",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59998,
+   23965,
+   7938
+  ],
+  "size_m": [
+   0.911,
+   0.504,
+   1.47
+  ],
+  "min_m": [
+   -0.456,
+   -0.294,
+   0.0
+  ],
+  "materials": [
+   "MI_FerryFolkBHead",
+   "MI_FerryFolkBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_matsukichi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_matsukichi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23968,
+   7940
+  ],
+  "size_m": [
+   1.066,
+   0.544,
+   1.681
+  ],
+  "min_m": [
+   -0.533,
+   -0.344,
+   -0.0
+  ],
+  "materials": [
+   "MI_MatsukichiHead",
+   "MI_MatsukichiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothFadedRed",
+   "MI_WearClothMustard",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearLacquerBrown",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_saburota": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_saburota",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7995
+  ],
+  "size_m": [
+   1.059,
+   0.564,
+   1.677
+  ],
+  "min_m": [
+   -0.529,
+   -0.34,
+   -0.0
+  ],
+  "materials": [
+   "MI_SaburotaHead",
+   "MI_SaburotaSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothMoss",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearSedge",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_sahei": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_sahei",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23967,
+   7967
+  ],
+  "size_m": [
+   1.052,
+   0.591,
+   1.66
+  ],
+  "min_m": [
+   -0.526,
+   -0.339,
+   -0.0
+  ],
+  "materials": [
+   "MI_SaheiHead",
+   "MI_SaheiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothLeaf",
+   "MI_WearClothMoss",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearGourd",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_tomekichi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_tomekichi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23968,
+   7933
+  ],
+  "size_m": [
+   1.103,
+   0.518,
+   1.741
+  ],
+  "min_m": [
+   -0.551,
+   -0.357,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_TomekichiHead",
+   "MI_TomekichiSkin",
+   "MI_WearClothPlum",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearLacquerBrown",
+   "MI_WearLeather",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_toothless": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_toothless",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7970
+  ],
+  "size_m": [
+   1.048,
+   0.532,
+   1.634
+  ],
+  "min_m": [
+   -0.524,
+   -0.339,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_ToothlessHead",
+   "MI_ToothlessSkin",
+   "MI_WearBone",
+   "MI_WearClothOchre",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinenIndigo",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ally_yahei": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ally_yahei",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7995
+  ],
+  "size_m": [
+   1.14,
+   0.515,
+   1.811
+  ],
+  "min_m": [
+   -0.57,
+   -0.375,
+   -0.0
+  ],
+  "materials": [
+   "MI_LeanSoldierHead",
+   "MI_LeanSoldierSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothFadedRed",
+   "MI_WearClothGrey",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ambusher": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ambusher",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23993,
+   7987
+  ],
+  "size_m": [
+   1.06,
+   0.593,
+   1.62
+  ],
+  "min_m": [
+   -0.53,
+   -0.348,
+   -0.0
+  ],
+  "materials": [
+   "MI_AmbusherHead",
+   "MI_AmbusherSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBone",
+   "MI_WearClothBrown",
+   "MI_WearClothLeaf",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_archer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_archer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7956
+  ],
+  "size_m": [
+   1.099,
+   0.88,
+   1.848
+  ],
+  "min_m": [
+   -0.549,
+   -0.36,
+   -0.0
+  ],
+  "materials": [
+   "MI_ArcherHead",
+   "MI_ArcherSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearClothGrey",
+   "MI_WearClothMoss",
+   "MI_WearCordIndigo",
+   "MI_WearFeather",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearLinen",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_archer_old": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_archer_old",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   58532,
+   23996,
+   7960
+  ],
+  "size_m": [
+   1.099,
+   0.88,
+   1.848
+  ],
+  "min_m": [
+   -0.549,
+   -0.36,
+   0.0
+  ],
+  "materials": [
+   "MI_ArcherHead",
+   "MI_ArcherSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearCordIndigo",
+   "MI_WearFeather",
+   "MI_WearHemp",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ashigaru_swarmer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ashigaru_swarmer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7973
+  ],
+  "size_m": [
+   1.017,
+   0.545,
+   1.665
+  ],
+  "min_m": [
+   -0.508,
+   -0.329,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_attendant": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_attendant",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   43998,
+   17998,
+   6984
+  ],
+  "size_m": [
+   1.081,
+   0.539,
+   1.733
+  ],
+  "min_m": [
+   -0.54,
+   -0.345,
+   -0.0
+  ],
+  "materials": [
+   "MI_JinsukeHead",
+   "MI_JinsukeSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothNight",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_attendant_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_attendant_b",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   44000,
+   17998,
+   6983
+  ],
+  "size_m": [
+   1.075,
+   0.537,
+   1.715
+  ],
+  "min_m": [
+   -0.537,
+   -0.345,
+   0.0
+  ],
+  "materials": [
+   "MI_MatashiroHead",
+   "MI_MatashiroSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothNight",
+   "MI_WearClothRust",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_attendant_c": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_attendant_c",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   44000,
+   17995,
+   6976
+  ],
+  "size_m": [
+   1.121,
+   0.558,
+   1.757
+  ],
+  "min_m": [
+   -0.56,
+   -0.36,
+   0.0
+  ],
+  "materials": [
+   "MI_HiiragiHead",
+   "MI_HiiragiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothNight",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_attendant_d": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_attendant_d",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   43999,
+   17997,
+   6985
+  ],
+  "size_m": [
+   1.054,
+   0.525,
+   1.661
+  ],
+  "min_m": [
+   -0.527,
+   -0.341,
+   -0.0
+  ],
+  "materials": [
+   "MI_GateClerkHead",
+   "MI_GateClerkSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothNight",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_bomber": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_bomber",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   51118,
+   23995,
+   7995
+  ],
+  "size_m": [
+   1.047,
+   0.527,
+   1.651
+  ],
+  "min_m": [
+   -0.523,
+   -0.346,
+   0.0
+  ],
+  "materials": [
+   "MI_BomberHead",
+   "MI_BomberSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClayPot",
+   "MI_WearClothRust",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempPale",
+   "MI_WearLeatherSmoked",
+   "MI_WearLeatherWork",
+   "MI_WearMatchCord",
+   "MI_WearPaperGlued",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_captive": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_captive",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59054,
+   23995,
+   7996
+  ],
+  "size_m": [
+   1.06,
+   0.619,
+   1.657
+  ],
+  "min_m": [
+   -0.53,
+   -0.341,
+   0.011
+  ],
+  "materials": [
+   "MI_CaptiveHead",
+   "MI_CaptiveSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_captive_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_captive_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   58953,
+   23995,
+   7996
+  ],
+  "size_m": [
+   1.066,
+   0.555,
+   1.651
+  ],
+  "min_m": [
+   -0.533,
+   -0.345,
+   0.011
+  ],
+  "materials": [
+   "MI_CaptiveBHead",
+   "MI_CaptiveBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearHempPale",
+   "MI_WearRope"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_charcoal": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_charcoal",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59998,
+   23996,
+   7998
+  ],
+  "size_m": [
+   1.045,
+   0.517,
+   1.625
+  ],
+  "min_m": [
+   -0.522,
+   -0.35,
+   -0.0
+  ],
+  "materials": [
+   "MI_CharcoalHead",
+   "MI_CharcoalSkin",
+   "MI_HairPepper",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothSoot",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_charger": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_charger",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23971,
+   7955
+  ],
+  "size_m": [
+   1.069,
+   0.581,
+   1.694
+  ],
+  "min_m": [
+   -0.534,
+   -0.344,
+   0.0
+  ],
+  "materials": [
+   "MI_ChargerHead",
+   "MI_ChargerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothPale",
+   "MI_WearCordIndigo",
+   "MI_WearFurBrown",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearLacquerRed",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_child": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_child",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   47138,
+   23998,
+   7997
+  ],
+  "size_m": [
+   0.635,
+   0.275,
+   1.038
+  ],
+  "min_m": [
+   -0.317,
+   -0.205,
+   0.012
+  ],
+  "materials": [
+   "MI_ChildHead",
+   "MI_ChildSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothFadedRed",
+   "MI_WearClothOchre",
+   "MI_WearClothPlum",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_drummer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_drummer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7994
+  ],
+  "size_m": [
+   1.091,
+   0.503,
+   1.702
+  ],
+  "min_m": [
+   -0.545,
+   -0.363,
+   -0.0
+  ],
+  "materials": [
+   "MI_DrummerHead",
+   "MI_DrummerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothFadedRed",
+   "MI_WearClothRust",
+   "MI_WearClothSoot",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_duelist": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_duelist",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7998
+  ],
+  "size_m": [
+   1.076,
+   0.898,
+   1.713
+  ],
+  "min_m": [
+   -0.538,
+   -0.35,
+   -0.0
+  ],
+  "materials": [
+   "MI_DuelistHead",
+   "MI_DuelistSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSleeveDark",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_embroiderer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_embroiderer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7997
+  ],
+  "size_m": [
+   0.961,
+   0.464,
+   1.58
+  ],
+  "min_m": [
+   -0.48,
+   -0.312,
+   -0.0
+  ],
+  "materials": [
+   "MI_EmbroidererHead",
+   "MI_EmbroidererSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearClothRust",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearThreadRed"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_embroiderer_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_embroiderer_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7995
+  ],
+  "size_m": [
+   0.954,
+   0.449,
+   1.603
+  ],
+  "min_m": [
+   -0.477,
+   -0.291,
+   -0.0
+  ],
+  "materials": [
+   "MI_EmbroidererBHead",
+   "MI_EmbroidererBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothMustard",
+   "MI_WearClothOchre",
+   "MI_WearClothPlum",
+   "MI_WearClothSlate",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearThreadRed"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_embroiderer_c": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_embroiderer_c",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59424,
+   23997,
+   7998
+  ],
+  "size_m": [
+   1.004,
+   0.439,
+   1.652
+  ],
+  "min_m": [
+   -0.497,
+   -0.31,
+   0.0
+  ],
+  "materials": [
+   "MI_HairOld",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_SakubeHead",
+   "MI_SakubeSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothRust",
+   "MI_WearClothSoot",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearThreadRed"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_embroiderer_old": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_embroiderer_old",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7996
+  ],
+  "size_m": [
+   0.909,
+   0.436,
+   1.528
+  ],
+  "min_m": [
+   -0.455,
+   -0.326,
+   -0.0
+  ],
+  "materials": [
+   "MI_EmbroidererOldHead",
+   "MI_EmbroidererOldSkin",
+   "MI_HairOld",
+   "MI_HairStreak",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearThreadRed"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ferry_folk": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ferry_folk",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7996
+  ],
+  "size_m": [
+   1.059,
+   0.514,
+   1.677
+  ],
+  "min_m": [
+   -0.529,
+   -0.34,
+   -0.0
+  ],
+  "materials": [
+   "MI_SaburotaHead",
+   "MI_SaburotaSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ferry_folk_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ferry_folk_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23994,
+   7997
+  ],
+  "size_m": [
+   0.911,
+   0.424,
+   1.47
+  ],
+  "min_m": [
+   -0.456,
+   -0.294,
+   -0.0
+  ],
+  "materials": [
+   "MI_FerryFolkBHead",
+   "MI_FerryFolkBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothOchre",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_ferry_folk_c": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_ferry_folk_c",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7996
+  ],
+  "size_m": [
+   1.033,
+   0.466,
+   1.642
+  ],
+  "min_m": [
+   -0.517,
+   -0.337,
+   -0.0
+  ],
+  "materials": [
+   "MI_FerryFolkCHead",
+   "MI_FerryFolkCSkin",
+   "MI_HairGrey",
+   "MI_HairStreak",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothGrey",
+   "MI_WearClothOchre",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_gate_clerk": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_gate_clerk",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23993,
+   7993
+  ],
+  "size_m": [
+   1.013,
+   0.476,
+   1.628
+  ],
+  "min_m": [
+   -0.507,
+   -0.325,
+   0.0
+  ],
+  "materials": [
+   "MI_GateClerkHead",
+   "MI_GateClerkSkin",
+   "MI_HairPepper",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearBrass",
+   "MI_WearClothBlack",
+   "MI_WearClothGrey",
+   "MI_WearClothLeaf",
+   "MI_WearClothMoss",
+   "MI_WearClothUmber",
+   "MI_WearHempBlack",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_genkei": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_genkei",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7997
+  ],
+  "size_m": [
+   1.117,
+   0.535,
+   1.815
+  ],
+  "min_m": [
+   -0.559,
+   -0.358,
+   -0.0
+  ],
+  "materials": [
+   "MI_GenkeiHead",
+   "MI_GenkeiSkin",
+   "MI_HairGrey",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothMist",
+   "MI_WearHempBleached",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_genkei_keep": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_genkei_keep",
+  "triangle_budget": 100000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   91298,
+   29998,
+   7962
+  ],
+  "size_m": [
+   1.117,
+   0.538,
+   1.818
+  ],
+  "min_m": [
+   -0.559,
+   -0.358,
+   0.0
+  ],
+  "materials": [
+   "MI_GenkeiNearHead",
+   "MI_GenkeiSkin",
+   "MI_HairGrey",
+   "MI_NearBrowGrey",
+   "MI_NearEye",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothLead",
+   "MI_WearClothMist",
+   "MI_WearHempBlack",
+   "MI_WearHempBleached",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_genkei_last": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_genkei_last",
+  "triangle_budget": 130000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   116162,
+   35995,
+   9996
+  ],
+  "size_m": [
+   1.117,
+   0.538,
+   1.795
+  ],
+  "min_m": [
+   -0.559,
+   -0.358,
+   0.0
+  ],
+  "materials": [
+   "MI_GenkeiNearHead",
+   "MI_GenkeiSkin",
+   "MI_HairGrey",
+   "MI_HairStreak",
+   "MI_NearBrowGrey",
+   "MI_NearEye",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothLead",
+   "MI_WearHempBlack",
+   "MI_WearHempBleached",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_gensai": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_gensai",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7951
+  ],
+  "size_m": [
+   1.114,
+   0.541,
+   1.86
+  ],
+  "min_m": [
+   -0.557,
+   -0.36,
+   -0.0
+  ],
+  "materials": [
+   "MI_GensaiHead",
+   "MI_GensaiSkin",
+   "MI_HairIron",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearBrass",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothUmber",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_gonzo": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_gonzo",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7954
+  ],
+  "size_m": [
+   1.179,
+   0.63,
+   2.051
+  ],
+  "min_m": [
+   -0.59,
+   -0.389,
+   -0.0
+  ],
+  "materials": [
+   "MI_GonzoHead",
+   "MI_GonzoSkin",
+   "MI_HairStreak",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBone",
+   "MI_WearClothBrown",
+   "MI_WearClothRust",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearLaceMadder",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_grappler": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_grappler",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23997,
+   7986
+  ],
+  "size_m": [
+   1.111,
+   0.539,
+   1.774
+  ],
+  "min_m": [
+   -0.555,
+   -0.376,
+   -0.0
+  ],
+  "materials": [
+   "MI_GrapplerHead",
+   "MI_GrapplerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothRust",
+   "MI_WearHempBlack",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_higaki": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_higaki",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23946,
+   7875
+  ],
+  "size_m": [
+   1.198,
+   0.771,
+   1.904
+  ],
+  "min_m": [
+   -0.599,
+   -0.397,
+   0.0
+  ],
+  "materials": [
+   "MI_HairPepper",
+   "MI_HigakiHead",
+   "MI_HigakiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearIronBare",
+   "MI_WearLaceMadder",
+   "MI_WearLacquerHat",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeather",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearThreadRed"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_hiiragi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_hiiragi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23994,
+   7988
+  ],
+  "size_m": [
+   1.074,
+   0.696,
+   1.707
+  ],
+  "min_m": [
+   -0.537,
+   -0.351,
+   -0.0
+  ],
+  "materials": [
+   "MI_HiiragiHead",
+   "MI_HiiragiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearClothAsh",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearCopper",
+   "MI_WearCordIndigo",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLinen",
+   "MI_WearPaper",
+   "MI_WearRayskinWhite",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kahei": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kahei",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7993
+  ],
+  "size_m": [
+   1.015,
+   0.483,
+   1.631
+  ],
+  "min_m": [
+   -0.508,
+   -0.333,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairGrey",
+   "MI_KaheiHead",
+   "MI_KaheiSkin",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinen",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearSteelBlade",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_keep_monk": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_keep_monk",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   43999,
+   17996,
+   6997
+  ],
+  "size_m": [
+   1.016,
+   0.454,
+   1.638
+  ],
+  "min_m": [
+   -0.508,
+   -0.321,
+   -0.0
+  ],
+  "materials": [
+   "MI_MonkHead",
+   "MI_MonkSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothOchre",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHempBlack",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kneeler": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kneeler",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7995
+  ],
+  "size_m": [
+   0.952,
+   0.437,
+   1.594
+  ],
+  "min_m": [
+   -0.476,
+   -0.317,
+   0.0
+  ],
+  "materials": [
+   "MI_HairPepper",
+   "MI_KneelerHead",
+   "MI_KneelerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothFadedRed",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kneeler_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kneeler_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7997
+  ],
+  "size_m": [
+   0.982,
+   0.442,
+   1.607
+  ],
+  "min_m": [
+   -0.491,
+   -0.304,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairOld",
+   "MI_KneelerBHead",
+   "MI_KneelerBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearClothUmber",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kneeler_town": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kneeler_town",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   57822,
+   23995,
+   7997
+  ],
+  "size_m": [
+   1.062,
+   0.476,
+   1.656
+  ],
+  "min_m": [
+   -0.531,
+   -0.343,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SuginoVillagerHead",
+   "MI_SuginoVillagerSkin",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kneeler_town_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kneeler_town_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7997
+  ],
+  "size_m": [
+   1.002,
+   0.458,
+   1.643
+  ],
+  "min_m": [
+   -0.501,
+   -0.328,
+   -0.0
+  ],
+  "materials": [
+   "MI_OtsuneHead",
+   "MI_OtsuneSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothBrown",
+   "MI_WearClothMustard",
+   "MI_WearClothPlum",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_kneeler_town_c": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_kneeler_town_c",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7996
+  ],
+  "size_m": [
+   1.009,
+   0.46,
+   1.658
+  ],
+  "min_m": [
+   -0.504,
+   -0.314,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairOld",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_SuginoHeadmanHead",
+   "MI_SuginoHeadmanSkin",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearHemp",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_lantern_seller": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_lantern_seller",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7992
+  ],
+  "size_m": [
+   1.06,
+   0.487,
+   1.65
+  ],
+  "min_m": [
+   -0.53,
+   -0.349,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairPepper",
+   "MI_LanternSellerHead",
+   "MI_LanternSellerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_lean_soldier": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_lean_soldier",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23997,
+   7998
+  ],
+  "size_m": [
+   1.14,
+   0.515,
+   1.811
+  ],
+  "min_m": [
+   -0.57,
+   -0.375,
+   0.0
+  ],
+  "materials": [
+   "MI_LeanSoldierHead",
+   "MI_LeanSoldierSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothFadedRed",
+   "MI_WearClothGrey",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_messenger": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_messenger",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23998,
+   7994
+  ],
+  "size_m": [
+   1.049,
+   0.529,
+   1.624
+  ],
+  "min_m": [
+   -0.524,
+   -0.335,
+   -0.0
+  ],
+  "materials": [
+   "MI_MessengerHead",
+   "MI_MessengerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothFadedRed",
+   "MI_WearClothMustard",
+   "MI_WearHempBlack",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearLinen",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_monk": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_monk",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   57789,
+   23995,
+   7995
+  ],
+  "size_m": [
+   1.105,
+   0.511,
+   1.747
+  ],
+  "min_m": [
+   -0.552,
+   -0.366,
+   0.0
+  ],
+  "materials": [
+   "MI_MonkHead",
+   "MI_MonkSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBlack",
+   "MI_WearClothSoot",
+   "MI_WearClothUmber",
+   "MI_WearHempPale",
+   "MI_WearHempWhite",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_moved_in_child": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_moved_in_child",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   43999,
+   17996,
+   6996
+  ],
+  "size_m": [
+   0.724,
+   0.343,
+   1.212
+  ],
+  "min_m": [
+   -0.362,
+   -0.235,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_TownChildHead",
+   "MI_TownChildSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearHemp",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_musketeer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_musketeer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7941
+  ],
+  "size_m": [
+   1.03,
+   0.491,
+   1.795
+  ],
+  "min_m": [
+   -0.515,
+   -0.332,
+   -0.0
+  ],
+  "materials": [
+   "MI_MusketeerHead",
+   "MI_MusketeerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBamboo",
+   "MI_WearBone",
+   "MI_WearBrass",
+   "MI_WearClothAsh",
+   "MI_WearClothSlate",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearLacquerBlack",
+   "MI_WearLacquerBrown",
+   "MI_WearLacquerHat",
+   "MI_WearLeather",
+   "MI_WearLeatherWork",
+   "MI_WearMatchCord",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodDark"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_nozomi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_nozomi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7995
+  ],
+  "size_m": [
+   0.999,
+   0.762,
+   1.674
+  ],
+  "min_m": [
+   -0.5,
+   -0.314,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_TwinHead",
+   "MI_TwinSkin",
+   "MI_WearClothBlack",
+   "MI_WearClothMist",
+   "MI_WearClothPale",
+   "MI_WearClothSlate",
+   "MI_WearCordIndigo",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearLinen",
+   "MI_WearRope",
+   "MI_WearSleevePale",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_nun": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_nun",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   45385,
+   23995,
+   7995
+  ],
+  "size_m": [
+   0.971,
+   0.424,
+   1.659
+  ],
+  "min_m": [
+   -0.486,
+   -0.332,
+   0.0
+  ],
+  "materials": [
+   "MI_NunHead",
+   "MI_NunSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBlack",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearClothPale",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodHandle"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_otsune": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_otsune",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7997
+  ],
+  "size_m": [
+   1.002,
+   0.495,
+   1.632
+  ],
+  "min_m": [
+   -0.501,
+   -0.328,
+   0.012
+  ],
+  "materials": [
+   "MI_OtsuneHead",
+   "MI_OtsuneSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothLeaf",
+   "MI_WearClothOchre",
+   "MI_WearClothRust",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_peddler": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_peddler",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23997,
+   7994
+  ],
+  "size_m": [
+   1.042,
+   0.526,
+   1.716
+  ],
+  "min_m": [
+   -0.521,
+   -0.336,
+   -0.0
+  ],
+  "materials": [
+   "MI_PeddlerHead",
+   "MI_PeddlerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearBambooPale",
+   "MI_WearClothBlack",
+   "MI_WearClothMoss",
+   "MI_WearClothMustard",
+   "MI_WearClothOchre",
+   "MI_WearClothSlate",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearSedge",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_porter": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_porter",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   52358,
+   23995,
+   7996
+  ],
+  "size_m": [
+   1.029,
+   0.469,
+   1.619
+  ],
+  "min_m": [
+   -0.515,
+   -0.338,
+   0.0
+  ],
+  "materials": [
+   "MI_PorterHead",
+   "MI_PorterSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_red_ladle": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_red_ladle",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7973
+  ],
+  "size_m": [
+   1.063,
+   0.539,
+   1.654
+  ],
+  "min_m": [
+   -0.531,
+   -0.345,
+   -0.0
+  ],
+  "materials": [
+   "MI_RedLadleHead",
+   "MI_RedLadleSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerRed",
+   "MI_WearLacquerRedOld",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_red_sitter": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_red_sitter",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23995,
+   7973
+  ],
+  "size_m": [
+   1.044,
+   0.6,
+   1.656
+  ],
+  "min_m": [
+   -0.522,
+   -0.335,
+   -0.0
+  ],
+  "materials": [
+   "MI_RedWallHead",
+   "MI_RedWallSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearLacquerRed",
+   "MI_WearLacquerRedOld",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_red_sitter_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_red_sitter_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7972
+  ],
+  "size_m": [
+   1.072,
+   0.523,
+   1.678
+  ],
+  "min_m": [
+   -0.536,
+   -0.346,
+   -0.0
+  ],
+  "materials": [
+   "MI_RedSwarmerHead",
+   "MI_RedSwarmerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerRed",
+   "MI_WearLacquerRedOld",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_red_swarmer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_red_swarmer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23997,
+   7972
+  ],
+  "size_m": [
+   1.053,
+   0.498,
+   1.643
+  ],
+  "min_m": [
+   -0.526,
+   -0.341,
+   -0.0
+  ],
+  "materials": [
+   "MI_RedSwarmerHead",
+   "MI_RedSwarmerSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothBrown",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerRed",
+   "MI_WearLacquerRedOld",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_red_wall": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_red_wall",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23994,
+   7954
+  ],
+  "size_m": [
+   1.055,
+   0.539,
+   1.654
+  ],
+  "min_m": [
+   -0.528,
+   -0.339,
+   -0.0
+  ],
+  "materials": [
+   "MI_RedWallHead",
+   "MI_RedWallSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothAsh",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearLacquerRed",
+   "MI_WearLacquerRedOld",
+   "MI_WearLacquerRedPale",
+   "MI_WearLeather",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_saku": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_saku",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7996
+  ],
+  "size_m": [
+   0.999,
+   0.762,
+   1.715
+  ],
+  "min_m": [
+   -0.5,
+   -0.314,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_TwinHead",
+   "MI_TwinSkin",
+   "MI_WearClothBlack",
+   "MI_WearClothMist",
+   "MI_WearClothSlate",
+   "MI_WearCordIndigo",
+   "MI_WearHempPale",
+   "MI_WearIronForged",
+   "MI_WearLacquerBlack",
+   "MI_WearRope",
+   "MI_WearSleeveDark",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_sakube": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_sakube",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23996,
+   7997
+  ],
+  "size_m": [
+   0.974,
+   0.454,
+   1.621
+  ],
+  "min_m": [
+   -0.487,
+   -0.3,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairOld",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_SakubeHead",
+   "MI_SakubeSkin",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_saltpeter_maker": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_saltpeter_maker",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23993,
+   7995
+  ],
+  "size_m": [
+   1.02,
+   0.484,
+   1.638
+  ],
+  "min_m": [
+   -0.51,
+   -0.333,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairGrey",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_SaltpeterMakerHead",
+   "MI_SaltpeterMakerSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothMoss",
+   "MI_WearClothSlate",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_sentry": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_sentry",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23994,
+   7974
+  ],
+  "size_m": [
+   1.066,
+   0.543,
+   1.698
+  ],
+  "min_m": [
+   -0.533,
+   -0.345,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SentryHead",
+   "MI_SentrySkin",
+   "MI_WearClothSlate",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearLacquerBrown",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_sentry_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_sentry_b",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7966
+  ],
+  "size_m": [
+   1.032,
+   0.496,
+   1.62
+  ],
+  "min_m": [
+   -0.516,
+   -0.333,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SentryBHead",
+   "MI_SentryBSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearClothMoss",
+   "MI_WearClothOchre",
+   "MI_WearClothUmber",
+   "MI_WearCordIndigo",
+   "MI_WearHempBlack",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_shield_bearer": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_shield_bearer",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7995
+  ],
+  "size_m": [
+   1.073,
+   0.526,
+   1.657
+  ],
+  "min_m": [
+   -0.537,
+   -0.362,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_ShieldBearerHead",
+   "MI_ShieldBearerSkin",
+   "MI_WearClothBrown",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_spear_wall": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_spear_wall",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23994,
+   7959
+  ],
+  "size_m": [
+   1.054,
+   0.538,
+   1.76
+  ],
+  "min_m": [
+   -0.527,
+   -0.338,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothOchre",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearLacquerBrown",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_sugino_headman": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_sugino_headman",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7992
+  ],
+  "size_m": [
+   1.009,
+   0.46,
+   1.658
+  ],
+  "min_m": [
+   -0.504,
+   -0.314,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairOld",
+   "MI_SakichiEye",
+   "MI_SakichiLash",
+   "MI_SuginoHeadmanHead",
+   "MI_SuginoHeadmanSkin",
+   "MI_WearClothBlack",
+   "MI_WearClothPlum",
+   "MI_WearClothSlate",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_sugino_villager": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_sugino_villager",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23998,
+   7997
+  ],
+  "size_m": [
+   1.062,
+   0.528,
+   1.662
+  ],
+  "min_m": [
+   -0.531,
+   -0.343,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SuginoVillagerHead",
+   "MI_SuginoVillagerSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothLeaf",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_swarmer_old": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_swarmer_old",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23993,
+   7976
+  ],
+  "size_m": [
+   1.017,
+   0.545,
+   1.665
+  ],
+  "min_m": [
+   -0.508,
+   -0.329,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_WearClothAsh",
+   "MI_WearClothBrown",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerHat",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_toothless": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_toothless",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23995,
+   7972
+  ],
+  "size_m": [
+   1.048,
+   0.508,
+   1.634
+  ],
+  "min_m": [
+   -0.524,
+   -0.339,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_ToothlessHead",
+   "MI_ToothlessSkin",
+   "MI_WearBone",
+   "MI_WearClothOchre",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_toothless_range": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_toothless_range",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23996,
+   7971
+  ],
+  "size_m": [
+   1.048,
+   0.508,
+   1.634
+  ],
+  "min_m": [
+   -0.524,
+   -0.339,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_ToothlessHead",
+   "MI_ToothlessSkin",
+   "MI_WearBone",
+   "MI_WearClothOchre",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearHempBlack",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearLeatherWork",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_WearWoodPale"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_town_child": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_town_child",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   47672,
+   23995,
+   7997
+  ],
+  "size_m": [
+   0.723,
+   0.317,
+   1.197
+  ],
+  "min_m": [
+   -0.361,
+   -0.235,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_TownChildHead",
+   "MI_TownChildSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothMustard",
+   "MI_WearHempPale",
+   "MI_WearLinenIndigo",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_wall_old": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_wall_old",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   60000,
+   23995,
+   7973
+  ],
+  "size_m": [
+   1.054,
+   0.533,
+   1.76
+  ],
+  "min_m": [
+   -0.527,
+   -0.338,
+   -0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_WearClothBrown",
+   "MI_WearClothGrey",
+   "MI_WearCordIndigo",
+   "MI_WearHemp",
+   "MI_WearLacquerHat",
+   "MI_WearLeather",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_wounded_a": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_wounded_a",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   44000,
+   17998,
+   6993
+  ],
+  "size_m": [
+   1.06,
+   0.525,
+   1.664
+  ],
+  "min_m": [
+   -0.53,
+   -0.341,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_SentryHead",
+   "MI_SentrySkin",
+   "MI_WearBambooPale",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearHempWhite",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_wounded_b": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_wounded_b",
+  "triangle_budget": 44000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   44000,
+   17994,
+   6997
+  ],
+  "size_m": [
+   1.039,
+   0.488,
+   1.627
+  ],
+  "min_m": [
+   -0.519,
+   -0.336,
+   0.0
+  ],
+  "materials": [
+   "MI_CaptiveBHead",
+   "MI_CaptiveBSkin",
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothGrey",
+   "MI_WearClothSlate",
+   "MI_WearClothSoot",
+   "MI_WearHempWhite",
+   "MI_WearRope",
+   "MI_WearStrawGold"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SK_yoichi": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SK_yoichi",
+  "triangle_budget": 60000,
+  "pivot": "between the feet on the ground, faces -Y",
+  "triangles": [
+   59999,
+   23994,
+   7994
+  ],
+  "size_m": [
+   1.048,
+   0.481,
+   1.631
+  ],
+  "min_m": [
+   -0.524,
+   -0.336,
+   0.0
+  ],
+  "materials": [
+   "MI_SakichiEye",
+   "MI_SakichiHair",
+   "MI_SakichiLash",
+   "MI_WearClothGrey",
+   "MI_WearClothPlum",
+   "MI_WearHempDyed",
+   "MI_WearHempPale",
+   "MI_WearLacquerBlack",
+   "MI_WearLeather",
+   "MI_WearLinen",
+   "MI_WearRope",
+   "MI_WearStrawGold",
+   "MI_YoichiHead",
+   "MI_YoichiSkin"
+  ],
+  "collision_hulls": 0,
+  "bones": 53
+ },
+ "SM_Arrow_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Arrow_A",
+  "triangle_budget": 900,
+  "pivot": "nock, point to +X at 0.90 m",
+  "triangles": [
+   506,
+   220,
+   96
+  ],
+  "size_m": [
+   0.903,
+   0.032,
+   0.028
+  ],
+  "min_m": [
+   0.0,
+   -0.016,
+   -0.018
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_IronForged",
+   "MI_SteelBlade",
+   "MI_Feather"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_AshigaruSpear_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_AshigaruSpear_A",
+  "triangle_budget": 10000,
+  "pivot": "main hand grip, point to +X",
+  "triangles": [
+   5012,
+   2004,
+   360
+  ],
+  "size_m": [
+   3.21,
+   0.038,
+   0.038
+  ],
+  "min_m": [
+   -1.655,
+   -0.019,
+   -0.019
+  ],
+  "materials": [
+   "MI_WoodHandle",
+   "MI_LacquerBlack",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_IronRust",
+   "MI_SteelBlade"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_BambooBundle_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooBundle_A",
+  "triangle_budget": 40000,
+  "pivot": "middle of the grip, top to +X, bamboo to -Z",
+  "triangles": [
+   25370,
+   10206,
+   1020
+  ],
+  "size_m": [
+   1.688,
+   0.488,
+   0.575
+  ],
+  "min_m": [
+   -1.044,
+   -0.244,
+   -0.55
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_BambooPale",
+   "MI_BambooGreen",
+   "MI_Rope",
+   "MI_WoodOak",
+   "MI_WoodDark",
+   "MI_Powder"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BambooCut_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooCut_A",
+  "triangle_budget": 4000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   1304,
+   438,
+   115
+  ],
+  "size_m": [
+   1.857,
+   0.505,
+   0.681
+  ],
+  "min_m": [
+   -0.503,
+   -0.362,
+   0.0
+  ],
+  "materials": [
+   "MI_BambooGreen",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BambooSpear_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooSpear_A",
+  "triangle_budget": 10000,
+  "pivot": "main hand grip, point to +X",
+  "triangles": [
+   4936,
+   1837,
+   72
+  ],
+  "size_m": [
+   2.25,
+   0.051,
+   0.051
+  ],
+  "min_m": [
+   -0.95,
+   -0.025,
+   -0.025
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_BambooPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BambooStalk_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooStalk_A",
+  "triangle_budget": 26000,
+  "pivot": "root centre",
+  "triangles": [
+   12384,
+   4764,
+   1512
+  ],
+  "size_m": [
+   2.547,
+   2.376,
+   10.189
+  ],
+  "min_m": [
+   -1.802,
+   -1.245,
+   -0.003
+  ],
+  "materials": [
+   "MI_BambooGreen",
+   "MI_LeafBamboo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BambooStalk_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooStalk_B",
+  "triangle_budget": 26000,
+  "pivot": "root centre",
+  "triangles": [
+   10446,
+   4096,
+   1316
+  ],
+  "size_m": [
+   2.736,
+   2.02,
+   7.581
+  ],
+  "min_m": [
+   -2.298,
+   -0.89,
+   -0.006
+  ],
+  "materials": [
+   "MI_BambooGreen",
+   "MI_LeafBamboo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BambooStalk_C": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BambooStalk_C",
+  "triangle_budget": 26000,
+  "pivot": "root centre",
+  "triangles": [
+   12692,
+   4756,
+   1486
+  ],
+  "size_m": [
+   2.934,
+   2.226,
+   12.24
+  ],
+  "min_m": [
+   -1.609,
+   -0.725,
+   -0.002
+  ],
+  "materials": [
+   "MI_BambooGreen",
+   "MI_LeafBamboo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BannerPole_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BannerPole_A",
+  "triangle_budget": 20000,
+  "pivot": "pole at ground level, cloth to +X",
+  "triangles": [
+   14916,
+   3638,
+   228
+  ],
+  "size_m": [
+   0.651,
+   0.255,
+   4.251
+  ],
+  "min_m": [
+   -0.05,
+   -0.119,
+   -0.35
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_Rope",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BannerRolled_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BannerRolled_A",
+  "triangle_budget": 14000,
+  "pivot": "hand below the cloth, the top to +X",
+  "triangles": [
+   9356,
+   2966,
+   516
+  ],
+  "size_m": [
+   1.3,
+   0.077,
+   0.141
+  ],
+  "min_m": [
+   -0.45,
+   -0.038,
+   -0.105
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_IronForged",
+   "MI_LacquerBlack",
+   "MI_ClothPale",
+   "MI_Linen"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_BoatPole_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BoatPole_A",
+  "triangle_budget": 2500,
+  "pivot": "the upper hand, 1.45 m above the deck; the foot to -Z",
+  "triangles": [
+   2296,
+   820,
+   76
+  ],
+  "size_m": [
+   0.046,
+   0.069,
+   4.26
+  ],
+  "min_m": [
+   -0.023,
+   -0.047,
+   -2.76
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Bow_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Bow_A",
+  "triangle_budget": 9000,
+  "pivot": "grip; arrows fly to +X, upper limb to +Z, string at -X",
+  "triangles": [
+   8538,
+   2360,
+   388
+  ],
+  "size_m": [
+   0.196,
+   0.038,
+   2.214
+  ],
+  "min_m": [
+   -0.159,
+   -0.019,
+   -0.737
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_BambooPale",
+   "MI_Rope",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Bow_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Bow_B",
+  "triangle_budget": 9000,
+  "pivot": "as SM_Bow_A at full draw, the nock is at X = -0.80 m",
+  "triangles": [
+   8578,
+   2392,
+   412
+  ],
+  "size_m": [
+   0.824,
+   0.038,
+   1.987
+  ],
+  "min_m": [
+   -0.802,
+   -0.019,
+   -0.651
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_BambooPale",
+   "MI_Rope",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_BowlPair_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_BowlPair_A",
+  "triangle_budget": 5000,
+  "pivot": "middle of its underside; the reader sits at -Y",
+  "triangles": [
+   2444,
+   968,
+   416
+  ],
+  "size_m": [
+   0.3,
+   0.21,
+   0.057
+  ],
+  "min_m": [
+   -0.15,
+   -0.105,
+   0.0
+  ],
+  "materials": [
+   "MI_Paper",
+   "MI_HempBlack",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Brush_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Brush_A",
+  "triangle_budget": 3000,
+  "pivot": "between the fingers, the tip to +X",
+  "triangles": [
+   1088,
+   406,
+   204
+  ],
+  "size_m": [
+   0.241,
+   0.012,
+   0.012
+  ],
+  "min_m": [
+   -0.131,
+   -0.006,
+   -0.006
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_HairBlack",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_CampCurtain_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_CampCurtain_A",
+  "triangle_budget": 52000,
+  "pivot": "left stake on the ground, faces -Y, 3.64 m long",
+  "triangles": [
+   44378,
+   8126,
+   926
+  ],
+  "size_m": [
+   3.76,
+   1.231,
+   2.22
+  ],
+  "min_m": [
+   -0.06,
+   -0.194,
+   -0.3
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_Linen",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_CharcoalKiln_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_CharcoalKiln_A",
+  "triangle_budget": 30000,
+  "pivot": "centre of the dome on the ground, mouth to -Y, wood stack to +X",
+  "triangles": [
+   10724,
+   3477,
+   1133
+  ],
+  "size_m": [
+   4.128,
+   3.547,
+   1.504
+  ],
+  "min_m": [
+   -1.437,
+   -2.04,
+   -0.054
+  ],
+  "materials": [
+   "MI_ClayBaked",
+   "MI_Stone",
+   "MI_WoodCharred",
+   "MI_BarkZelkova",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_Clapper_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Clapper_A",
+  "triangle_budget": 3000,
+  "pivot": "right hand grip, both sticks along X",
+  "triangles": [
+   868,
+   272,
+   110
+  ],
+  "size_m": [
+   0.312,
+   0.058,
+   0.105
+  ],
+  "min_m": [
+   -0.192,
+   -0.029,
+   -0.072
+  ],
+  "materials": [
+   "MI_WoodOak",
+   "MI_LaceMadder"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Crutch_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Crutch_A",
+  "triangle_budget": 4000,
+  "pivot": "its foot, the fork to +Z",
+  "triangles": [
+   2856,
+   1066,
+   444
+  ],
+  "size_m": [
+   0.202,
+   0.05,
+   1.135
+  ],
+  "min_m": [
+   -0.101,
+   -0.023,
+   -0.001
+  ],
+  "materials": [
+   "MI_WoodOakDark",
+   "MI_Hemp",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Dice_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Dice_A",
+  "triangle_budget": 1600,
+  "pivot": "the ground between both",
+  "triangles": [
+   1421,
+   524,
+   96
+  ],
+  "size_m": [
+   0.04,
+   0.024,
+   0.014
+  ],
+  "min_m": [
+   -0.02,
+   -0.012,
+   -0.0
+  ],
+  "materials": [
+   "MI_Bone",
+   "MI_ThreadRed",
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_DoOkegawa_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_DoOkegawa_A",
+  "triangle_budget": 40000,
+  "pivot": "waist centre, chest to -Y",
+  "triangles": [
+   29048,
+   7252,
+   1652
+  ],
+  "size_m": [
+   0.513,
+   0.409,
+   0.654
+  ],
+  "min_m": [
+   -0.257,
+   -0.205,
+   -0.262
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_Leather",
+   "MI_CordIndigo",
+   "MI_WoodHandle",
+   "MI_Linen"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_DrumStick_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_DrumStick_A",
+  "triangle_budget": 1200,
+  "pivot": "hand grip, tip to +X",
+  "triangles": [
+   284,
+   158,
+   104
+  ],
+  "size_m": [
+   0.36,
+   0.027,
+   0.027
+  ],
+  "min_m": [
+   -0.1,
+   -0.013,
+   -0.013
+  ],
+  "materials": [
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     0.255,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_FenceBamboo_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_FenceBamboo_A",
+  "triangle_budget": 24000,
+  "pivot": "post on the ground, runs along +X",
+  "triangles": [
+   20004,
+   7468,
+   288
+  ],
+  "size_m": [
+   1.957,
+   0.187,
+   1.586
+  ],
+  "min_m": [
+   -0.086,
+   -0.107,
+   -0.353
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_Bamboo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_FerryBoat_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_FerryBoat_A",
+  "triangle_budget": 20000,
+  "pivot": "amidships on the bottom, bow to +X",
+  "triangles": [
+   10964,
+   2754,
+   718
+  ],
+  "size_m": [
+   6.856,
+   1.381,
+   0.962
+  ],
+  "min_m": [
+   -3.304,
+   -0.691,
+   -0.013
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodPale",
+   "MI_Bamboo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 5
+ },
+ "SM_FerryLanding_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_FerryLanding_A",
+  "triangle_budget": 40000,
+  "pivot": "shore end at deck height, runs along +X",
+  "triangles": [
+   27604,
+   7412,
+   1032
+  ],
+  "size_m": [
+   7.602,
+   2.44,
+   2.987
+  ],
+  "min_m": [
+   -1.202,
+   -1.22,
+   -2.203
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_Rope",
+   "MI_Stone"
+  ],
+  "collision_hulls": 12
+ },
+ "SM_FireBasket_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_FireBasket_A",
+  "triangle_budget": 14000,
+  "pivot": "ground centre",
+  "triangles": [
+   7880,
+   2320,
+   808
+  ],
+  "size_m": [
+   0.698,
+   0.684,
+   1.334
+  ],
+  "min_m": [
+   -0.304,
+   -0.4,
+   -0.033
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_WoodCharred",
+   "MI_Embers"
+  ],
+  "collision_hulls": 4
+ },
+ "SM_FirePot_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_FirePot_A",
+  "triangle_budget": 12000,
+  "pivot": "middle of the ball, match to +Z",
+  "triangles": [
+   5978,
+   1916,
+   594
+  ],
+  "size_m": [
+   0.141,
+   0.141,
+   0.182
+  ],
+  "min_m": [
+   -0.07,
+   -0.07,
+   -0.058
+  ],
+  "materials": [
+   "MI_ClayPot",
+   "MI_PaperGlued",
+   "MI_Rope",
+   "MI_MatchCord",
+   "MI_MatchGlow",
+   "MI_Ash"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_FortPillar_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_FortPillar_A",
+  "triangle_budget": 6000,
+  "pivot": "centre on the ground; the carpenter's sparrow is on the +Y side",
+  "triangles": [
+   5090,
+   1798,
+   472
+  ],
+  "size_m": [
+   0.751,
+   0.711,
+   3.703
+  ],
+  "min_m": [
+   -0.385,
+   -0.36,
+   -0.401
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_IronForged",
+   "MI_WoodDark",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_FortPillar_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_FortPillar_B",
+  "triangle_budget": 10000,
+  "pivot": "centre on the ground; broken off at 1.6 m",
+  "triangles": [
+   9138,
+   2240,
+   538
+  ],
+  "size_m": [
+   0.801,
+   0.719,
+   2.337
+  ],
+  "min_m": [
+   -0.371,
+   -0.352,
+   -0.402
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_IronForged",
+   "MI_WoodDark",
+   "MI_Rope",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_GenkeiBannerDown_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GenkeiBannerDown_A",
+  "triangle_budget": 24000,
+  "pivot": "on the ground where it is planted, the top to +X, the cloth to +Y",
+  "triangles": [
+   13588,
+   4168,
+   484
+  ],
+  "size_m": [
+   2.382,
+   0.647,
+   0.715
+  ],
+  "min_m": [
+   -0.018,
+   -0.046,
+   -0.25
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_WoodPale",
+   "MI_ClothBannerBlackDown",
+   "MI_InkBannerDown",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_GenkeiBanner_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GenkeiBanner_A",
+  "triangle_budget": 24000,
+  "pivot": "on the ground where it is planted, the top to +Z, the cloth to +X",
+  "triangles": [
+   19502,
+   6624,
+   736
+  ],
+  "size_m": [
+   0.65,
+   0.08,
+   2.95
+  ],
+  "min_m": [
+   -0.045,
+   -0.019,
+   -0.25
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_SteelBlade",
+   "MI_ClothBannerBlack",
+   "MI_InkBanner",
+   "MI_Rope",
+   "MI_ClothBannerBlackDown"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_GenkeiSpear_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GenkeiSpear_A",
+  "triangle_budget": 14000,
+  "pivot": "main hand grip, tip to +X, the butt to -X; the left hand holds 0.70 m behind the pivot",
+  "triangles": [
+   13968,
+   3198,
+   426
+  ],
+  "size_m": [
+   3.2,
+   0.046,
+   0.046
+  ],
+  "min_m": [
+   -1.4,
+   -0.023,
+   -0.023
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_SteelBlade"
+  ],
+  "collision_hulls": 1,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     1.8,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Butt": {
+    "at_m": [
+     -1.4,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_GonzoMask_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GonzoMask_A",
+  "triangle_budget": 16000,
+  "pivot": "mouth centre of the wearer, faces -Y",
+  "triangles": [
+   11424,
+   3180,
+   944
+  ],
+  "size_m": [
+   0.164,
+   0.122,
+   0.13
+  ],
+  "min_m": [
+   -0.082,
+   -0.121,
+   -0.062
+  ],
+  "materials": [
+   "MI_LacquerRed",
+   "MI_LacquerBlack",
+   "MI_Bone",
+   "MI_HairWhite"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_GonzoMask_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GonzoMask_B",
+  "triangle_budget": 26000,
+  "pivot": "centre on the ground; the two halves of the broken mask",
+  "triangles": [
+   21752,
+   5836,
+   1576
+  ],
+  "size_m": [
+   0.36,
+   0.151,
+   0.126
+  ],
+  "min_m": [
+   -0.171,
+   -0.075,
+   0.0
+  ],
+  "materials": [
+   "MI_LacquerRed",
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_Bone",
+   "MI_HairWhite"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_GonzoMask_C": {
+  "category": "Characters",
+  "content_path": "/Game/Hata/Characters/SM_GonzoMask_C",
+  "triangle_budget": 30000,
+  "pivot": "between the feet of the wearer, faces -Y",
+  "triangles": [
+   11424,
+   4569,
+   1370
+  ],
+  "size_m": [
+   0.151,
+   0.128,
+   0.127
+  ],
+  "min_m": [
+   -0.076,
+   -0.225,
+   1.627
+  ],
+  "materials": [
+   "MI_MaskLacquerRed",
+   "MI_MaskLacquerBlack",
+   "MI_MaskBone",
+   "MI_MaskHairWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_GonzoSpear_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_GonzoSpear_A",
+  "triangle_budget": 14000,
+  "pivot": "main hand grip, point to +X, 2.25 m ahead of the grip",
+  "triangles": [
+   11828,
+   4466,
+   532
+  ],
+  "size_m": [
+   4.235,
+   0.24,
+   0.244
+  ],
+  "min_m": [
+   -1.985,
+   -0.123,
+   -0.177
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_LacquerRed",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_IronRust",
+   "MI_SteelBlade",
+   "MI_HairBlack"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_GrassSusuki_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_GrassSusuki_A",
+  "triangle_budget": 6000,
+  "pivot": "root centre",
+  "triangles": [
+   4076,
+   1518,
+   396
+  ],
+  "size_m": [
+   1.532,
+   1.454,
+   1.569
+  ],
+  "min_m": [
+   -0.815,
+   -0.781,
+   -0.033
+  ],
+  "materials": [
+   "MI_GrassWithered",
+   "MI_PlumeSusuki"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_GrassTuft_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_GrassTuft_A",
+  "triangle_budget": 1500,
+  "pivot": "root centre",
+  "triangles": [
+   1040,
+   284,
+   58
+  ],
+  "size_m": [
+   0.762,
+   0.784,
+   0.218
+  ],
+  "min_m": [
+   -0.374,
+   -0.378,
+   -0.022
+  ],
+  "materials": [
+   "MI_GrassWithered"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_Gravestone_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Gravestone_A",
+  "triangle_budget": 6000,
+  "pivot": "centre on the ground, faces -Y",
+  "triangles": [
+   4368,
+   1500,
+   368
+  ],
+  "size_m": [
+   0.585,
+   0.439,
+   1.047
+  ],
+  "min_m": [
+   -0.307,
+   -0.217,
+   -0.089
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Gravestone_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Gravestone_B",
+  "triangle_budget": 6000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   1000,
+   456,
+   268
+  ],
+  "size_m": [
+   0.35,
+   0.35,
+   0.755
+  ],
+  "min_m": [
+   -0.175,
+   -0.175,
+   0.0
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_StoneMossy"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Gravestone_C": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Gravestone_C",
+  "triangle_budget": 9000,
+  "pivot": "centre on the ground, the hacked face to -Y",
+  "triangles": [
+   3970,
+   1172,
+   232
+  ],
+  "size_m": [
+   0.619,
+   0.75,
+   1.047
+  ],
+  "min_m": [
+   -0.307,
+   -0.514,
+   -0.02
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_StoneFresh"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_Hayago_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Hayago_A",
+  "triangle_budget": 2500,
+  "pivot": "middle of the tube, stopper to +X",
+  "triangles": [
+   1188,
+   542,
+   70
+  ],
+  "size_m": [
+   0.11,
+   0.033,
+   0.024
+  ],
+  "min_m": [
+   -0.045,
+   -0.016,
+   -0.012
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_WoodDark",
+   "MI_LacquerBlack",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_HigakiSpear_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_HigakiSpear_A",
+  "triangle_budget": 16000,
+  "pivot": "main hand grip, tip to +X; the left hand holds 0.75 m behind the pivot",
+  "triangles": [
+   15584,
+   3766,
+   472
+  ],
+  "size_m": [
+   3.4,
+   0.05,
+   0.093
+  ],
+  "min_m": [
+   -1.5,
+   -0.025,
+   -0.068
+  ],
+  "materials": [
+   "MI_LacquerBare",
+   "MI_LacquerRedOld",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_IronRust",
+   "MI_ThreadRed",
+   "MI_SteelBlade"
+  ],
+  "collision_hulls": 2,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     1.9,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Butt": {
+    "at_m": [
+     -1.5,
+     0.0,
+     0.0
+    ],
+    "way": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_InkStone_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_InkStone_A",
+  "triangle_budget": 3000,
+  "pivot": "middle of its underside; the reader sits at -Y",
+  "triangles": [
+   1784,
+   520,
+   208
+  ],
+  "size_m": [
+   0.128,
+   0.188,
+   0.045
+  ],
+  "min_m": [
+   -0.064,
+   -0.094,
+   -0.0
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_Stone",
+   "MI_LacquerBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_JinDaiko_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_JinDaiko_A",
+  "triangle_budget": 27000,
+  "pivot": "middle of the drum, +X away from the drummer; 0.53 m before the middle of his trunk, 1.00 m above the ground",
+  "triangles": [
+   26384,
+   9456,
+   1850
+  ],
+  "size_m": [
+   1.048,
+   0.687,
+   0.669
+  ],
+  "min_m": [
+   -0.658,
+   -0.344,
+   -0.25
+  ],
+  "materials": [
+   "MI_WoodOakDark",
+   "MI_DrumHide",
+   "MI_IronForged",
+   "MI_WoodDark",
+   "MI_Rope",
+   "MI_Hemp",
+   "MI_LinenIndigo"
+  ],
+  "collision_hulls": 1,
+  "sockets": {
+   "Skin": {
+    "at_m": [
+     -0.078,
+     0.0,
+     0.1351
+    ],
+    "way": [
+     -0.5,
+     0.0,
+     0.866
+    ]
+   }
+  }
+ },
+ "SM_Jingasa_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Jingasa_A",
+  "triangle_budget": 10000,
+  "pivot": "rim plane centre, front to -Y",
+  "triangles": [
+   9464,
+   2596,
+   488
+  ],
+  "size_m": [
+   0.396,
+   0.396,
+   0.362
+  ],
+  "min_m": [
+   -0.198,
+   -0.198,
+   -0.206
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_Hemp",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_JizoStatue_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_JizoStatue_A",
+  "triangle_budget": 16000,
+  "pivot": "centre on the ground, faces -Y",
+  "triangles": [
+   14972,
+   4718,
+   1278
+  ],
+  "size_m": [
+   0.365,
+   0.372,
+   0.82
+  ],
+  "min_m": [
+   -0.168,
+   -0.182,
+   -0.004
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_ClothRed"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_KatanaSaya_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_KatanaSaya_A",
+  "triangle_budget": 6000,
+  "pivot": "same as SM_Katana_A, so equal transforms show it sheathed",
+  "triangles": [
+   4058,
+   1084,
+   326
+  ],
+  "size_m": [
+   0.729,
+   0.045,
+   0.27
+  ],
+  "min_m": [
+   0.076,
+   -0.018,
+   -0.225
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Katana_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Katana_A",
+  "triangle_budget": 12000,
+  "pivot": "main hand grip, point to +X, edge to -Z",
+  "triangles": [
+   11936,
+   3444,
+   732
+  ],
+  "size_m": [
+   0.973,
+   0.079,
+   0.079
+  ],
+  "min_m": [
+   -0.193,
+   -0.04,
+   -0.04
+  ],
+  "materials": [
+   "MI_SteelBlade",
+   "MI_Copper",
+   "MI_IronForged",
+   "MI_RayskinWhite",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_LedgerBook_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_LedgerBook_A",
+  "triangle_budget": 2500,
+  "pivot": "centre of the back cover, spine to -X",
+  "triangles": [
+   1052,
+   352,
+   60
+  ],
+  "size_m": [
+   0.187,
+   0.265,
+   0.038
+  ],
+  "min_m": [
+   -0.094,
+   -0.133,
+   -0.002
+  ],
+  "materials": [
+   "MI_Paper",
+   "MI_HempDyed",
+   "MI_Linen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_LedgerChest_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_LedgerChest_A",
+  "triangle_budget": 14000,
+  "pivot": "centre on the ground, front to -Y; forced open",
+  "triangles": [
+   6944,
+   1768,
+   508
+  ],
+  "size_m": [
+   1.366,
+   1.265,
+   0.457
+  ],
+  "min_m": [
+   -0.671,
+   -0.882,
+   -0.018
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_IronForged",
+   "MI_Paper",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_LedgerChest_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_LedgerChest_B",
+  "triangle_budget": 12000,
+  "pivot": "centre on the ground, front to -Y; shut",
+  "triangles": [
+   3208,
+   848,
+   352
+  ],
+  "size_m": [
+   0.807,
+   0.449,
+   0.435
+  ],
+  "min_m": [
+   -0.403,
+   -0.225,
+   -0.001
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_LedgerOpen_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_LedgerOpen_A",
+  "triangle_budget": 16000,
+  "pivot": "middle of its underside; the reader sits at -Y",
+  "triangles": [
+   13464,
+   3040,
+   692
+  ],
+  "size_m": [
+   0.378,
+   0.271,
+   0.027
+  ],
+  "min_m": [
+   -0.189,
+   -0.135,
+   0.0
+  ],
+  "materials": [
+   "MI_Paper",
+   "MI_HempBlack",
+   "MI_HempDyed"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaBeam_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaBeam_A",
+  "triangle_budget": 1000,
+  "pivot": "post centre on the ground; the beam runs along +X at 2.31-2.49 m",
+  "triangles": [
+   260,
+   60,
+   12
+  ],
+  "size_m": [
+   1.82,
+   0.156,
+   0.186
+  ],
+  "min_m": [
+   0.0,
+   -0.077,
+   2.308
+  ],
+  "materials": [
+   "MI_WoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaDoor_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaDoor_A",
+  "triangle_budget": 14000,
+  "pivot": "left post centre on the ground, outside faces -Y; the open leaves reach 0.3 m behind the bay on the left, so not for the first bay of a wall",
+  "triangles": [
+   4864,
+   1072,
+   316
+  ],
+  "size_m": [
+   2.07,
+   0.274,
+   2.323
+  ],
+  "min_m": [
+   -0.3,
+   -0.088,
+   -0.003
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_MudWall",
+   "MI_BambooPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 2,
+  "passage": "open"
+ },
+ "SM_MinkaDoor_B": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaDoor_B",
+  "triangle_budget": 14000,
+  "pivot": "left post centre on the ground, outside faces -Y",
+  "triangles": [
+   4580,
+   1060,
+   304
+  ],
+  "size_m": [
+   1.72,
+   0.196,
+   2.323
+  ],
+  "min_m": [
+   0.05,
+   -0.109,
+   -0.003
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_MudWall",
+   "MI_BambooPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 1,
+  "passage": "shut"
+ },
+ "SM_MinkaEngawa_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaEngawa_A",
+  "triangle_budget": 8000,
+  "pivot": "wall line on the ground, the deck extends to -Y",
+  "triangles": [
+   2908,
+   796,
+   212
+  ],
+  "size_m": [
+   1.82,
+   0.9,
+   0.503
+  ],
+  "min_m": [
+   0.0,
+   -0.92,
+   -0.046
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodDark",
+   "MI_Stone"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_MinkaPost_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaPost_A",
+  "triangle_budget": 3000,
+  "pivot": "post centre on the ground",
+  "triangles": [
+   1280,
+   360,
+   120
+  ],
+  "size_m": [
+   0.349,
+   0.332,
+   2.38
+  ],
+  "min_m": [
+   -0.166,
+   -0.166,
+   -0.07
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_WoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaRoofEnd_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaRoofEnd_A",
+  "triangle_budget": 45000,
+  "pivot": "ridge end at wall plate height (2.49 m), hip falls to +X",
+  "triangles": [
+   38498,
+   9456,
+   618
+  ],
+  "size_m": [
+   3.724,
+   7.218,
+   4.628
+  ],
+  "min_m": [
+   -0.106,
+   -3.603,
+   -0.643
+  ],
+  "materials": [
+   "MI_ThatchWeathered",
+   "MI_ThatchCut",
+   "MI_ThatchSooty",
+   "MI_WoodDark",
+   "MI_Bamboo",
+   "MI_WoodGrey",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaRoofMid_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaRoofMid_A",
+  "triangle_budget": 30000,
+  "pivot": "ridge line at wall plate height (2.49 m), runs along +X",
+  "triangles": [
+   26262,
+   7494,
+   210
+  ],
+  "size_m": [
+   2.028,
+   7.252,
+   4.64
+  ],
+  "min_m": [
+   -0.121,
+   -3.628,
+   -0.653
+  ],
+  "materials": [
+   "MI_ThatchWeathered",
+   "MI_ThatchCut",
+   "MI_ThatchSooty",
+   "MI_WoodDark",
+   "MI_Bamboo",
+   "MI_WoodGrey",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_MinkaRuinBurnt_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaRuinBurnt_A",
+  "triangle_budget": 45000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   32750,
+   7686,
+   1130
+  ],
+  "size_m": [
+   6.2,
+   4.6,
+   2.672
+  ],
+  "min_m": [
+   -3.1,
+   -2.3,
+   -0.253
+  ],
+  "materials": [
+   "MI_GroundBurnt",
+   "MI_WoodCharred",
+   "MI_Stone",
+   "MI_MudWall",
+   "MI_ThatchSooty"
+  ],
+  "collision_hulls": 16
+ },
+ "SM_MinkaWallBoard_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaWallBoard_A",
+  "triangle_budget": 16000,
+  "pivot": "left post centre on the ground, outside faces -Y",
+  "triangles": [
+   9888,
+   2304,
+   388
+  ],
+  "size_m": [
+   1.72,
+   0.16,
+   2.263
+  ],
+  "min_m": [
+   0.05,
+   -0.098,
+   0.057
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_MudWall",
+   "MI_BambooPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaWallMud_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaWallMud_A",
+  "triangle_budget": 14000,
+  "pivot": "left post centre on the ground, outside faces -Y",
+  "triangles": [
+   8508,
+   2204,
+   244
+  ],
+  "size_m": [
+   1.72,
+   0.118,
+   2.264
+  ],
+  "min_m": [
+   0.05,
+   -0.06,
+   0.056
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_MudWall",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_MinkaWallWindow_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_MinkaWallWindow_A",
+  "triangle_budget": 14000,
+  "pivot": "left post centre on the ground, outside faces -Y",
+  "triangles": [
+   8408,
+   2024,
+   372
+  ],
+  "size_m": [
+   1.72,
+   0.138,
+   2.262
+  ],
+  "min_m": [
+   0.05,
+   -0.079,
+   0.058
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_MudWall",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 5
+ },
+ "SM_MoatBridge_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_MoatBridge_A",
+  "triangle_budget": 22000,
+  "pivot": "near bank at deck height, runs along +X for 5.0 m",
+  "triangles": [
+   16992,
+   4424,
+   528
+  ],
+  "size_m": [
+   5.702,
+   2.511,
+   2.515
+  ],
+  "min_m": [
+   -0.351,
+   -1.256,
+   -2.31
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_Mound_Bowl_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Bowl_A",
+  "triangle_budget": 8000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   5498,
+   1546,
+   454
+  ],
+  "size_m": [
+   0.134,
+   0.091,
+   0.187
+  ],
+  "min_m": [
+   -0.059,
+   -0.056,
+   -0.179
+  ],
+  "materials": [
+   "MI_ClayPot",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Mound_Coin_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Coin_A",
+  "triangle_budget": 8000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   7432,
+   1870,
+   926
+  ],
+  "size_m": [
+   0.027,
+   0.03,
+   0.13
+  ],
+  "min_m": [
+   -0.013,
+   -0.015,
+   -0.123
+  ],
+  "materials": [
+   "MI_Copper",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Mound_Comb_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Comb_A",
+  "triangle_budget": 6000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   2542,
+   860,
+   274
+  ],
+  "size_m": [
+   0.1,
+   0.012,
+   0.101
+  ],
+  "min_m": [
+   -0.05,
+   -0.006,
+   -0.094
+  ],
+  "materials": [
+   "MI_WoodHandle",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Mound_Flute_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Flute_A",
+  "triangle_budget": 6000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   4572,
+   1610,
+   492
+  ],
+  "size_m": [
+   0.037,
+   0.025,
+   0.242
+  ],
+  "min_m": [
+   -0.012,
+   -0.012,
+   -0.234
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_Powder",
+   "MI_CordIndigo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Mound_Sandal_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Sandal_A",
+  "triangle_budget": 8000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   7284,
+   2124,
+   468
+  ],
+  "size_m": [
+   0.126,
+   0.046,
+   0.249
+  ],
+  "min_m": [
+   -0.064,
+   -0.023,
+   -0.241
+  ],
+  "materials": [
+   "MI_StrawWet",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Mound_Sickle_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Mound_Sickle_A",
+  "triangle_budget": 8000,
+  "pivot": "where the cord hangs from a belt or a stake; the thing itself along -Z",
+  "triangles": [
+   3338,
+   1210,
+   330
+  ],
+  "size_m": [
+   0.021,
+   0.127,
+   0.25
+  ],
+  "min_m": [
+   -0.011,
+   -0.114,
+   -0.242
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_IronRust",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Naginata_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Naginata_A",
+  "triangle_budget": 14000,
+  "pivot": "main hand grip, tip to +X, back of the blade to +Z; the left hand holds 0.65 m behind the pivot",
+  "triangles": [
+   12920,
+   2856,
+   438
+  ],
+  "size_m": [
+   2.35,
+   0.041,
+   0.098
+  ],
+  "min_m": [
+   -1.0,
+   -0.02,
+   -0.027
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_IronRust",
+   "MI_SteelBlade"
+  ],
+  "collision_hulls": 2,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     1.35,
+     0.0,
+     0.052
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Butt": {
+    "at_m": [
+     -1.0,
+     0.0,
+     0.0
+    ],
+    "way": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_NamePage_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_NamePage_A",
+  "triangle_budget": 2500,
+  "pivot": "the hand that holds its lower edge; the writing to -Y, the top to +Z",
+  "triangles": [
+   1202,
+   296,
+   60
+  ],
+  "size_m": [
+   0.17,
+   0.023,
+   0.245
+  ],
+  "min_m": [
+   -0.085,
+   -0.002,
+   -0.012
+  ],
+  "materials": [
+   "MI_Paper",
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_NamePage_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_NamePage_B",
+  "triangle_budget": 3500,
+  "pivot": "the hand that holds its lower edge; the writing to -Y, the top to +Z",
+  "triangles": [
+   1430,
+   408,
+   80
+  ],
+  "size_m": [
+   0.17,
+   0.025,
+   0.245
+  ],
+  "min_m": [
+   -0.085,
+   -0.019,
+   -0.012
+  ],
+  "materials": [
+   "MI_Paper",
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_NameRoll_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_NameRoll_A",
+  "triangle_budget": 9000,
+  "pivot": "left hand grip on the upper rod, the paper hangs to -Z, its writing to +Y",
+  "triangles": [
+   5344,
+   2152,
+   568
+  ],
+  "size_m": [
+   0.304,
+   0.053,
+   0.646
+  ],
+  "min_m": [
+   -0.152,
+   -0.038,
+   -0.633
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_Paper",
+   "MI_HempBlack",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_NawaLoop_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_NawaLoop_A",
+  "triangle_budget": 5000,
+  "pivot": "the knot; the noose lies level and opens to +X",
+  "triangles": [
+   2352,
+   704,
+   200
+  ],
+  "size_m": [
+   0.368,
+   0.301,
+   0.054
+  ],
+  "min_m": [
+   -0.056,
+   -0.153,
+   -0.033
+  ],
+  "materials": [
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Nawa_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Nawa_A",
+  "triangle_budget": 16000,
+  "pivot": "middle of the coil, which stands in the plane of X and Z, the loop for the belt to +Z",
+  "triangles": [
+   7496,
+   2704,
+   784
+  ],
+  "size_m": [
+   0.213,
+   0.044,
+   0.216
+  ],
+  "min_m": [
+   -0.108,
+   -0.02,
+   -0.103
+  ],
+  "materials": [
+   "MI_Rope",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_OilPaper_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_OilPaper_A",
+  "triangle_budget": 6000,
+  "pivot": "middle of its underside; the reader sits at -Y",
+  "triangles": [
+   2296,
+   712,
+   192
+  ],
+  "size_m": [
+   0.223,
+   0.298,
+   0.059
+  ],
+  "min_m": [
+   -0.112,
+   -0.149,
+   0.001
+  ],
+  "materials": [
+   "MI_PaperGlued",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Ozutsu_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Ozutsu_A",
+  "triangle_budget": 18000,
+  "pivot": "small of the stock where the main hand holds it, muzzle to +X, lock to -Y",
+  "triangles": [
+   10354,
+   3774,
+   1578
+  ],
+  "size_m": [
+   0.983,
+   0.159,
+   0.244
+  ],
+  "min_m": [
+   -0.262,
+   -0.099,
+   -0.112
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_Powder",
+   "MI_WoodOakDark",
+   "MI_Rope",
+   "MI_WoodDark",
+   "MI_Brass",
+   "MI_MatchCord",
+   "MI_MatchGlow",
+   "MI_Ash"
+  ],
+  "collision_hulls": 2,
+  "sockets": {
+   "Muzzle": {
+    "at_m": [
+     0.72,
+     0.0,
+     0.055
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Pan": {
+    "at_m": [
+     0.125,
+     -0.059,
+     0.062
+    ],
+    "way": [
+     0.0,
+     -0.4983,
+     0.867
+    ]
+   }
+  }
+ },
+ "SM_Palisade_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Palisade_A",
+  "triangle_budget": 16000,
+  "pivot": "left end on the ground, outside faces -Y, one bay of 1.82 m",
+  "triangles": [
+   7473,
+   2621,
+   395
+  ],
+  "size_m": [
+   1.825,
+   0.294,
+   3.14
+  ],
+  "min_m": [
+   -0.003,
+   -0.092,
+   -0.352
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_PaperShadow_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_PaperShadow_A",
+  "triangle_budget": 800,
+  "pivot": "the floor below; the paper is at -Y",
+  "triangles": [
+   380,
+   200,
+   100
+  ],
+  "size_m": [
+   0.47,
+   0.009,
+   1.56
+  ],
+  "min_m": [
+   -0.225,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_PaperShadow_B": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_PaperShadow_B",
+  "triangle_budget": 800,
+  "pivot": "the floor below; the paper is at -Y",
+  "triangles": [
+   532,
+   280,
+   140
+  ],
+  "size_m": [
+   0.67,
+   0.014,
+   1.545
+  ],
+  "min_m": [
+   -0.32,
+   0.0,
+   -0.02
+  ],
+  "materials": [
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_PaperShadow_C": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_PaperShadow_C",
+  "triangle_budget": 800,
+  "pivot": "the floor below; the paper is at -Y",
+  "triangles": [
+   380,
+   200,
+   100
+  ],
+  "size_m": [
+   0.505,
+   0.009,
+   1.24
+  ],
+  "min_m": [
+   -0.255,
+   0.0,
+   0.0
+  ],
+  "materials": [
+   "MI_HempBlack"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_PeddlerPack_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_PeddlerPack_A",
+  "triangle_budget": 26000,
+  "pivot": "centre on the ground, straps to +Y",
+  "triangles": [
+   12012,
+   3872,
+   968
+  ],
+  "size_m": [
+   0.785,
+   0.477,
+   1.252
+  ],
+  "min_m": [
+   -0.368,
+   -0.196,
+   -0.0
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_Bamboo",
+   "MI_WoodHandle",
+   "MI_WoodPale",
+   "MI_IronForged",
+   "MI_ClothOchre",
+   "MI_StrawGold",
+   "MI_Rope",
+   "MI_IronRust"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Plug_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Plug_A",
+  "triangle_budget": 2000,
+  "pivot": "the middle of the stopper, its thick end to +Z",
+  "triangles": [
+   1192,
+   448,
+   202
+  ],
+  "size_m": [
+   0.106,
+   0.07,
+   0.05
+  ],
+  "min_m": [
+   -0.029,
+   -0.048,
+   -0.022
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_PrisonCart_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_PrisonCart_A",
+  "triangle_budget": 40000,
+  "pivot": "ground below the axle, shafts to +X, open gate to -X",
+  "triangles": [
+   16076,
+   4936,
+   1574
+  ],
+  "size_m": [
+   4.763,
+   1.915,
+   2.151
+  ],
+  "min_m": [
+   -2.212,
+   -0.932,
+   -0.007
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_IronRust",
+   "MI_Rope",
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 10
+ },
+ "SM_Quiver_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Quiver_A",
+  "triangle_budget": 5000,
+  "pivot": "belt knot, the wearer's body is on the -Y side, feathers up",
+  "triangles": [
+   2836,
+   1148,
+   410
+  ],
+  "size_m": [
+   0.484,
+   0.192,
+   0.863
+  ],
+  "min_m": [
+   -0.241,
+   -0.066,
+   -0.26
+  ],
+  "materials": [
+   "MI_LacquerBlack",
+   "MI_BambooPale",
+   "MI_Feather",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Rabbit_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Rabbit_A",
+  "triangle_budget": 20000,
+  "pivot": "under its belly, the head to +X",
+  "triangles": [
+   18172,
+   7016,
+   2200
+  ],
+  "size_m": [
+   0.329,
+   0.14,
+   0.152
+  ],
+  "min_m": [
+   -0.166,
+   -0.07,
+   -0.0
+  ],
+  "materials": [
+   "MI_ClothAsh",
+   "MI_LacquerBlack",
+   "MI_ClothPlum"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Ramrod_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Ramrod_A",
+  "triangle_budget": 9000,
+  "pivot": "main hand grip, head to +X",
+  "triangles": [
+   4948,
+   610,
+   366
+  ],
+  "size_m": [
+   1.17,
+   0.038,
+   0.038
+  ],
+  "min_m": [
+   -0.205,
+   -0.019,
+   -0.019
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_Brass",
+   "MI_CordIndigo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RedBlanket_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_RedBlanket_A",
+  "triangle_budget": 66000,
+  "pivot": "the ground under his hips, the head to +Y",
+  "triangles": [
+   64064,
+   6720,
+   1344
+  ],
+  "size_m": [
+   0.9,
+   1.24,
+   0.345
+  ],
+  "min_m": [
+   -0.448,
+   -0.745,
+   0.004
+  ],
+  "materials": [
+   "MI_ClothRed",
+   "MI_ClothOchre"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RedCloak_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_RedCloak_A",
+  "triangle_budget": 60000,
+  "pivot": "the ground between his feet, -Y in front of him; it has fallen over the pose hub_stand",
+  "triangles": [
+   47872,
+   4848,
+   568
+  ],
+  "size_m": [
+   0.673,
+   0.544,
+   1.299
+  ],
+  "min_m": [
+   -0.334,
+   -0.336,
+   0.127
+  ],
+  "materials": [
+   "MI_ClothRed",
+   "MI_HempWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RedCover_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_RedCover_A",
+  "triangle_budget": 60000,
+  "pivot": "the ground between his feet, -Y in front of him; it has fallen over the pose sakichi_sleep",
+  "triangles": [
+   55104,
+   5312,
+   672
+  ],
+  "size_m": [
+   1.577,
+   0.946,
+   0.625
+  ],
+  "min_m": [
+   -0.763,
+   -0.317,
+   0.008
+  ],
+  "materials": [
+   "MI_ClothRed",
+   "MI_HempWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RedHat_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_RedHat_A",
+  "triangle_budget": 16000,
+  "pivot": "head bone of the wearer, faces -Y",
+  "triangles": [
+   3728,
+   1490,
+   446
+  ],
+  "size_m": [
+   0.501,
+   0.498,
+   0.371
+  ],
+  "min_m": [
+   -0.251,
+   -0.225,
+   -0.131
+  ],
+  "materials": [
+   "MI_LacquerRedOld",
+   "MI_Hemp",
+   "MI_ClothUmber"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_Reeds_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Reeds_A",
+  "triangle_budget": 14000,
+  "pivot": "root centre",
+  "triangles": [
+   6656,
+   1432,
+   330
+  ],
+  "size_m": [
+   1.159,
+   1.124,
+   1.817
+  ],
+  "min_m": [
+   -0.595,
+   -0.548,
+   -0.051
+  ],
+  "materials": [
+   "MI_StrawGold",
+   "MI_GrassWithered",
+   "MI_PlumeReed"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RiceBale_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RiceBale_A",
+  "triangle_budget": 16000,
+  "pivot": "centre on the ground, lies along X",
+  "triangles": [
+   10572,
+   2396,
+   620
+  ],
+  "size_m": [
+   0.877,
+   0.584,
+   0.531
+  ],
+  "min_m": [
+   -0.437,
+   -0.292,
+   -0.085
+  ],
+  "materials": [
+   "MI_StrawGold",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RiceBalls_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_RiceBalls_A",
+  "triangle_budget": 5000,
+  "pivot": "middle of its underside; the reader sits at -Y",
+  "triangles": [
+   4348,
+   1276,
+   436
+  ],
+  "size_m": [
+   0.25,
+   0.079,
+   0.043
+  ],
+  "min_m": [
+   -0.125,
+   -0.036,
+   0.001
+  ],
+  "materials": [
+   "MI_ClothLeaf",
+   "MI_RiceBoiled"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RiceClump_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RiceClump_A",
+  "triangle_budget": 2000,
+  "pivot": "root centre",
+  "triangles": [
+   1450,
+   466,
+   162
+  ],
+  "size_m": [
+   0.694,
+   0.878,
+   0.613
+  ],
+  "min_m": [
+   -0.403,
+   -0.47,
+   -0.022
+  ],
+  "materials": [
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RiceStubble_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RiceStubble_A",
+  "triangle_budget": 400,
+  "pivot": "root centre",
+  "triangles": [
+   80,
+   58,
+   38
+  ],
+  "size_m": [
+   0.152,
+   0.133,
+   0.143
+  ],
+  "min_m": [
+   -0.074,
+   -0.07,
+   -0.021
+  ],
+  "materials": [
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RockRiver_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RockRiver_A",
+  "triangle_budget": 8000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   5808,
+   1452,
+   300
+  ],
+  "size_m": [
+   1.514,
+   0.981,
+   0.849
+  ],
+  "min_m": [
+   -0.756,
+   -0.548,
+   -0.133
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RockRiver_B": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RockRiver_B",
+  "triangle_budget": 8000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   5808,
+   1452,
+   300
+  ],
+  "size_m": [
+   0.829,
+   0.692,
+   0.368
+  ],
+  "min_m": [
+   -0.378,
+   -0.346,
+   -0.051
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RockRiver_C": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_RockRiver_C",
+  "triangle_budget": 8000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   5808,
+   1452,
+   300
+  ],
+  "size_m": [
+   2.339,
+   1.702,
+   1.958
+  ],
+  "min_m": [
+   -1.246,
+   -0.837,
+   -0.352
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Saihai_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Saihai_A",
+  "triangle_budget": 9000,
+  "pivot": "hand grip, tip to +X",
+  "triangles": [
+   7576,
+   2214,
+   882
+  ],
+  "size_m": [
+   0.469,
+   0.115,
+   0.186
+  ],
+  "min_m": [
+   -0.169,
+   -0.057,
+   -0.132
+  ],
+  "materials": [
+   "MI_LacquerBare",
+   "MI_PaperStrips",
+   "MI_LaceMadder"
+  ],
+  "collision_hulls": 1,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     0.3,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_SakichiBannerDown_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_SakichiBannerDown_A",
+  "triangle_budget": 16000,
+  "pivot": "on the ground where it is planted, the top to +X, the cloth to +Y",
+  "triangles": [
+   13606,
+   4458,
+   984
+  ],
+  "size_m": [
+   2.381,
+   0.647,
+   0.717
+  ],
+  "min_m": [
+   -0.018,
+   -0.046,
+   -0.25
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_IronForged",
+   "MI_LacquerBlack",
+   "MI_ClothBannerDown",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_SakichiBanner_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_SakichiBanner_A",
+  "triangle_budget": 16000,
+  "pivot": "on the ground where it is planted, the top to +Z, the cloth to +X",
+  "triangles": [
+   13732,
+   4654,
+   892
+  ],
+  "size_m": [
+   0.65,
+   0.168,
+   2.95
+  ],
+  "min_m": [
+   -0.045,
+   -0.036,
+   -0.25
+  ],
+  "materials": [
+   "MI_BambooPale",
+   "MI_IronForged",
+   "MI_LacquerBlack",
+   "MI_ClothBanner",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_Sasumata_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Sasumata_A",
+  "triangle_budget": 16000,
+  "pivot": "main hand grip, fork to +X, its arms to both sides (Y); the left hand holds 0.72 m behind the pivot",
+  "triangles": [
+   7612,
+   3246,
+   792
+  ],
+  "size_m": [
+   2.401,
+   0.412,
+   0.074
+  ],
+  "min_m": [
+   -0.95,
+   -0.206,
+   -0.037
+  ],
+  "materials": [
+   "MI_WoodOak",
+   "MI_Rope",
+   "MI_IronRust",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 5,
+  "sockets": {
+   "Tip": {
+    "at_m": [
+     1.45,
+     0.0,
+     0.0
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "SM_Shrine_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Shrine_A",
+  "triangle_budget": 30000,
+  "pivot": "centre on the ground, faces -Y",
+  "triangles": [
+   8168,
+   3216,
+   1884
+  ],
+  "size_m": [
+   1.02,
+   0.945,
+   1.259
+  ],
+  "min_m": [
+   -0.5,
+   -0.472,
+   0.004
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_WoodGrey",
+   "MI_Rope",
+   "MI_Paper",
+   "MI_ClayBaked",
+   "MI_FruitPersimmon"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_Sickle_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Sickle_A",
+  "triangle_budget": 6000,
+  "pivot": "grip, handle along +X, blade hooks to -Z",
+  "triangles": [
+   1838,
+   710,
+   176
+  ],
+  "size_m": [
+   0.428,
+   0.035,
+   0.256
+  ],
+  "min_m": [
+   -0.13,
+   -0.017,
+   -0.236
+  ],
+  "materials": [
+   "MI_WoodHandle",
+   "MI_IronRust",
+   "MI_IronForged",
+   "MI_SteelBlade",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_StonePile_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_StonePile_A",
+  "triangle_budget": 14000,
+  "pivot": "centre on the ground",
+  "triangles": [
+   11340,
+   3852,
+   1260
+  ],
+  "size_m": [
+   0.504,
+   0.491,
+   0.391
+  ],
+  "min_m": [
+   -0.204,
+   -0.262,
+   -0.005
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_StoneWall_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_StoneWall_A",
+  "triangle_budget": 30000,
+  "pivot": "left end on the ground, runs along +X for 3.64 m",
+  "triangles": [
+   25316,
+   14176,
+   1584
+  ],
+  "size_m": [
+   3.775,
+   0.783,
+   1.323
+  ],
+  "min_m": [
+   -0.089,
+   -0.393,
+   -0.014
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_StoneMossy"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_StrawLitter_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_StrawLitter_A",
+  "triangle_budget": 2500,
+  "pivot": "patch centre on the ground",
+  "triangles": [
+   1320,
+   344,
+   144
+  ],
+  "size_m": [
+   1.529,
+   1.418,
+   0.051
+  ],
+  "min_m": [
+   -0.764,
+   -0.703,
+   -0.017
+  ],
+  "materials": [
+   "MI_StrawGold",
+   "MI_LeafAutumn"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_Tanzutsu_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Tanzutsu_A",
+  "triangle_budget": 14000,
+  "pivot": "small of the stock where the hand holds it, muzzle to +X, lock to -Y",
+  "triangles": [
+   6246,
+   2356,
+   1020
+  ],
+  "size_m": [
+   0.462,
+   0.08,
+   0.128
+  ],
+  "min_m": [
+   -0.101,
+   -0.05,
+   -0.052
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_Powder",
+   "MI_WoodOakDark",
+   "MI_Brass",
+   "MI_MatchCord",
+   "MI_MatchGlow",
+   "MI_Ash"
+  ],
+  "collision_hulls": 2,
+  "sockets": {
+   "Muzzle": {
+    "at_m": [
+     0.36,
+     0.0,
+     0.032
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Pan": {
+    "at_m": [
+     0.076,
+     -0.027,
+     0.037
+    ],
+    "way": [
+     0.0,
+     -0.4983,
+     0.867
+    ]
+   }
+  }
+ },
+ "SM_TempleGate_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_TempleGate_A",
+  "triangle_budget": 60000,
+  "pivot": "threshold centre on the ground, passage along Y",
+  "triangles": [
+   37536,
+   15256,
+   9200
+  ],
+  "size_m": [
+   5.02,
+   3.536,
+   4.25
+  ],
+  "min_m": [
+   -2.51,
+   -1.348,
+   -0.102
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_WoodGrey",
+   "MI_IronRust"
+  ],
+  "collision_hulls": 9,
+  "passage": "open"
+ },
+ "SM_Teppo_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Teppo_A",
+  "triangle_budget": 16000,
+  "pivot": "small of the stock where the main hand holds it, muzzle to +X, lock to -Y",
+  "triangles": [
+   8242,
+   2942,
+   1300
+  ],
+  "size_m": [
+   1.351,
+   0.099,
+   0.174
+  ],
+  "min_m": [
+   -0.27,
+   -0.06,
+   -0.083
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_Powder",
+   "MI_WoodOak",
+   "MI_Brass",
+   "MI_MatchCord",
+   "MI_MatchGlow",
+   "MI_Ash",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 2,
+  "sockets": {
+   "Muzzle": {
+    "at_m": [
+     1.08,
+     0.0,
+     0.04
+    ],
+    "way": [
+     1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Butt": {
+    "at_m": [
+     -0.27,
+     0.0,
+     -0.019
+    ],
+    "way": [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   },
+   "Pan": {
+    "at_m": [
+     0.1,
+     -0.03,
+     0.044
+    ],
+    "way": [
+     0.0,
+     -0.4983,
+     0.867
+    ]
+   }
+  }
+ },
+ "SM_ThickCoatCover_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_ThickCoatCover_A",
+  "triangle_budget": 66000,
+  "pivot": "the ground between his feet, -Y in front of him; it has fallen over the pose hub_slouch",
+  "triangles": [
+   63152,
+   6488,
+   1292
+  ],
+  "size_m": [
+   1.448,
+   0.967,
+   0.684
+  ],
+  "min_m": [
+   -0.743,
+   -0.691,
+   -0.006
+  ],
+  "materials": [
+   "MI_ClothBlack",
+   "MI_ClothMist"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_ThickCoatFolded_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_ThickCoatFolded_A",
+  "triangle_budget": 7000,
+  "pivot": "middle of its underside",
+  "triangles": [
+   6816,
+   2392,
+   392
+  ],
+  "size_m": [
+   0.468,
+   0.345,
+   0.116
+  ],
+  "min_m": [
+   -0.235,
+   -0.169,
+   0.001
+  ],
+  "materials": [
+   "MI_ClothBlack",
+   "MI_ClothMist"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_ThickCoatShoulders_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_ThickCoatShoulders_A",
+  "triangle_budget": 66000,
+  "pivot": "the ground between his feet, -Y in front of him; it has fallen over the pose hub_kneel",
+  "triangles": [
+   53640,
+   5444,
+   1032
+  ],
+  "size_m": [
+   0.785,
+   0.492,
+   0.887
+  ],
+  "min_m": [
+   -0.372,
+   -0.131,
+   -0.008
+  ],
+  "materials": [
+   "MI_ClothBlack",
+   "MI_ClothMist"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_Torch_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Torch_A",
+  "triangle_budget": 9000,
+  "pivot": "main hand grip, the end that burns to +X",
+  "triangles": [
+   6064,
+   1528,
+   190
+  ],
+  "size_m": [
+   0.923,
+   0.111,
+   0.111
+  ],
+  "min_m": [
+   -0.22,
+   -0.055,
+   -0.062
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_WoodDark",
+   "MI_WoodOakDark",
+   "MI_StrawWet",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_TreeCedar_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_TreeCedar_A",
+  "triangle_budget": 45000,
+  "pivot": "trunk centre on the ground",
+  "triangles": [
+   24888,
+   7252,
+   2752
+  ],
+  "size_m": [
+   6.465,
+   6.895,
+   17.612
+  ],
+  "min_m": [
+   -3.179,
+   -3.574,
+   -0.162
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_TreeCedar_B": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_TreeCedar_B",
+  "triangle_budget": 45000,
+  "pivot": "trunk centre on the ground",
+  "triangles": [
+   23368,
+   6832,
+   2632
+  ],
+  "size_m": [
+   7.152,
+   7.243,
+   21.66
+  ],
+  "min_m": [
+   -3.547,
+   -3.87,
+   -0.166
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_TreeCedar_C": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_TreeCedar_C",
+  "triangle_budget": 45000,
+  "pivot": "trunk centre on the ground",
+  "triangles": [
+   20064,
+   5820,
+   2200
+  ],
+  "size_m": [
+   5.703,
+   5.727,
+   11.095
+  ],
+  "min_m": [
+   -2.749,
+   -3.039,
+   -0.158
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_TreeZelkova_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_TreeZelkova_A",
+  "triangle_budget": 90000,
+  "pivot": "trunk centre on the ground",
+  "triangles": [
+   45859,
+   15713,
+   4897
+  ],
+  "size_m": [
+   10.705,
+   8.04,
+   10.595
+  ],
+  "min_m": [
+   -4.59,
+   -3.979,
+   -0.143
+  ],
+  "materials": [
+   "MI_BarkZelkova",
+   "MI_LeafAutumn"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_Watchtower_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_Watchtower_A",
+  "triangle_budget": 60000,
+  "pivot": "centre on the ground, ladder on the +Y side",
+  "triangles": [
+   35590,
+   10176,
+   1756
+  ],
+  "size_m": [
+   4.262,
+   4.301,
+   7.042
+  ],
+  "min_m": [
+   -2.122,
+   -2.151,
+   -0.308
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_Stone",
+   "MI_Rope",
+   "MI_WoodPale",
+   "MI_ThatchSooty",
+   "MI_ThatchWeathered",
+   "MI_ThatchCut"
+  ],
+  "collision_hulls": 11
+ },
+ "SM_WaterDrop_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_WaterDrop_A",
+  "triangle_budget": 200,
+  "pivot": "middle, falls to +X",
+  "triangles": [
+   104,
+   68,
+   44
+  ],
+  "size_m": [
+   0.022,
+   0.005,
+   0.005
+  ],
+  "min_m": [
+   -0.015,
+   -0.003,
+   -0.003
+  ],
+  "materials": [
+   "MI_SteelBlade"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_WellStone_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_WellStone_A",
+  "triangle_budget": 30000,
+  "pivot": "well centre on the ground",
+  "triangles": [
+   21586,
+   8698,
+   1747
+  ],
+  "size_m": [
+   2.186,
+   1.441,
+   4.467
+  ],
+  "min_m": [
+   -1.085,
+   -0.712,
+   -2.4
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_StoneMossy",
+   "MI_WoodGrey",
+   "MI_Rope"
+  ],
+  "collision_hulls": 11
+ },
+ "SM_WhiteCord_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_WhiteCord_A",
+  "triangle_budget": 16000,
+  "pivot": "head bone of the wearer, faces -Y",
+  "triangles": [
+   6704,
+   2680,
+   764
+  ],
+  "size_m": [
+   0.172,
+   0.288,
+   0.29
+  ],
+  "min_m": [
+   -0.086,
+   -0.1,
+   -0.158
+  ],
+  "materials": [
+   "MI_HempWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_WoodBucket_A": {
+  "category": "Environment",
+  "content_path": "/Game/Hata/Environment/SM_WoodBucket_A",
+  "triangle_budget": 8000,
+  "pivot": "centre of the base",
+  "triangles": [
+   3606,
+   936,
+   306
+  ],
+  "size_m": [
+   0.31,
+   0.302,
+   0.367
+  ],
+  "min_m": [
+   -0.155,
+   -0.151,
+   0.003
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_Bamboo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_WoodTag_A": {
+  "category": "Props",
+  "content_path": "/Game/Hata/Props/SM_WoodTag_A",
+  "triangle_budget": 1500,
+  "pivot": "hole of the cord, face to -Y",
+  "triangles": [
+   1112,
+   322,
+   38
+  ],
+  "size_m": [
+   0.052,
+   0.019,
+   0.172
+  ],
+  "min_m": [
+   -0.026,
+   -0.01,
+   -0.115
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_Rope",
+   "MI_LacquerBlack"
+  ],
+  "collision_hulls": 1
+ }
+}

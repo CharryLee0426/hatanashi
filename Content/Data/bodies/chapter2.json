@@ -1,0 +1,42 @@
+{
+  "styles": [
+    {"id": "gun", "strike": "gun_butt"},
+    {"id": "bundle", "strike": "bundle_jab"},
+    {"id": "pot", "strike": "pot_drop"},
+    {"id": "gensai", "strike": "gensai_ramrod_1"},
+    {"id": "crowd", "base": "hub"}
+  ],
+  "bodies": [
+    {"id": "shield_bearer", "style": "bundle",
+      "clips": {"move_shield_press": "bundle_press", "move_shield_jab": "bundle_jab", "move_shield_plant": "bundle_plant"},
+      "states": {"bundle_plant": "bundle_plant"}},
+    {"id": "musketeer", "style": "gun",
+      "clips": {"move_musketeer_shot": "gun_fire", "move_musketeer_reload": "gun_reload_1", "move_musketeer_butt": "gun_butt"},
+      "states": {"musketeer_aim": "gun_aim", "musketeer_locked": "gun_aim",
+        "musketeer_load_1": "gun_reload_1", "musketeer_load_2": "gun_reload_2", "musketeer_load_3": "gun_reload_3"}},
+    {"id": "bomber", "style": "pot",
+      "clips": {"move_bomber_throw": "pot_throw", "move_bomber_drop": "pot_drop"},
+      "states": {"bomber_toss": "pot_toss_idle"}},
+    {"id": "gensai", "style": "gensai",
+      "states": {"gensai_ignite": "gensai_fan", "gensai_volley": "gensai_volley", "gensai_count": "gensai_count",
+        "gensai_empty": "gensai_empty", "gensai_pot": "gensai_pot",
+        "gensai_misfire": "gensai_misfire", "last_words": "gensai_fall", "speaks": "gensai_says"}},
+
+    {"id": "toothless", "names": ["豁牙"], "style": "hub", "pose": "stand", "rooms": {"room_ch2_sugino": "torch_held"}},
+    {"id": "lean_soldier", "names": ["瘦子", "弥平"], "style": "hub", "pose": "slouch", "rooms": {"room_ch2_sugino": "torch_down"}},
+    {"id": "messenger", "names": ["传令兵"], "style": "hub", "pose": "stand"},
+    {"id": "saltpeter_maker", "names": ["硝土匠"], "style": "hub", "pose": "earth"},
+    {"id": "sugino_headman", "names": ["杉野名主"], "style": "hub", "pose": "stand",
+      "states": {"hides": "crowd_kneel"}},
+    {"id": "sugino_villager", "names": ["村人"], "style": "hub", "pose": "stand",
+      "states": {"flee": "villager_flee", "kneel": "crowd_kneel", "hides": "crowd_kneel"}},
+    {"id": "sentry", "style": "crowd", "pose": "soldier_stand",
+      "states": {"turn": "soldier_turn"}},
+    {"id": "sentry_b", "style": "crowd", "pose": "soldier_stand",
+      "states": {"turn": "soldier_turn"}},
+    {"id": "captive", "style": "crowd", "pose": "captive_hold"},
+    {"id": "captive_b", "style": "crowd", "pose": "captive_hold"},
+    {"id": "kneeler", "style": "crowd", "pose": "kneel"},
+    {"id": "kneeler_b", "style": "crowd", "pose": "kneel"}
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "id": "room_ch1_headman_yard", "map": "/Game/Hata/Maps/Ch1/L_ch1_headman_yard", "kind": "combat", "name": "名主宅院",
+ "design": {
+  "silhouette": "The only yard with a real wall around it: long low stone, a big thatched house at the back, a white storehouse with a black hole for a door.",
+  "landmark": "The headman's long house with its open veranda across the whole back of the yard.",
+  "fight": "A closed court with a veranda one step higher along the back and a stone lantern, a well and a cart as islands. Whoever holds the veranda sees everything, so the fight circles around it.",
+  "story": "Paper ash fills the tipped ledger chest and a charred beam lies on it. The cash chest beside it is still locked: they came for the names, not for the money."
+ },
+ "light": {"preset": "dawn", "sun": {"yaw": -60, "pitch": -14}, "sky_scale": 1.7, "ev": 8.8},
+ "ground": {"layers": ["gravel", "earth", "burnt", "stone"], "noise": 0.04, "seed": 58, "forest": [0.050, 0.050, 0.026], "forest_from": [44, 100]},
+ "hills": {"start": 34, "rise": 42, "open": [[60, 24]], "horizon": 0.45},
+ "height": [{"area": [[6.6, -9], [16, -9], [16, 9], [6.6, 9]], "soft": 1.0, "to": 0.12}],
+ "paint": [
+  {"path": [[-26, 0], [-12, 0], [-4, 0.4], [7, 0]], "width": 2.4, "soft": 1.6, "ragged": 0.9, "layer": 1}, {"path": [[5.6, -9], [5.4, 0], [5.6, 9]], "width": 1.6, "soft": 1.4, "ragged": 0.6, "layer": 1, "amount": 0.8},
+  {"at": [3.8, 5.0], "r": 1.8, "soft": 2.2, "ragged": 0.9, "layer": 2, "amount": 0.9}, {"at": [-4, -9.8], "r": 3.2, "soft": 2.0, "ragged": 1.2, "layer": 2, "amount": 0.8},
+  {"area": [[-30, -30], [30, -30], [30, -13], [-30, -13]], "soft": 2, "ragged": 1, "layer": 1}, {"area": [[-30, 13], [30, 13], [30, 30], [-30, 30]], "soft": 2, "ragged": 1, "layer": 1}, {"at": [-2.6, 6.2], "r": 0.8, "soft": 1.2, "layer": "wet", "amount": 0.7}
+ ],
+ "walk": [[-17.4, -2.2], [-12.6, -2.4], [-12.4, -11.2], [-6.4, -11.4], [-6.2, -13.6], [-1.6, -13.6], [-1.4, -11.4], [7.0, -11.4], [7.4, -7.8], [13.0, -7.8], [13.0, 7.8], [7.4, 7.8], [7.0, 11.4], [-1.4, 11.4], [-1.6, 13.6], [-6.2, 13.6], [-6.4, 11.4], [-12.4, 11.2], [-12.6, 2.4], [-17.4, 2.2]],
+ "fight": [-2.2, 0, 9.6],
+ "houses": [{"layout": "Minka_A", "at": [10.8, -3.64], "face": 180, "post": true}, {"layout": "Minka_A", "at": [10.8, 3.64], "face": 180}, {"layout": "Minka_B_Shut", "at": [2.4, -9.6], "face": 90, "mats": {"MI_MudWall": "MI_PlasterAged"}}],
+ "things": [
+  {"m": "RoomLedgerChest", "at": [3.6, 4.6], "yaw": 200, "post": 0.5}, {"m": "CashChest", "at": [2.0, 6.1], "face": 200, "post": 0.4},
+  {"m": "Lantern", "at": [-0.6, -3.8], "yaw": 0, "post": 0.35}, {"m": "WellStone", "at": [-6.8, 5.8], "yaw": 60, "post": 0.8}, {"m": "WoodBucket", "at": [-5.6, 5.0], "yaw": 0, "solid": false},
+  {"m": "TreeZelkova", "at": [-8.6, -7.0], "yaw": 300, "s": 0.85, "post": 0.5}, {"m": "RockRiver_A", "at": [-7.0, -8.4], "yaw": 30, "post": 0.5}, {"m": "RockRiver_B", "at": [-9.8, -5.4], "yaw": 80},
+  {"m": "Cart", "at": [-1.4, 2.6], "yaw": 30, "post": 0.9}, {"m": "RiceBale", "at": [5.6, -7.2], "yaw": 90, "post": 0.45}, {"m": "RiceBale", "at": [5.6, -6.2], "yaw": 84, "post": 0.45}, {"m": "RiceBale", "at": [5.6, -6.7, 0.36], "yaw": 90},
+  {"m": "BannerPole", "at": [4.6, 9.8], "yaw": 200, "pitch": 6, "solid": false}, {"m": "ClothHeap", "at": [0.4, 8.6], "yaw": 40, "solid": false}, {"m": "Register", "at": [2.7, 3.6], "yaw": 80, "s": 0.8, "solid": false},
+  {"m": "StoneBlock_A", "at": [7.0, -0.4], "yaw": 90, "s": [0.9, 0.7, 0.42]}
+ ],
+ "rows": [
+  {"m": "StoneWall", "pts": [[-12.9, 2.6], [-12.9, 11.8], [-6.6, 11.9]], "step": 2.2, "s": 1.5, "vary": 0.05}, {"m": "StoneWall", "pts": [[-1.2, 11.9], [7.6, 11.9], [7.7, 8.2]], "step": 2.2, "s": 1.5, "vary": 0.05},
+  {"m": "StoneWall", "pts": [[-12.9, -2.6], [-12.9, -11.8], [-6.6, -11.9]], "step": 2.2, "s": 1.5, "vary": 0.05}, {"m": "StoneWall", "pts": [[-1.2, -11.9], [7.6, -11.9], [7.7, -8.2]], "step": 2.2, "s": 1.5, "vary": 0.05},
+  {"m": "FenceBamboo", "pts": [[-13.6, -2.7], [-18.4, -2.7]], "step": 1.9}, {"m": "FenceBamboo", "pts": [[-13.6, 2.7], [-18.4, 2.7]], "step": 1.9}
+ ],
+ "plants": [
+  {"use": "tufts", "on": 1, "area": [[-26, -26], [26, -26], [26, 26], [-26, 26]], "outside": true}, {"use": "tufts", "path": [[-12, 3], [-12, 11], [6, 11]], "width": 0.9, "every": 0.5}, {"use": "tufts", "path": [[-12, -3], [-12, -11], [6, -11]], "width": 0.9, "every": 0.5},
+  {"m": "LeafLitter", "at": [-8.4, -7.0], "r": 3.6, "soft": 2, "every": 1.0, "s": [0.7, 1.2]}, {"use": "bushes", "path": [[-14.6, -4], [-14.4, -13.6], [9, -14]], "width": 2.4}, {"use": "bushes", "path": [[-14.6, 4], [-14.4, 13.8], [9, 14]], "width": 2.4},
+  {"use": "bamboo", "area": [[15.4, -14], [26, -16], [26, 16], [15.4, 14]], "every": 1.2}, {"use": "cedars", "ring": [33, 185], "open": [[60, 20]]}
+ ],
+ "fires": [{"at": [3.7, 5.1, 0.06], "size": 0.5, "lumens": 3500, "reach": 7}],
+ "smoke": [{"at": [3.7, 5.1, 0.5], "drift": [2, -3], "tall": 7, "size": 0.7, "amount": 0.3, "speed": 0.07, "shade": 0.4, "fire": 0.2}, {"at": [40, 60, 4], "drift": [-14, -30], "tall": 50, "size": 6, "amount": 0.4, "speed": 0.013, "shade": 0.25}],
+ "embers": [{"at": [3.7, 5.0, 0.4], "tall": 3, "drift": [0.5, -1], "size": 0.8}],
+ "markers": {
+  "start": [-15.6, 0, 0],
+  "enemies": [[4.6, 0.4, 180], [-3.0, -7.6, 120], [-4.2, 8.6, 240], [5.0, -4.4, 170], [5.4, 7.6, 200], [2.0, -2.2, 180], [-9.6, 8.6, -60], [0.4, 0.2, 180]],
+  "doors": [[-3.9, -12.2, 90], [5.9, 1.4, 180], [-3.9, 12.2, -90]],
+  "look": [{"id": "line_ch1_room_headman_01", "at": [3.6, 4.6, 0.35]}],
+  "reward": [-3.2, -0.6, 0], "listen": [0, 0, 14]
+ },
+ "shots": {"game": [-12.6, 0, 0], "fight": [-3.4, 1.2, 34], "wide": {"eye": [-14.5, 8.5, 6.5], "look": [3.5, -2.0, 0.6], "fov": 72}}
+}

@@ -1,0 +1,80 @@
+{
+ "id": "room_ch5_shut_town", "map": "/Game/Hata/Maps/Ch5/L_ch5_shut_town", "kind": "combat", "name": "空城下",
+ "design": {
+  "silhouette": "A street between two rows of low roofs that ends at a row of houses across it, and over their ridge the keep with its lit windows.",
+  "landmark": "The doors: every one is shut, and out of the gap of every second one somebody looks: a face, a shoulder, four fingers on the edge of the door, and the lamp of his room behind him. On the paper windows the shadows of people who do not move.",
+  "fight": "The street is empty down its middle, and between the lamps it is dark. They wait at the corners, in the gap between two houses and where the street turns: walk from light to light and look into the dark before you pass it.",
+  "story": "The same people who knelt here in the summer. Nobody kneels tonight and nobody comes out; all lamps burn. A pail stands where somebody let go of it. Under one of the eaves hangs the lantern with the rabbit."
+ },
+ "light": {"preset": "night", "ev": 2.45, "sky": {"nits": 3.4, "turn": 0.521}, "sky_scale": 1.7, "sun": {"yaw": -62, "pitch": -47, "lux": 5.5, "temperature": 7800}, "fog": {"density": 0.016, "luminance": [0.42, 0.52, 0.7], "glow": [0.12, 0.07, 0.04], "start": 10}},
+ "ground": {"layers": ["street", "swept", "grass", "stone"], "noise": 0.03, "seed": 562, "forest": [0.03, 0.036, 0.03], "loose": 1},
+ "hills": {"start": 96, "rise": 40, "open": [[-9, 30], [180, 40]], "horizon": 0.4},
+ "height": [
+  {"path": [[-60, 0], [-18, 0]], "width": 9, "soft": 8, "to": [-0.6, 0.0]}
+ ],
+ "paint": [
+  {"path": [[-60, 0.4], [-18, 0.2], [-6, -0.2], [4, 0.1], [9, 0], [15, 0], [24, 0]], "width": 3.2, "soft": 1.4, "ragged": 0.8, "layer": 1, "amount": 0.5}, {"path": [[9.2, -24], [9.2, 24]], "width": 3.0, "soft": 1.4, "ragged": 0.8, "layer": 1, "amount": 0.5}, {"path": [[-17, -6.1], [4, -6.0]], "width": 1.0, "soft": 1.0, "ragged": 0.8, "layer": "wet", "amount": 0.42},
+  {"path": [[-17, 6.1], [4, 6.0]], "width": 1.0, "soft": 1.0, "ragged": 0.8, "layer": "wet", "amount": 0.42}, {"at": [-7.4, -1.6], "r": 2.0, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.44}, {"at": [-1.6, 2.2], "r": 1.6, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.46}, {"at": [5.2, -1.0], "r": 2.2, "soft": 1.8, "ragged": 1.2, "layer": "wet", "amount": 0.44},
+  {"at": [10.6, 2.0], "r": 2.0, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.44}, {"at": [9.0, -7.4], "r": 1.8, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.42}, {"path": [[-40, -1.0], [-10, -1.2], [2, -1.0], [8.2, -4], [8.4, -20]], "width": 0.28, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.5},
+  {"path": [[-40, 0.5], [-10, 0.3], [3, 0.5], [9.8, -4], [10.0, -20]], "width": 0.28, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.5}, {"area": [[-90, -90], [-34, -40], [-34, 40], [-90, 90]], "soft": 3, "ragged": 2.0, "layer": 2}
+ ],
+ "walk": [[-18.4, -5.8], [4.4, -5.8], [5.4, -6.4], [5.4, -11.0], [13.6, -11.0], [13.7, -2.4], [15.6, -1.4], [15.6, 1.4], [13.7, 2.4], [13.6, 11.0], [6.0, 11.0], [6.0, 6.2], [4.8, 5.8], [-3.95, 5.8], [-3.95, 8.4], [-5.85, 8.4], [-5.85, 5.8], [-18.4, 5.8]],
+ "fight": [2.0, 0.2, 10.0],
+ "cells": [
+  {"cell": "B", "at": [-14.6, -7.1], "yaw": -1, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TraceDoor_B", 1.9, 0.03, 0.0]]}, {"cell": "C", "at": [-9.4, -7.0], "yaw": 1, "hang": [["TownNoren_B", 0.95, 0.06, 1.98], ["TownLantern_A", 0.05, 0.8, 2.02]]}, {"cell": "A", "at": [-5.2, -7.15], "yaw": 0, "mats": {"MI_TownPaper": "MI_TownPaperLit"}, "hang": [["PaperShadow_A", -0.95, -0.05, 0.22]]},
+  {"cell": "B", "at": [-0.0, -6.9], "yaw": -1, "hang": [["TraceDoor_A", -1.9, 0.03, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0], ["TownLantern_A", 0.95, 0.95, 1.98]]}, {"cell": "A", "at": [-14.2, 7.0], "yaw": 180, "mats": {"MI_TownPaper": "MI_TownPaperLit"}, "hang": [["PaperShadow_C", -0.8, -0.05, 0.22]]},
+  {"cell": "B", "at": [-9.0, 7.0], "yaw": 180, "hang": [["TraceDoor_A", -1.9, 0.03, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0], ["TownLantern_A", -0.95, 0.95, 1.98]]}, {"cell": "A", "at": [-1.8, 7.05], "yaw": 180, "mats": {"MI_TownPaper": "MI_TownPaperLit"}, "hang": [["PaperShadow_B", -0.95, -0.05, 0.22], ["TraceLantern_A", 0.75, 0.82, 2.1, 42]]},
+  {"cell": "C", "at": [2.4, 7.2], "yaw": 179, "hang": [["TraceDoor_B", -0.95, 0.03, 0.0], ["TownNoren_B", 0.95, 0.06, 1.98]]}, {"cell": "B", "at": [15.0, -11.0], "yaw": 90, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TraceDoor_B", 1.9, 0.03, 0.0], ["TownLantern_A", 0.95, 0.95, 1.98]]},
+  {"cell": "A", "at": [14.9, -5.7], "yaw": 91, "mats": {"MI_TownPaper": "MI_TownPaperLit"}, "hang": [["PaperShadow_A", -0.95, -0.05, 0.22]]}, {"cell": "C", "at": [14.9, 5.8], "yaw": 90, "hang": [["TraceDoor_B", -0.95, 0.03, 0.0], ["TownNoren_B", 0.95, 0.06, 1.98], ["TownLantern_A", 0.05, 0.8, 2.02]]},
+  {"cell": "B", "at": [15.0, 11.1], "yaw": 89, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0]]}, {"cell": "A", "at": [15.2, -16.2], "yaw": 90, "solid": false, "mats": {"MI_TownPaper": "MI_TownPaperLit"}}, {"cell": "C", "at": [15.2, 16.3], "yaw": 90, "solid": false}, {"cell": "B", "at": [15.3, -21.4], "yaw": 90, "solid": false},
+  {"cell": "B", "at": [8.2, -22.5], "yaw": 2, "solid": false, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0], ["TownLantern_A", 0.95, 0.95, 1.98]]}, {"cell": "A", "at": [3.0, -22.4], "yaw": 0, "solid": false, "mats": {"MI_TownPaper": "MI_TownPaperLit"}},
+  {"cell": "A", "at": [9.6, 22.6], "yaw": 180, "solid": false, "mats": {"MI_TownPaper": "MI_TownPaperLit"}, "hang": [["TownLantern_A", 0.95, 0.8, 2.02]]}, {"cell": "B", "at": [4.4, 22.5], "yaw": 180, "solid": false}, {"cell": "A", "at": [-19.8, -7.1], "yaw": 0, "solid": false, "mats": {"MI_TownPaper": "MI_TownPaperLit"}}, {"cell": "C", "at": [-18.4, 7.1], "yaw": 180, "solid": false},
+  {"cell": "B", "at": [-25.0, -7.2], "yaw": 0, "solid": false, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0], ["TownLantern_A", 0.95, 0.95, 1.98]]}, {"cell": "B", "at": [-23.6, 7.2], "yaw": 180, "solid": false, "hang": [["TownShutter_A", -1.9, 0.02, 0.0], ["TownShutter_A", 0.0, 0.02, 0.0], ["TownShutter_A", 1.9, 0.02, 0.0], ["TownLantern_A", 0.95, 0.95, 1.98]]}
+ ],
+ "things": [
+  {"m": "TownKido_A", "at": [15.6, 0], "face": 180, "post": 0.14}, {"m": "TownGateLeaf_A", "at": [15.7, -1.5], "face": 262}, {"m": "TownLantern_B", "at": [14.6, 2.1], "yaw": 200, "post": 0.12}, {"m": "TownKido_A", "at": [-29.0, 0], "face": 180, "solid": false}, {"m": "RedCart_B", "at": [-0.67, -3.26], "yaw": -14, "cover": 0, "tag": "cart", "r": 1.15},
+  {"m": "TownBales_B", "at": [5.6, 3.19], "yaw": 80, "cover": 0, "tag": "stone", "r": 1.05}, {"m": "TownBales_B", "at": [9.19, -4.4], "yaw": 6, "cover": 0, "tag": "stone", "r": 1.05}, {"m": "TownTub_A", "at": [-7.0, -6.1], "yaw": 10, "post": 0.45}, {"m": "TownTub_A", "at": [3.9, -6.3], "yaw": 60, "post": 0.45}, {"m": "TownTub_A", "at": [-6.4, 6.0], "yaw": 170, "post": 0.45},
+  {"m": "TownTub_A", "at": [0.35, 6.2], "yaw": 170, "post": 0.45}, {"m": "TownGoods_C", "at": [-12.6, 5.8], "yaw": 181, "post": 0.5}, {"m": "TownCart_A", "at": [-16.4, -3.6], "yaw": 4, "post": 0.9}, {"m": "TownStall_A", "at": [12.0, 8.4], "yaw": 100, "post": 0.05}, {"m": "TownBales_A", "at": [12.6, -8.6], "yaw": 94, "post": 0.8}, {"m": "LimeFirewood_A", "at": [-4.9, 9.0], "yaw": 4, "post": 0.6},
+  {"m": "WoodBucket", "at": [-8.7, 2.2], "yaw": 40, "pitch": 84, "solid": false}, {"m": "WoodBucket", "at": [3.0, 5.7], "yaw": 10, "solid": false}, {"m": "WoodBucket", "at": [-12.4, -5.7], "yaw": 70, "solid": false}, {"m": "TownGoods_A", "at": [1.9, -5.8], "yaw": 2, "post": 0.4}, {"m": "SandalsSmall_A", "at": [-5.9, -6.35], "yaw": 84, "solid": false}, {"m": "SandalBundle_A", "at": [-1.0, 6.15], "yaw": 20, "solid": false}
+ ],
+ "rows": [
+  {"m": "TownFence_A", "pts": [[4.3, -7.2], [4.3, -18.4]], "step": 4, "post": false}, {"m": "TownFence_A", "pts": [[5.0, 18.9], [5.0, 6.9]], "step": 4, "post": false}, {"m": "TownFence_A", "pts": [[-3.0, 9.6], [-7.0, 9.6]], "step": 4, "post": false}, {"m": "TownDrain_A", "pts": [[-17.4, -5.85], [2.6, -5.85]], "step": 4, "solid": false, "post": false},
+  {"m": "TownDrain_A", "pts": [[-17.4, 5.85], [-7.4, 5.85]], "step": 4, "solid": false, "post": false}
+ ],
+ "sets": [
+  {"set": "keep", "at": [124, -26], "yaw": -11, "z": -7.4}, {"set": "town", "at": [21, 3], "yaw": -5}, {"set": "town", "at": [-14, -20], "yaw": -90}
+ ],
+ "lamps": [
+  {"at": [-13.064, -7.897, 1.5], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false}, {"at": [-13.087, -6.346, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [-9.364, -6.179, 1.72], "lumens": 480, "reach": 8, "source": 0.08, "shadow": false}, {"at": [-6.15, -6.6, 1.4], "lumens": 240, "reach": 5.0, "source": 0.3, "shadow": false},
+  {"at": [-1.583, -7.642, 1.6], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false}, {"at": [-1.506, -6.094, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [0.967, -5.947, 1.68], "lumens": 480, "reach": 8, "source": 0.08, "shadow": false}, {"at": [-13.25, 6.45, 1.4], "lumens": 240, "reach": 5.0, "source": 0.3, "shadow": false},
+  {"at": [-7.43, 7.77, 1.6], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false}, {"at": [-7.48, 6.22, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [-8.05, 6.03, 1.68], "lumens": 480, "reach": 8, "source": 0.08, "shadow": false}, {"at": [-0.85, 6.5, 1.4], "lumens": 240, "reach": 5.0, "source": 0.3, "shadow": false},
+  {"at": [-2.55, 6.21, 1.8], "lumens": 620, "reach": 8, "source": 0.08, "shadow": false}, {"at": [2.773, 7.964, 1.5], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false}, {"at": [2.696, 6.415, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [15.77, -9.41, 1.5], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false},
+  {"at": [14.22, -9.46, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [14.03, -10.05, 1.68], "lumens": 480, "reach": 8, "source": 0.08, "shadow": false}, {"at": [14.367, -6.659, 1.4], "lumens": 240, "reach": 5.0, "source": 0.3, "shadow": false}, {"at": [15.67, 5.44, 1.5], "lumens": 70, "reach": 2.8, "temperature": 2900, "source": 0.08, "shadow": false},
+  {"at": [14.12, 5.49, 1.75], "lumens": 26, "reach": 2.2, "temperature": 3300, "source": 0.1, "shadow": false}, {"at": [14.08, 5.85, 1.72], "lumens": 480, "reach": 8, "source": 0.08, "shadow": false}, {"at": [14.6, 2.1, 1.95], "lumens": 560, "reach": 9, "source": 0.1, "shadow": false}, {"at": [-10.4, -8.4, 1.5], "lumens": 520, "reach": 6, "source": 0.1, "shadow": true}
+ ],
+ "people": [
+  {"who": "kneeler_town_b", "does": "peeks_low", "at": [-12.606, -7.445], "z": 0.473, "face": 89}, {"who": "kneeler_town", "does": "peeks", "at": [-2.025, -7.175], "z": -0.005, "face": 89}, {"who": "kneeler_town_c", "does": "peeks", "at": [-6.98, 7.31], "z": 0.033, "face": 270}, {"who": "kneeler_b", "does": "peeks_low", "at": [3.215, 7.496], "z": 0.464, "face": 269},
+  {"who": "kneeler", "does": "peeks_low", "at": [15.31, -8.96], "z": 0.441, "face": 180}, {"who": "ferry_folk_c", "does": "peeks_low", "at": [15.21, 4.99], "z": 0.486, "face": 180}
+ ],
+ "mist": [
+  {"at": [-26, 0, 0.1], "size": 11, "amount": 0.28, "drift": [5, 0], "tall": 1.3, "speed": 0.01}, {"at": [9.2, -17, 0.1], "size": 8, "amount": 0.3, "drift": [0, 5], "tall": 1.3, "speed": 0.012}, {"at": [9.4, 17, 0.1], "size": 8, "amount": 0.3, "drift": [0, -5], "tall": 1.3, "speed": 0.012}, {"at": [46, -8, 5], "size": 30, "amount": 0.25, "drift": [4, 10], "tall": 3, "speed": 0.005}
+ ],
+ "smoke": [
+  {"at": [-9.4, -9.0, 3.6], "drift": [4, -1], "tall": 10, "size": 0.8, "amount": 0.14, "speed": 0.03, "shade": 1.6}
+ ],
+ "plants": [
+  {"use": "tufts", "path": [[-17, -6.6], [3, -6.6]], "width": 0.4, "every": 0.6, "s": [0.4, 0.9], "clump": 0.5}, {"use": "tufts", "path": [[-17, 6.6], [3, 6.6]], "width": 0.4, "every": 0.6, "s": [0.4, 0.9], "clump": 0.5}, {"use": "tufts", "path": [[13.9, -13], [13.9, -3]], "width": 0.4, "every": 0.6, "s": [0.4, 0.9], "clump": 0.5},
+  {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[-8, -4.6], [4, -4.6], [4, -2.6], [-8, -2.6]], "every": 2.2}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [5.6, 3.0], "r": 2.2, "every": 1.4}, {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [92, 200], "shade": 115, "open": [[-10, 30]], "clear": true}
+ ],
+ "markers": {
+  "start": [-13.2, 0.2, 0],
+  "enemies": [[2.6, -1.0, 180], [4.6, 1.4, 180], [7.6, -0.8, 180], [9.8, 1.2, 180], [11.0, -1.8, 180], [8.0, -8.2, 120], [8.4, 7.8, -120], [-1.2, 2.4, 185], [12.6, 0.6, 180]],
+  "points": [{"id": "hide", "order": 0, "at": [-4.9, 7.0], "yaw": -90, "r": 0.9}, {"id": "hide", "order": 1, "at": [6.4, -7.0], "yaw": 120, "r": 0.9}, {"id": "hide", "order": 2, "at": [7.0, 7.4], "yaw": -120, "r": 0.9}],
+  "doors": [[9.2, -9.8, 90], [14.2, 0, 180], [9.4, 9.8, -90]],
+  "npcs": [{"id": "城下的孩子", "at": [-2.75, 5.45, -95]}, {"id": "阿常", "at": [-10.2, -5.1, 80]}],
+  "look": [{"id": "line_ch5_room_town_01", "at": [-2.02, -6.75, 1.4]}, {"id": "line_ch5_room_town_lamps_01", "at": [-2.55, 5.3, 1.8]}],
+  "reward": [0.4, 0.4, 180],
+  "listen": [0, 0, 17]
+ },
+ "shots": {"game": [-6.0, 0.4, 0], "fight": [0.6, 0.2, 4], "wide": {"eye": [-15.5, 2.4, 8.6], "look": [4, -0.6, 0.4], "fov": 78}}
+}

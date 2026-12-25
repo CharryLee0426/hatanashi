@@ -1,0 +1,63 @@
+{
+ "id": "room_ch2_march_road", "map": "/Game/Hata/Maps/Ch2/L_ch2_march_road", "kind": "story", "name": "无旗的队列",
+ "design": {
+  "silhouette": "A dead straight road between two dykes, with a file of soldiers against the dawn on each of them and a line of bare flag poles down both sides, all running to one point under the white castle.",
+  "landmark": "The avenue of bare flag poles. Each still has its cross arm and the cords, none has a cloth.",
+  "fight": "The road is one long lane and the charger comes down it. The dykes leave seven steps to each side, and the cart, the spear racks and the poles stand just off the line, where he cannot turn any more.",
+  "story": "An army marches past on both sides and nobody in it so much as turns his head. One of them has stepped out of the file and waits at the roadside with his spear on his shoulder."
+ },
+ "light": {"preset": "dawn", "sun": {"yaw": 164, "pitch": -7, "lux": 5600, "temperature": 3900}, "sky": {"turn": 0.62, "horizon": [1.42, 1.10, 0.90]}, "fog": {"density": 0.019}},
+ "ground": {"layers": ["earth", "grass", "soil", "mud"], "noise": 0.04, "seed": 83, "forest": [0.036, 0.040, 0.024], "loose": 1},
+ "hills": {"start": 60, "rise": 30, "open": [[0, 40]], "horizon": 0.35},
+ "height": [
+  {"area": [[-30, -13.2], [60, -13.2], [120, -20], [120, -70], [-30, -60]], "soft": 2.0, "by": -0.62}, {"area": [[-30, 13.4], [60, 14.6], [120, 24], [120, 74], [-30, 62]], "soft": 2.0, "by": -0.62},
+  {"path": [[-72, -26], [-40, -13.6], [-22, -10.8], [18, -10.6], [54, -10.8], [100, -12]], "width": 1.9, "soft": 1.5, "by": 0.95}, {"path": [[-72, 24], [-40, 13.2], [-22, 10.8], [18, 10.9], [54, 12.0], [100, 15]], "width": 1.9, "soft": 1.5, "by": 0.95},
+  {"path": [[-14, -13], [-15, -60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[4, -13], [5, -60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[23, -13], [25, -60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[44, -13], [47, -62]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[-30, -28], [60, -29], [110, -36]], "width": 0.6, "soft": 0.7, "by": 0.66},
+  {"path": [[-8, 13], [-9, 60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[11, 13], [12, 60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[30, 14], [32, 60]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[52, 14], [55, 62]], "width": 0.5, "soft": 0.7, "by": 0.66}, {"path": [[-30, 29], [60, 31], [110, 42]], "width": 0.6, "soft": 0.7, "by": 0.66},
+  {"path": [[-90, 0], [100, 0]], "width": 11, "soft": 3, "to": 0.0}
+ ],
+ "water": [
+  {"path": [[-30, -36], [116, -40]], "width": 45, "z": -0.40, "look": {"Speed": 0.12, "Rough": 0.10, "Foam": 0.0}}, {"path": [[-30, 37], [116, 46]], "width": 45, "z": -0.40, "look": {"Speed": 0.12, "Rough": 0.10, "Foam": 0.0}}
+ ],
+ "paint": [
+  {"area": [[-90, -90], [120, -90], [120, 90], [-90, 90]], "soft": 1, "layer": 1}, {"area": [[-30, -14.4], [60, -14.4], [118, -22], [118, -66], [-30, -60]], "soft": 1.5, "ragged": 0.8, "layer": 3}, {"area": [[-30, 14.8], [60, 16], [118, 26], [118, 70], [-30, 62]], "soft": 1.5, "ragged": 0.8, "layer": 3},
+  {"path": [[-60, 0], [-20, 0.3], [20, 0], [100, 0]], "width": 12.4, "soft": 1.8, "ragged": 1.6, "layer": 2, "amount": 0.85}, {"path": [[-60, 0.4], [-20, 0.3], [0, -0.2], [20, 0], [100, 0]], "width": 5.4, "soft": 2.0, "ragged": 1.5, "layer": 0},
+  {"path": [[-72, -26], [-40, -13.6], [-22, -10.8], [18, -10.6], [54, -10.8], [100, -12]], "width": 1.0, "soft": 0.7, "ragged": 0.4, "layer": 0, "amount": 0.9}, {"path": [[-72, 24], [-40, 13.2], [-22, 10.8], [18, 10.9], [54, 12.0], [100, 15]], "width": 1.0, "soft": 0.7, "ragged": 0.4, "layer": 0, "amount": 0.9},
+  {"path": [[-40, -0.9], [-8, -1.1], [8, -0.8], [40, -1.0]], "width": 0.3, "soft": 0.6, "ragged": 0.4, "layer": "wet", "amount": 0.70}, {"path": [[-40, 0.9], [-8, 0.7], [8, 1.0], [40, 0.8]], "width": 0.3, "soft": 0.6, "ragged": 0.4, "layer": "wet", "amount": 0.70},
+  {"at": [-6.4, 2.9], "r": 0.9, "soft": 1.6, "ragged": 0.7, "layer": "wet", "amount": 0.85}, {"at": [5.6, -3.4], "r": 0.7, "soft": 1.5, "ragged": 0.7, "layer": "wet", "amount": 0.82}
+ ],
+ "walk": [[-17.4, -4.6], [-13.6, -7.2], [13.4, -7.4], [17.4, -6.4], [18.2, 0], [17.4, 6.4], [13.4, 7.4], [-13.6, 7.2], [-17.4, 4.8]],
+ "fight": [0.4, 0, 9.6],
+ "things": [
+  {"m": "WorksBarePole", "at": [-10.4, -5.6], "yaw": 100, "post": 0.12}, {"m": "WorksBarePole", "at": [-3.2, -5.7], "yaw": 84, "s": 0.97, "post": 0.12}, {"m": "WorksBarePole", "at": [3.9, -5.6], "yaw": 95, "s": 1.02, "post": 0.12}, {"m": "WorksBarePole", "at": [11.0, -5.7], "yaw": 89, "post": 0.12},
+  {"m": "WorksBarePole", "at": [-10.2, 5.7], "yaw": -90, "post": 0.12}, {"m": "WorksBarePole", "at": [-3.0, 5.8], "yaw": -81, "s": 1.02, "post": 0.12}, {"m": "WorksBarePole", "at": [4.0, 5.7], "yaw": -98, "s": 0.96, "post": 0.12}, {"m": "WorksBarePole", "at": [11.2, 5.8], "yaw": -86, "post": 0.12},
+  {"m": "Cart", "at": [6.0, 3.6], "yaw": 168, "post": 1.0}, {"m": "RiceBale", "at": [5.0, 3.5, 0.78], "yaw": 80, "solid": false}, {"m": "RiceBale", "at": [5.6, 3.5, 0.78], "yaw": 84, "solid": false}, {"m": "RiceBale", "at": [6.2, 3.7, 0.78], "yaw": 76, "solid": false}, {"m": "RiceBale", "at": [5.4, 3.5, 1.16], "yaw": 80, "solid": false},
+  {"m": "SpearRack", "at": [-6.2, -6.2], "face": 88, "post": 0.8}, {"m": "SpearRack", "at": [7.6, -6.3], "face": 94, "post": 0.8}, {"m": "Spikes", "at": [1.0, -4.5], "yaw": 78, "post": 0.8}, {"m": "Spikes", "at": [-1.4, 4.6], "yaw": 96, "post": 0.8},
+  {"m": "FireBasket", "at": [-7.6, 4.8], "yaw": 40, "post": 0.35}, {"m": "FireBasket", "at": [9.6, -4.2], "yaw": 0, "post": 0.35},
+  {"m": "RiceBale", "at": [-12.6, -5.6], "yaw": 14, "post": 0.45}, {"m": "RiceBale", "at": [-11.6, -6.0], "yaw": -8, "post": 0.45}, {"m": "RiceBale", "at": [-12.1, -5.8, 0.38], "yaw": 6}, {"m": "SandalBundle", "at": [-12.0, -4.8], "yaw": 60, "solid": false}, {"m": "SandalBundle", "at": [-11.2, -5.0], "yaw": 110, "solid": false},
+  {"m": "Jingasa", "at": [-5.0, -5.0, 0.2], "yaw": 30, "solid": false}, {"m": "WoodBucket", "at": [-8.4, 5.6], "yaw": 0, "solid": false}, {"m": "JizoStatue", "at": [13.0, 6.6], "face": 215, "solid": false}, {"m": "WoodBucket", "at": [8.8, -5.2], "yaw": 60, "solid": false},
+  {"m": "WorksBarePole", "at": [18.3, -5.8], "yaw": 82, "s": 0.96}, {"m": "WorksBarePole", "at": [18.3, 5.9], "yaw": -98, "s": 0.96}, {"m": "WorksBarePole", "at": [25.4, -5.8], "yaw": 85, "s": 0.98}, {"m": "WorksBarePole", "at": [25.4, 5.9], "yaw": -95, "s": 0.98}, {"m": "WorksBarePole", "at": [32.5, -5.8], "yaw": 88, "s": 1.00}, {"m": "WorksBarePole", "at": [32.5, 5.9], "yaw": -92, "s": 1.00}, {"m": "WorksBarePole", "at": [39.6, -5.8], "yaw": 91, "s": 1.02}, {"m": "WorksBarePole", "at": [39.6, 5.9], "yaw": -89, "s": 1.02}, {"m": "WorksBarePole", "at": [46.7, -5.8], "yaw": 94, "s": 0.96}, {"m": "WorksBarePole", "at": [46.7, 5.9], "yaw": -86, "s": 0.96}, {"m": "WorksBarePole", "at": [53.8, -5.8], "yaw": 97, "s": 0.98}, {"m": "WorksBarePole", "at": [53.8, 5.9], "yaw": -83, "s": 0.98}, {"m": "WorksBarePole", "at": [60.9, -5.8], "yaw": 83, "s": 1.00}, {"m": "WorksBarePole", "at": [60.9, 5.9], "yaw": -97, "s": 1.00}
+ ],
+ "sets": [{"set": "castle", "at": [138, 4], "yaw": 0}],
+ "march": [
+  {"who": ["Spear", "Spear", "Pole", "Spear"], "way": [[-70, -25.2], [-40, -13.6], [-22, -10.8], [18, -10.6], [54, -10.8], [98, -12]], "gap": 2.3},
+  {"who": ["Spear", "Pole", "Spear", "Spear"], "way": [[-70, 23.3], [-40, 13.2], [-22, 10.8], [18, 10.9], [54, 12.0], [98, 15]], "gap": 2.4}
+ ],
+ "plants": [
+  {"use": "tufts", "on": 1, "area": [[-26, -12], [26, -12], [26, 12], [-26, 12]]}, {"m": "RiceStubble", "area": [[-20, -7.6], [22, -7.6], [22, -4.2], [-20, -4.2]], "every": 0.34, "s": [0.8, 1.5]}, {"m": "RiceStubble", "area": [[-20, 4.2], [22, 4.2], [22, 7.8], [-20, 7.8]], "every": 0.34, "s": [0.8, 1.5]},
+  {"use": "straw", "path": [[-18, -5], [18, -5]], "width": 4}, {"use": "straw", "path": [[-18, 5], [18, 5]], "width": 4},
+  {"use": "susuki", "path": [[-26, -8.7], [0, -8.8], [26, -8.8]], "width": 0.9, "clump": 0.75, "s": [0.45, 0.75]}, {"use": "susuki", "path": [[-26, 8.9], [0, 9.0], [26, 9.1]], "width": 0.9, "clump": 0.75, "s": [0.45, 0.75]},
+  {"use": "susuki", "path": [[-26, -13.2], [0, -13.2], [50, -13.4]], "width": 1.6, "clump": 0.5}, {"use": "susuki", "path": [[-26, 13.4], [0, 13.5], [50, 14.6]], "width": 1.6, "clump": 0.5},
+  {"use": "bushes", "path": [[-30, -26], [-27, 0], [-30, 26]], "width": 7, "every": 1.3, "s": [1.0, 2.0]}, {"use": "cedars", "ring": [34, 185], "open": [[0, 66]], "clear": true}, {"use": "cedars", "ring": [90, 185], "open": [[0, 24]], "clear": true, "seed": 5}
+ ],
+ "fires": [{"at": [-7.6, 4.8, 1.15], "size": 0.5, "lumens": 7000, "reach": 10}, {"at": [9.6, -4.2, 1.15], "size": 0.5, "lumens": 7000, "reach": 10, "shadow": false}],
+ "mist": [{"at": [20, -34, 0.6], "size": 26, "amount": 0.20, "drift": [30, 6], "tall": 2, "speed": 0.006}, {"at": [30, 36, 0.6], "size": 28, "amount": 0.20, "drift": [30, 6], "tall": 2, "speed": 0.006}, {"at": [74, 0, 0.8], "size": 30, "amount": 0.24, "drift": [6, 30], "tall": 3, "speed": 0.006}],
+ "markers": {
+  "start": [-15.8, 0.4, 0],
+  "enemies": [[12.4, 0.2, 180], [8.6, -1.8, 180], [9.4, 2.0, 180], [3.0, -2.2, 180], [2.6, 2.2, 180], [13.0, -3.4, 175], [13.0, 3.4, 185]],
+  "doors": [[16.0, -4.6, 180], [16.8, 0, 180], [16.0, 4.6, 180]],
+  "npcs": [{"id": "豁牙", "at": [-13.0, 2.9, 200]}],
+  "reward": [-0.6, 0.6, 0], "listen": [0, 0, 16]
+ },
+ "shots": {"game": [-15.6, 0.4, 0], "fight": [-3.0, 0.0, 4], "wide": {"eye": [-16.0, 7.0, 6.5], "look": [6, -1.5, 0.8], "fov": 78}}
+}

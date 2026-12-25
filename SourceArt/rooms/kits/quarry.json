@@ -1,0 +1,231 @@
+{
+ "SM_RoomQuarryBlock_A": {
+  "pivot": "centre on the ground, along X, wedge holes to -Y",
+  "posts": [],
+  "triangles": [
+   3972
+  ],
+  "size_m": [
+   2.417,
+   1.949,
+   1.25
+  ],
+  "min_m": [
+   -1.183,
+   -0.983,
+   -0.037
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_LimeRockBurnt",
+   "MI_LimeWoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomQuarryBlock_B": {
+  "pivot": "centre on the ground, along X, split across; the hammer lies on -Y",
+  "posts": [],
+  "triangles": [
+   3800
+  ],
+  "size_m": [
+   2.358,
+   2.123,
+   1.089
+  ],
+  "min_m": [
+   -1.233,
+   -1.182,
+   -0.149
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_IronForged",
+   "MI_WoodHandle"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomQuarryFace_A": {
+  "pivot": "left end on the ground, along +X, front to -Y; the back stands in the slope",
+  "posts": [],
+  "triangles": [
+   29440
+  ],
+  "size_m": [
+   6.282,
+   1.811,
+   3.458
+  ],
+  "min_m": [
+   -0.101,
+   -0.073,
+   -0.392
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_LimeRockWarm",
+   "MI_LimeRockBurnt"
+  ],
+  "collision_hulls": 4
+ },
+ "SM_RoomQuarryFace_B": {
+  "pivot": "as A, stepped down to the left",
+  "posts": [],
+  "triangles": [
+   13062
+  ],
+  "size_m": [
+   4.728,
+   1.803,
+   2.801
+  ],
+  "min_m": [
+   -0.038,
+   -0.012,
+   -0.382
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_LimeRockBurnt",
+   "MI_LimeRockWarm"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomQuarryFace_C": {
+  "pivot": "middle of the front on the ground, along X, front to -Y",
+  "posts": [],
+  "triangles": [
+   11192
+  ],
+  "size_m": [
+   2.698,
+   1.655,
+   3.815
+  ],
+  "min_m": [
+   -1.362,
+   -0.085,
+   -0.38
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_LimeRockWarm",
+   "MI_LimeRockBurnt"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomQuarryFace_D": {
+  "pivot": "as A, twelve metres long",
+  "posts": [],
+  "triangles": [
+   64798
+  ],
+  "size_m": [
+   12.183,
+   1.835,
+   3.468
+  ],
+  "min_m": [
+   -0.057,
+   -0.07,
+   -0.393
+  ],
+  "materials": [
+   "MI_LimeRock",
+   "MI_LimeRockBurnt",
+   "MI_LimeRockWarm"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomQuarryHoist_A": {
+  "pivot": "middle between the three feet on the ground; the way under it runs along X",
+  "posts": [
+   [
+    -0.011,
+    1.87,
+    0.371
+   ],
+   [
+    -1.614,
+    -0.945,
+    0.338
+   ],
+   [
+    1.625,
+    -0.926,
+    0.329
+   ]
+  ],
+  "triangles": [
+   9928
+  ],
+  "size_m": [
+   4.578,
+   3.905,
+   6.039
+  ],
+  "min_m": [
+   -2.086,
+   -1.513,
+   -0.407
+  ],
+  "materials": [
+   "MI_LimeWoodDark",
+   "MI_LimeWood",
+   "MI_Rope",
+   "MI_LimeCord",
+   "MI_IronForged",
+   "MI_LimeRock",
+   "MI_LimeRockBurnt"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomQuarrySledge_A": {
+  "pivot": "centre between the runners on the ground, along X, the drag rope to +X",
+  "posts": [],
+  "triangles": [
+   7912
+  ],
+  "size_m": [
+   4.05,
+   1.357,
+   1.349
+  ],
+  "min_m": [
+   -1.32,
+   -0.679,
+   -0.005
+  ],
+  "materials": [
+   "MI_LimeWoodDark",
+   "MI_LimeWood",
+   "MI_LimeRock",
+   "MI_LimeRockBurnt",
+   "MI_LimeCord",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomQuarryTalus_A": {
+  "pivot": "centre on the ground, along X, high side to +Y",
+  "posts": [],
+  "triangles": [
+   9204
+  ],
+  "size_m": [
+   3.5,
+   1.8,
+   0.703
+  ],
+  "min_m": [
+   -1.75,
+   -0.95,
+   -0.131
+  ],
+  "materials": [
+   "MI_LimeClay",
+   "MI_LimeRock"
+  ],
+  "collision_hulls": 1
+ }
+}

@@ -1,0 +1,1750 @@
+{
+ "SM_RoomKeepAndon_A": {
+  "pivot": "centre on the floor, lit",
+  "posts": [],
+  "triangles": [
+   3442
+  ],
+  "size_m": [
+   0.4,
+   0.4,
+   0.98
+  ],
+  "min_m": [
+   -0.2,
+   -0.2,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepLacquer",
+   "MI_KeepLamp",
+   "MI_ClayPot",
+   "MI_KeepInkstone",
+   "MI_Rope",
+   "MI_KeepFlame"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepAndon_B": {
+  "pivot": "as A, out",
+  "posts": [],
+  "triangles": [
+   3342
+  ],
+  "size_m": [
+   0.4,
+   0.4,
+   0.98
+  ],
+  "min_m": [
+   -0.2,
+   -0.2,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepLacquer",
+   "MI_KeepShojiDark",
+   "MI_ClayPot",
+   "MI_KeepInkstone",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepBeam_A": {
+  "pivot": "left end, its underside at 0, 6 m along +X",
+  "posts": [],
+  "triangles": [
+   1620
+  ],
+  "size_m": [
+   6.28,
+   0.298,
+   0.486
+  ],
+  "min_m": [
+   -0.14,
+   -0.136,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepWoodOld"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepBeam_B": {
+  "pivot": "left end, its underside at 0, 4 m along +X",
+  "posts": [],
+  "triangles": [
+   1596
+  ],
+  "size_m": [
+   4.24,
+   0.245,
+   0.365
+  ],
+  "min_m": [
+   -0.12,
+   -0.123,
+   -0.002
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepBell_A": {
+  "pivot": "centre on the floor, along X, rope at +X",
+  "posts": [
+   [
+    -0.62,
+    0.0,
+    0.065
+   ],
+   [
+    0.62,
+    0.0,
+    0.065
+   ]
+  ],
+  "triangles": [
+   6352
+  ],
+  "size_m": [
+   1.84,
+   0.84,
+   2.312
+  ],
+  "min_m": [
+   -0.86,
+   -0.42,
+   -0.051
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBronze",
+   "MI_Rope",
+   "MI_KeepWoodOld"
+  ],
+  "collision_hulls": 5
+ },
+ "SM_RoomKeepBooks_A": {
+  "pivot": "centre on the floor, along X, knee-high",
+  "posts": [],
+  "triangles": [
+   5728
+  ],
+  "size_m": [
+   1.98,
+   1.063,
+   0.455
+  ],
+  "min_m": [
+   -0.952,
+   -0.516,
+   -0.0
+  ],
+  "materials": [
+   "MI_KeepPaper",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepBooks_B": {
+  "pivot": "centre on the floor, along X, hip-high",
+  "posts": [],
+  "triangles": [
+   8908
+  ],
+  "size_m": [
+   1.539,
+   0.982,
+   1.225
+  ],
+  "min_m": [
+   -0.717,
+   -0.498,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepPaper"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepBrazier_A": {
+  "pivot": "centre on the floor",
+  "posts": [],
+  "triangles": [
+   2378
+  ],
+  "size_m": [
+   0.578,
+   0.57,
+   0.522
+  ],
+  "min_m": [
+   -0.289,
+   -0.285,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepOak",
+   "MI_Copper",
+   "MI_KeepAsh",
+   "MI_KeepCoal",
+   "MI_WoodCharred",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepCeiling_A": {
+  "pivot": "left front corner, its underside at 0, 4 m along +X, 2 m along +Y",
+  "posts": [],
+  "triangles": [
+   3352
+  ],
+  "size_m": [
+   4.008,
+   2.008,
+   0.181
+  ],
+  "min_m": [
+   -0.004,
+   -0.004,
+   -0.005
+  ],
+  "materials": [
+   "MI_KeepWoodOld"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepDesk_A": {
+  "pivot": "centre on the floor, along X, the writer sits at -Y",
+  "posts": [],
+  "triangles": [
+   5916
+  ],
+  "size_m": [
+   1.158,
+   1.003,
+   0.358
+  ],
+  "min_m": [
+   -0.579,
+   -0.793,
+   -0.001
+  ],
+  "materials": [
+   "MI_KeepOak",
+   "MI_KeepSheet",
+   "MI_KeepPaper",
+   "MI_KeepBronze",
+   "MI_KeepLacquer",
+   "MI_KeepInkstone",
+   "MI_KeepBox",
+   "MI_BambooPale",
+   "MI_KeepRush"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepEarthFloor_A": {
+  "pivot": "middle of a house of 5.46 m (Minka_B) on the ground; nothing solid",
+  "posts": [],
+  "triangles": [
+   4224
+  ],
+  "size_m": [
+   5.54,
+   5.54,
+   0.271
+  ],
+  "min_m": [
+   -2.77,
+   -2.77,
+   -0.2
+  ],
+  "materials": [
+   "MI_KeepTrodden"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepEaves_A": {
+  "pivot": "as the wall below it, on top of the header, 4 m along +X, court to -Y",
+  "posts": [],
+  "triangles": [
+   24522
+  ],
+  "size_m": [
+   4.008,
+   2.327,
+   0.857
+  ],
+  "min_m": [
+   -0.004,
+   -2.016,
+   -0.498
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard",
+   "MI_KeepShingle",
+   "MI_KeepStone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepEdge_A": {
+  "pivot": "left end of the line where an upper floor begins, at its height; 2 m along +X, floor to +Y, the edge itself to -Y",
+  "posts": [],
+  "triangles": [
+   236
+  ],
+  "size_m": [
+   2.0,
+   0.137,
+   0.168
+  ],
+  "min_m": [
+   0.0,
+   -0.136,
+   -0.167
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepFloor_A": {
+  "pivot": "centre, its upper face at 0, 4 m along X, 2 m along Y",
+  "posts": [],
+  "triangles": [
+   1316
+  ],
+  "size_m": [
+   4.0,
+   2.0,
+   0.035
+  ],
+  "min_m": [
+   -2.0,
+   -1.0,
+   -0.035
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepFloor_B": {
+  "pivot": "as A, other planks",
+  "posts": [],
+  "triangles": [
+   1312
+  ],
+  "size_m": [
+   4.0,
+   2.0,
+   0.035
+  ],
+  "min_m": [
+   -2.0,
+   -1.0,
+   -0.035
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepFusuma_A": {
+  "pivot": "middle of the left post on the floor, 2 m along +X",
+  "posts": [],
+  "triangles": [
+   3140
+  ],
+  "size_m": [
+   1.78,
+   0.126,
+   2.46
+  ],
+  "min_m": [
+   0.11,
+   -0.063,
+   -0.048
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepLacquer",
+   "MI_KeepWashi",
+   "MI_KeepBronze"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepFusuma_B": {
+  "pivot": "middle of the left post on the floor, 4 m along +X, painting to -Y",
+  "posts": [],
+  "triangles": [
+   6212
+  ],
+  "size_m": [
+   3.78,
+   0.126,
+   2.46
+  ],
+  "min_m": [
+   0.11,
+   -0.063,
+   -0.048
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepLacquer",
+   "MI_KeepScreen",
+   "MI_KeepBronze",
+   "MI_KeepWashi"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepGreatPost_A": {
+  "pivot": "centre on a floor of planks, 4.5 m high",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.305
+   ]
+  ],
+  "triangles": [
+   2966
+  ],
+  "size_m": [
+   0.618,
+   0.619,
+   4.56
+  ],
+  "min_m": [
+   -0.309,
+   -0.311,
+   -0.06
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepGreatPost_B": {
+  "pivot": "as A on its foundation stone, for earth floors and gates",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.305
+   ]
+  ],
+  "triangles": [
+   3878
+  ],
+  "size_m": [
+   1.007,
+   0.924,
+   4.686
+  ],
+  "min_m": [
+   -0.499,
+   -0.456,
+   -0.186
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepStone"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomKeepGreatPost_C": {
+  "pivot": "centre on a floor of planks, 1 m thick, 4.5 m high, planks round a core with iron hoops",
+  "posts": [],
+  "triangles": [
+   5844
+  ],
+  "size_m": [
+   1.018,
+   1.017,
+   4.56
+  ],
+  "min_m": [
+   -0.514,
+   -0.507,
+   -0.06
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepHeader_A": {
+  "pivot": "as a wall (pivot on the floor), closes 2.4 to 3.6 m; use A, C and D in turn",
+  "posts": [],
+  "triangles": [
+   1144
+  ],
+  "size_m": [
+   1.8,
+   0.153,
+   1.202
+  ],
+  "min_m": [
+   0.1,
+   -0.077,
+   2.4
+  ],
+  "materials": [
+   "MI_KeepPlaster",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepHeader_B": {
+  "pivot": "as A, 4 m, above Opening_A and Fusuma_B",
+  "posts": [],
+  "triangles": [
+   2112
+  ],
+  "size_m": [
+   3.8,
+   0.152,
+   1.202
+  ],
+  "min_m": [
+   0.1,
+   -0.076,
+   2.4
+  ],
+  "materials": [
+   "MI_KeepPlaster",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepHeader_C": {
+  "pivot": "as A, other plaster",
+  "posts": [],
+  "triangles": [
+   1144
+  ],
+  "size_m": [
+   1.8,
+   0.152,
+   1.202
+  ],
+  "min_m": [
+   0.1,
+   -0.076,
+   2.399
+  ],
+  "materials": [
+   "MI_KeepPlaster",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepHeader_D": {
+  "pivot": "as A, other plaster",
+  "posts": [],
+  "triangles": [
+   1144
+  ],
+  "size_m": [
+   1.8,
+   0.153,
+   1.202
+  ],
+  "min_m": [
+   0.1,
+   -0.077,
+   2.4
+  ],
+  "materials": [
+   "MI_KeepPlaster",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepLampStand_A": {
+  "pivot": "centre on the floor, lit, flame at 1.05 m",
+  "posts": [],
+  "triangles": [
+   1230
+  ],
+  "size_m": [
+   0.312,
+   0.31,
+   1.076
+  ],
+  "min_m": [
+   -0.156,
+   -0.155,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepLacquer",
+   "MI_ClayPot",
+   "MI_KeepInkstone",
+   "MI_Rope",
+   "MI_KeepFlame"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepLantern_A": {
+  "pivot": "centre on the ground, 1.95 m, lit",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.24
+   ]
+  ],
+  "triangles": [
+   5152
+  ],
+  "size_m": [
+   0.837,
+   0.736,
+   2.058
+  ],
+  "min_m": [
+   -0.418,
+   -0.369,
+   -0.1
+  ],
+  "materials": [
+   "MI_KeepGranite",
+   "MI_KeepLamp",
+   "MI_KeepWoodOld"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomKeepOpening_A": {
+  "pivot": "middle of the left post on the floor, 4 m along +X, 3 m clear",
+  "posts": [
+   [
+    0.3,
+    0.0,
+    0.2
+   ],
+   [
+    3.7,
+    0.0,
+    0.2
+   ]
+  ],
+  "triangles": [
+   4464
+  ],
+  "size_m": [
+   3.801,
+   0.19,
+   2.45
+  ],
+  "min_m": [
+   0.1,
+   -0.095,
+   -0.03
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard",
+   "MI_KeepFloor"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomKeepPageFloor_A": {
+  "pivot": "centre on the planks, 4 x 4 m, 5 to 8 cm deep, no collision",
+  "posts": [],
+  "triangles": [
+   7244
+  ],
+  "size_m": [
+   4.306,
+   4.326,
+   0.257
+  ],
+  "min_m": [
+   -2.128,
+   -2.124,
+   0.013
+  ],
+  "materials": [
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPageFloor_B": {
+  "pivot": "as A, other leaves",
+  "posts": [],
+  "triangles": [
+   7376
+  ],
+  "size_m": [
+   4.335,
+   4.34,
+   0.206
+  ],
+  "min_m": [
+   -2.186,
+   -2.176,
+   0.019
+  ],
+  "materials": [
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPageStack_A": {
+  "pivot": "centre on the floor, 1.9 m along X, stands free, 1.8 m high",
+  "posts": [],
+  "triangles": [
+   9880
+  ],
+  "size_m": [
+   2.601,
+   1.542,
+   1.812
+  ],
+  "min_m": [
+   -1.269,
+   -0.76,
+   -0.012
+  ],
+  "materials": [
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepPageStack_B": {
+  "pivot": "centre on the floor, 1 m along X, stands free, 0.94 m high, exactly aligned",
+  "posts": [],
+  "triangles": [
+   3720
+  ],
+  "size_m": [
+   1.009,
+   0.674,
+   0.94
+  ],
+  "min_m": [
+   -0.505,
+   -0.337,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepPageWall_A": {
+  "pivot": "middle of the foot of the wall behind it (y = 0), 2 m along X, 3.5 m high, front to -Y",
+  "posts": [],
+  "triangles": [
+   9378
+  ],
+  "size_m": [
+   2.081,
+   0.535,
+   3.52
+  ],
+  "min_m": [
+   -1.034,
+   -0.529,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepSheet",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepPageWall_B": {
+  "pivot": "as A, lower in the middle",
+  "posts": [],
+  "triangles": [
+   7796
+  ],
+  "size_m": [
+   2.06,
+   0.532,
+   3.496
+  ],
+  "min_m": [
+   -1.055,
+   -0.517,
+   -0.036
+  ],
+  "materials": [
+   "MI_KeepSheet",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepPages_A": {
+  "pivot": "middle of the foot of the wall behind it (y = 0), along X, no collision",
+  "posts": [],
+  "triangles": [
+   9370
+  ],
+  "size_m": [
+   2.52,
+   1.266,
+   0.942
+  ],
+  "min_m": [
+   -1.281,
+   -1.27,
+   -0.046
+  ],
+  "materials": [
+   "MI_KeepPaper",
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPages_B": {
+  "pivot": "centre on the floor, no collision",
+  "posts": [],
+  "triangles": [
+   9396
+  ],
+  "size_m": [
+   2.395,
+   2.464,
+   0.635
+  ],
+  "min_m": [
+   -1.244,
+   -1.194,
+   -0.016
+  ],
+  "materials": [
+   "MI_KeepPaper",
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPages_C": {
+  "pivot": "centre on the floor, no collision",
+  "posts": [],
+  "triangles": [
+   2426
+  ],
+  "size_m": [
+   2.843,
+   2.776,
+   0.094
+  ],
+  "min_m": [
+   -1.371,
+   -1.414,
+   -0.004
+  ],
+  "materials": [
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPillow_A": {
+  "pivot": "centre on the floor, along X, no collision",
+  "posts": [],
+  "triangles": [
+   436
+  ],
+  "size_m": [
+   0.344,
+   0.15,
+   0.114
+  ],
+  "min_m": [
+   -0.172,
+   -0.075,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepRush",
+   "MI_KeepSilk"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepPost_A": {
+  "pivot": "centre on the floor, 3.6 m high",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.12
+   ]
+  ],
+  "triangles": [
+   1244
+  ],
+  "size_m": [
+   0.245,
+   0.245,
+   3.64
+  ],
+  "min_m": [
+   -0.123,
+   -0.123,
+   -0.04
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepRailPost_A": {
+  "pivot": "centre of the post at the height of the floor, 0.06 m outside the line where the floor begins",
+  "posts": [],
+  "triangles": [
+   232
+  ],
+  "size_m": [
+   0.135,
+   0.135,
+   0.975
+  ],
+  "min_m": [
+   -0.068,
+   -0.068,
+   -0.02
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepRail_A": {
+  "pivot": "as Edge_A, on it",
+  "posts": [],
+  "triangles": [
+   820
+  ],
+  "size_m": [
+   1.89,
+   0.087,
+   0.906
+  ],
+  "min_m": [
+   0.055,
+   -0.103,
+   -0.02
+  ],
+  "materials": [
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepRamp_A": {
+  "pivot": "middle of the foot on the ground, rises along +X to 1.2 m at 4 m, 6 m wide about the axis",
+  "posts": [],
+  "triangles": [
+   32554
+  ],
+  "size_m": [
+   4.163,
+   6.082,
+   1.86
+  ],
+  "min_m": [
+   -0.06,
+   -3.035,
+   -0.3
+  ],
+  "materials": [
+   "MI_KeepStoneWarm",
+   "MI_KeepRock",
+   "MI_KeepStone",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomKeepSandEdge_A": {
+  "pivot": "left end, along +X, sand to -Y, kerb and gutter to +Y",
+  "posts": [],
+  "triangles": [
+   10734
+  ],
+  "size_m": [
+   2.0,
+   1.783,
+   0.26
+  ],
+  "min_m": [
+   0.0,
+   -1.1,
+   -0.166
+  ],
+  "materials": [
+   "MI_KeepSand",
+   "MI_KeepGranite",
+   "MI_KeepEarth",
+   "MI_KeepStoneDark",
+   "MI_KeepStone",
+   "MI_KeepRock"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepSandEdge_B": {
+  "pivot": "inner corner of the kerb, sand to -X and -Y",
+  "posts": [],
+  "triangles": [
+   22086
+  ],
+  "size_m": [
+   1.795,
+   1.784,
+   0.26
+  ],
+  "min_m": [
+   -1.111,
+   -1.1,
+   -0.167
+  ],
+  "materials": [
+   "MI_KeepSand",
+   "MI_KeepGranite",
+   "MI_KeepEarth",
+   "MI_KeepStone",
+   "MI_KeepRock",
+   "MI_KeepStoneDark"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomKeepSauceJar_A": {
+  "pivot": "centre on what it stands on; the middle of its stopper, SM_Plug_A, at z = 0.200",
+  "posts": [],
+  "triangles": [
+   2154
+  ],
+  "size_m": [
+   0.167,
+   0.167,
+   0.198
+  ],
+  "min_m": [
+   -0.083,
+   -0.084,
+   0.0
+  ],
+  "materials": [
+   "MI_ClayPot",
+   "MI_KeepGlaze"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepScorch_A": {
+  "pivot": "centre on the planks, no collision",
+  "posts": [],
+  "triangles": [
+   1496
+  ],
+  "size_m": [
+   1.607,
+   1.527,
+   0.023
+  ],
+  "min_m": [
+   -0.756,
+   -0.718,
+   0.0
+  ],
+  "materials": [
+   "MI_WoodCharred",
+   "MI_ClayPot",
+   "MI_KeepBox"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepScreen_A": {
+  "pivot": "centre on the floor, 3.4 m along X in folds, 1.72 m high, painting to -Y",
+  "posts": [
+   [
+    -1.427,
+    0.0,
+    0.292
+   ],
+   [
+    -0.856,
+    0.0,
+    0.292
+   ],
+   [
+    -0.285,
+    0.0,
+    0.292
+   ],
+   [
+    0.285,
+    0.0,
+    0.292
+   ],
+   [
+    0.856,
+    0.0,
+    0.292
+   ],
+   [
+    1.427,
+    0.0,
+    0.292
+   ]
+  ],
+  "triangles": [
+   3828
+  ],
+  "size_m": [
+   3.426,
+   0.261,
+   1.708
+  ],
+  "min_m": [
+   -1.713,
+   -0.131,
+   0.012
+  ],
+  "materials": [
+   "MI_KeepLacquer",
+   "MI_KeepWashi",
+   "MI_KeepSilk",
+   "MI_KeepScreenGold",
+   "MI_KeepBronze"
+  ],
+  "collision_hulls": 6
+ },
+ "SM_RoomKeepScroll_A": {
+  "pivot": "on the floor below it, wall at y = 0 behind it",
+  "posts": [],
+  "triangles": [
+   624
+  ],
+  "size_m": [
+   0.676,
+   0.036,
+   1.806
+  ],
+  "min_m": [
+   -0.338,
+   -0.035,
+   0.322
+  ],
+  "materials": [
+   "MI_KeepSilk",
+   "MI_KeepScreen",
+   "MI_KeepLacquer",
+   "MI_KeepOak",
+   "MI_Rope",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepScroll_B": {
+  "pivot": "as A, another picture",
+  "posts": [],
+  "triangles": [
+   624
+  ],
+  "size_m": [
+   0.676,
+   0.036,
+   1.806
+  ],
+  "min_m": [
+   -0.338,
+   -0.035,
+   0.322
+  ],
+  "materials": [
+   "MI_KeepSilk",
+   "MI_KeepScreen",
+   "MI_KeepLacquer",
+   "MI_KeepOak",
+   "MI_Rope",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepShelfBroken_A": {
+  "pivot": "as Shelf_A, shot to pieces, no collision",
+  "posts": [],
+  "triangles": [
+   6824
+  ],
+  "size_m": [
+   2.964,
+   2.355,
+   0.62
+  ],
+  "min_m": [
+   -1.565,
+   -1.152,
+   -0.006
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBox",
+   "MI_KeepSheet",
+   "MI_KeepPaper",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepShelfBroken_B": {
+  "pivot": "as Shelf_B, shot to pieces, no collision",
+  "posts": [],
+  "triangles": [
+   8416
+  ],
+  "size_m": [
+   3.06,
+   2.536,
+   0.588
+  ],
+  "min_m": [
+   -1.514,
+   -1.311,
+   -0.008
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBox",
+   "MI_KeepSheet",
+   "MI_KeepPaper",
+   "MI_KeepBoard",
+   "MI_Rope"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomKeepShelf_A": {
+  "pivot": "centre on the floor, along X, readable from both sides",
+  "posts": [],
+  "triangles": [
+   19082
+  ],
+  "size_m": [
+   1.901,
+   0.604,
+   1.778
+  ],
+  "min_m": [
+   -0.951,
+   -0.302,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard",
+   "MI_KeepPaper",
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepShelf_B": {
+  "pivot": "centre on the floor, along X, front to -Y",
+  "posts": [],
+  "triangles": [
+   18454
+  ],
+  "size_m": [
+   1.96,
+   0.581,
+   1.835
+  ],
+  "min_m": [
+   -0.98,
+   -0.302,
+   0.0
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard",
+   "MI_KeepBox",
+   "MI_CordIndigo",
+   "MI_KeepLacquer",
+   "MI_Rope",
+   "MI_KeepPaper",
+   "MI_KeepSheet"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepShoji_A": {
+  "pivot": "middle of the left post on the floor, 2 m along +X, lattice to -Y, lit",
+  "posts": [],
+  "triangles": [
+   3868
+  ],
+  "size_m": [
+   1.78,
+   0.126,
+   2.46
+  ],
+  "min_m": [
+   0.11,
+   -0.063,
+   -0.048
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepBox",
+   "MI_KeepWood",
+   "MI_KeepShoji"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepShoji_B": {
+  "pivot": "as A, dark",
+  "posts": [],
+  "triangles": [
+   3868
+  ],
+  "size_m": [
+   1.78,
+   0.126,
+   2.46
+  ],
+  "min_m": [
+   0.11,
+   -0.063,
+   -0.048
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepBox",
+   "MI_KeepWood",
+   "MI_KeepShojiDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepStage_A": {
+  "pivot": "as a wall: middle of the left post on the lower floor, 2 m along +X, face to -Y, 2.06 m high; Post_A at z = -1.56 beside it",
+  "posts": [],
+  "triangles": [
+   2356
+  ],
+  "size_m": [
+   1.799,
+   0.132,
+   2.106
+  ],
+  "min_m": [
+   0.101,
+   -0.066,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepStair_A": {
+  "pivot": "middle of the foot on the floor, rises along +X to 2.06 m at 3 m, landing to 5 m, 3 m wide",
+  "posts": [],
+  "triangles": [
+   16186
+  ],
+  "size_m": [
+   5.233,
+   3.037,
+   3.049
+  ],
+  "min_m": [
+   -0.233,
+   -1.518,
+   -0.034
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 10
+ },
+ "SM_RoomKeepStair_B": {
+  "pivot": "middle of its foot (on the landing, z = 2.06, or on the floor before a platform), rises along +X by 2.06 m at 3 m, where the upper floor begins; 3 m wide, its edge 4 m",
+  "posts": [],
+  "triangles": [
+   11626
+  ],
+  "size_m": [
+   3.275,
+   4.0,
+   5.075
+  ],
+  "min_m": [
+   -0.233,
+   -2.0,
+   -2.06
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 11
+ },
+ "SM_RoomKeepStair_C": {
+  "pivot": "middle of its foot on the floor, rises along +X by 1.2 m at 2.7 m, where a platform begins; 3 m wide, without an edge of its own",
+  "posts": [],
+  "triangles": [
+   10150
+  ],
+  "size_m": [
+   2.931,
+   3.036,
+   2.204
+  ],
+  "min_m": [
+   -0.21,
+   -1.518,
+   -0.049
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomKeepStoneCorner_A": {
+  "pivot": "outer corner at its foot, one arm along +X (face to -Y), one along +Y (face to -X), 3 m each",
+  "posts": [],
+  "triangles": [
+   21685
+  ],
+  "size_m": [
+   3.745,
+   3.483,
+   5.156
+  ],
+  "min_m": [
+   -0.219,
+   -0.189,
+   -0.349
+  ],
+  "materials": [
+   "MI_KeepStone",
+   "MI_KeepRock",
+   "MI_KeepStoneWarm",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 6
+ },
+ "SM_RoomKeepStoneEnd_A": {
+  "pivot": "left end of a wall that stands open: corner at its foot, wall along +X (face to -Y) up to 3 m, return along +Y (face to -X) 2.6 m",
+  "posts": [],
+  "triangles": [
+   22904
+  ],
+  "size_m": [
+   3.712,
+   2.76,
+   5.172
+  ],
+  "min_m": [
+   -0.159,
+   -0.145,
+   -0.358
+  ],
+  "materials": [
+   "MI_KeepStone",
+   "MI_KeepStoneWarm",
+   "MI_KeepRock",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomKeepStoneEnd_B": {
+  "pivot": "right end: corner at its foot, wall along -X (face to -Y) from -3 m, return along +Y (face to +X) 2.6 m",
+  "posts": [],
+  "triangles": [
+   22982
+  ],
+  "size_m": [
+   3.401,
+   2.761,
+   5.165
+  ],
+  "min_m": [
+   -3.257,
+   -0.148,
+   -0.343
+  ],
+  "materials": [
+   "MI_KeepStoneWarm",
+   "MI_KeepRock",
+   "MI_KeepStone",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomKeepStoneWall_A": {
+  "pivot": "left end at the foot of the face, along +X, face to -Y, 4.8 m high",
+  "posts": [],
+  "triangles": [
+   26951
+  ],
+  "size_m": [
+   6.822,
+   2.767,
+   5.181
+  ],
+  "min_m": [
+   -0.291,
+   -0.168,
+   -0.352
+  ],
+  "materials": [
+   "MI_KeepStone",
+   "MI_KeepRock",
+   "MI_KeepStoneWarm",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomKeepStoneWall_B": {
+  "pivot": "as StoneWall_A, other stones",
+  "posts": [],
+  "triangles": [
+   28223
+  ],
+  "size_m": [
+   6.806,
+   2.794,
+   5.187
+  ],
+  "min_m": [
+   -0.257,
+   -0.194,
+   -0.357
+  ],
+  "materials": [
+   "MI_KeepRock",
+   "MI_KeepStone",
+   "MI_KeepStoneWarm",
+   "MI_KeepStoneDark",
+   "MI_KeepEarth"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomKeepTatami_A": {
+  "pivot": "centre, its upper face at 0, 2 m along X, 1 m along Y",
+  "posts": [],
+  "triangles": [
+   494
+  ],
+  "size_m": [
+   2.0,
+   1.0,
+   0.056
+  ],
+  "min_m": [
+   -1.0,
+   -0.5,
+   -0.055
+  ],
+  "materials": [
+   "MI_KeepTatami",
+   "MI_KeepHem"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepTatami_B": {
+  "pivot": "as A, trodden elsewhere",
+  "posts": [],
+  "triangles": [
+   494
+  ],
+  "size_m": [
+   2.0,
+   1.0,
+   0.056
+  ],
+  "min_m": [
+   -1.0,
+   -0.5,
+   -0.055
+  ],
+  "materials": [
+   "MI_KeepTatami",
+   "MI_KeepHem"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepVeranda_A": {
+  "pivot": "wall of the house at its left post on the ground, 4 m along +X, court to -Y, floor at 0.45 m",
+  "posts": [],
+  "triangles": [
+   8436
+  ],
+  "size_m": [
+   4.101,
+   1.552,
+   0.522
+  ],
+  "min_m": [
+   -0.101,
+   -1.47,
+   -0.072
+  ],
+  "materials": [
+   "MI_KeepFloor",
+   "MI_KeepWood",
+   "MI_KeepStone",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepWall_A": {
+  "pivot": "middle of the left post on the floor, 2 m along +X, outer side to -Y",
+  "posts": [],
+  "triangles": [
+   2400
+  ],
+  "size_m": [
+   1.8,
+   0.132,
+   2.481
+  ],
+  "min_m": [
+   0.1,
+   -0.066,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepWall_B": {
+  "pivot": "middle of the left post on the floor, 2 m along +X, outer side to -Y",
+  "posts": [],
+  "triangles": [
+   1640
+  ],
+  "size_m": [
+   1.8,
+   0.132,
+   2.481
+  ],
+  "min_m": [
+   0.1,
+   -0.066,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepPlaster",
+   "MI_KeepBoard",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepWeaponRack_A": {
+  "pivot": "centre on the floor, along X, wall at y = +0.24",
+  "posts": [],
+  "triangles": [
+   4736
+  ],
+  "size_m": [
+   2.007,
+   0.46,
+   2.316
+  ],
+  "min_m": [
+   -1.004,
+   -0.22,
+   -0.001
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard",
+   "MI_LacquerBlack",
+   "MI_IronForged",
+   "MI_CordIndigo",
+   "MI_SteelBlade",
+   "MI_WoodOakDark"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomKeepWeaponRack_B": {
+  "pivot": "as A, empty",
+  "posts": [],
+  "triangles": [
+   2488
+  ],
+  "size_m": [
+   2.006,
+   0.46,
+   1.721
+  ],
+  "min_m": [
+   -1.003,
+   -0.22,
+   -0.001
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_KeepBoard"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepWindow_A": {
+  "pivot": "middle of the left post on the floor, 2 m along +X, shutter 1.1 m out to -Y without collision: keep 1.2 m of ground before it free of people",
+  "posts": [],
+  "triangles": [
+   5238
+  ],
+  "size_m": [
+   1.801,
+   1.256,
+   2.481
+  ],
+  "min_m": [
+   0.1,
+   -1.169,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood",
+   "MI_KeepWoodOld"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomKeepWindow_B": {
+  "pivot": "as A without the shutter, for galleries and yards",
+  "posts": [],
+  "triangles": [
+   4304
+  ],
+  "size_m": [
+   1.801,
+   0.172,
+   2.481
+  ],
+  "min_m": [
+   0.1,
+   -0.086,
+   -0.062
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood"
+  ],
+  "collision_hulls": 1
+ }
+}

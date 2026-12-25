@@ -1,0 +1,20 @@
+{
+  "doorText": {
+    "rest": "歇脚：恢复 {health} 点生命",
+    "shop": "行商：用文钱换一份恩赐",
+    "hidden": "？？？",
+    "promotion": "晋升：{rank}",
+    "rematch": "再战",
+    "boon": "恩赐",
+    "schoolBoon": "{school}的恩赐",
+    "elite": "强敌·{reward}",
+    "hard": "{reward}·打赢恢复 {health} 点生命",
+    "rankNames": {"peasant": "农民", "ashigaru": "足轻", "samurai": "武士", "hatamoto": "旗本", "taisho": "大将"},
+    "rankDecisions": {
+      "ashigaru": "架枪：按住 {brace}，站稳了迎击冲锋。让开，还是顶住，从此由你决定。",
+      "samurai": "弹刀：在刀落下的一瞬按 {guard}，以险换势。",
+      "hatamoto": "立旗：按 {plant} 插下，走近再按一次拔起。立在哪儿，守到几时，从此由你决定。",
+      "taisho": "采配：往后有人听你的令。叫谁去，叫谁留，从此由你决定。"
+    }
+  }
+}

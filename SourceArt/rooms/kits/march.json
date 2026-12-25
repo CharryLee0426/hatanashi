@@ -1,0 +1,1362 @@
+{
+ "SM_RoomMarchPole_00": {
+  "pivot": "between the feet, face to -Y, pose 1 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.92,
+   2.512,
+   3.437
+  ],
+  "min_m": [
+   -0.358,
+   -0.977,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_01": {
+  "pivot": "between the feet, face to -Y, pose 2 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.929,
+   2.475,
+   3.464
+  ],
+  "min_m": [
+   -0.354,
+   -0.97,
+   -0.004
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_02": {
+  "pivot": "between the feet, face to -Y, pose 3 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.946,
+   2.451,
+   3.492
+  ],
+  "min_m": [
+   -0.351,
+   -0.962,
+   -0.007
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_03": {
+  "pivot": "between the feet, face to -Y, pose 4 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.969,
+   2.45,
+   3.499
+  ],
+  "min_m": [
+   -0.35,
+   -0.953,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_04": {
+  "pivot": "between the feet, face to -Y, pose 5 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.997,
+   2.471,
+   3.502
+  ],
+  "min_m": [
+   -0.351,
+   -0.945,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_05": {
+  "pivot": "between the feet, face to -Y, pose 6 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.029,
+   2.504,
+   3.494
+  ],
+  "min_m": [
+   -0.355,
+   -0.936,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_06": {
+  "pivot": "between the feet, face to -Y, pose 7 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.065,
+   2.535,
+   3.481
+  ],
+  "min_m": [
+   -0.362,
+   -0.925,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_07": {
+  "pivot": "between the feet, face to -Y, pose 8 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.098,
+   2.551,
+   3.464
+  ],
+  "min_m": [
+   -0.37,
+   -0.911,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_08": {
+  "pivot": "between the feet, face to -Y, pose 9 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.125,
+   2.543,
+   3.446
+  ],
+  "min_m": [
+   -0.378,
+   -0.893,
+   -0.001
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_09": {
+  "pivot": "between the feet, face to -Y, pose 10 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.141,
+   2.512,
+   3.433
+  ],
+  "min_m": [
+   -0.386,
+   -0.874,
+   -0.002
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_10": {
+  "pivot": "between the feet, face to -Y, pose 11 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.147,
+   2.469,
+   3.438
+  ],
+  "min_m": [
+   -0.395,
+   -0.856,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_11": {
+  "pivot": "between the feet, face to -Y, pose 12 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.141,
+   2.43,
+   3.465
+  ],
+  "min_m": [
+   -0.401,
+   -0.846,
+   -0.005
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_12": {
+  "pivot": "between the feet, face to -Y, pose 13 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.124,
+   2.407,
+   3.494
+  ],
+  "min_m": [
+   -0.403,
+   -0.845,
+   -0.007
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_13": {
+  "pivot": "between the feet, face to -Y, pose 14 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.099,
+   2.413,
+   3.501
+  ],
+  "min_m": [
+   -0.402,
+   -0.855,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_14": {
+  "pivot": "between the feet, face to -Y, pose 15 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.068,
+   2.444,
+   3.504
+  ],
+  "min_m": [
+   -0.397,
+   -0.876,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_15": {
+  "pivot": "between the feet, face to -Y, pose 16 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   1.033,
+   2.49,
+   3.496
+  ],
+  "min_m": [
+   -0.39,
+   -0.903,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_16": {
+  "pivot": "between the feet, face to -Y, pose 17 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.997,
+   2.535,
+   3.483
+  ],
+  "min_m": [
+   -0.382,
+   -0.931,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_17": {
+  "pivot": "between the feet, face to -Y, pose 18 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.963,
+   2.565,
+   3.465
+  ],
+  "min_m": [
+   -0.375,
+   -0.954,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_18": {
+  "pivot": "between the feet, face to -Y, pose 19 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.937,
+   2.569,
+   3.446
+  ],
+  "min_m": [
+   -0.368,
+   -0.971,
+   -0.001
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchPole_19": {
+  "pivot": "between the feet, face to -Y, pose 20 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   9736
+  ],
+  "size_m": [
+   0.923,
+   2.548,
+   3.433
+  ],
+  "min_m": [
+   -0.363,
+   -0.978,
+   -0.002
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SpearWallHead",
+   "MI_SpearWallSkin",
+   "MI_ClothBrown",
+   "MI_ClothOchre",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBrown",
+   "MI_Leather",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_Bamboo",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_00": {
+  "pivot": "between the feet, face to -Y, pose 1 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.607,
+   2.006,
+   2.805
+  ],
+  "min_m": [
+   -0.289,
+   -0.913,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_01": {
+  "pivot": "between the feet, face to -Y, pose 2 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.605,
+   1.976,
+   2.828
+  ],
+  "min_m": [
+   -0.285,
+   -0.907,
+   -0.004
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_02": {
+  "pivot": "between the feet, face to -Y, pose 3 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.604,
+   1.957,
+   2.854
+  ],
+  "min_m": [
+   -0.283,
+   -0.899,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_03": {
+  "pivot": "between the feet, face to -Y, pose 4 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.605,
+   1.956,
+   2.863
+  ],
+  "min_m": [
+   -0.285,
+   -0.89,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_04": {
+  "pivot": "between the feet, face to -Y, pose 5 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.607,
+   1.973,
+   2.869
+  ],
+  "min_m": [
+   -0.288,
+   -0.882,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_05": {
+  "pivot": "between the feet, face to -Y, pose 6 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.609,
+   2.0,
+   2.866
+  ],
+  "min_m": [
+   -0.293,
+   -0.872,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_06": {
+  "pivot": "between the feet, face to -Y, pose 7 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.612,
+   2.025,
+   2.858
+  ],
+  "min_m": [
+   -0.299,
+   -0.861,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_07": {
+  "pivot": "between the feet, face to -Y, pose 8 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.616,
+   2.038,
+   2.843
+  ],
+  "min_m": [
+   -0.306,
+   -0.846,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_08": {
+  "pivot": "between the feet, face to -Y, pose 9 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.619,
+   2.031,
+   2.823
+  ],
+  "min_m": [
+   -0.315,
+   -0.828,
+   -0.001
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_09": {
+  "pivot": "between the feet, face to -Y, pose 10 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.626,
+   2.006,
+   2.806
+  ],
+  "min_m": [
+   -0.326,
+   -0.81,
+   -0.002
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_10": {
+  "pivot": "between the feet, face to -Y, pose 11 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.633,
+   1.972,
+   2.805
+  ],
+  "min_m": [
+   -0.338,
+   -0.793,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_11": {
+  "pivot": "between the feet, face to -Y, pose 12 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.639,
+   1.94,
+   2.827
+  ],
+  "min_m": [
+   -0.347,
+   -0.784,
+   -0.003
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_12": {
+  "pivot": "between the feet, face to -Y, pose 13 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.64,
+   1.923,
+   2.854
+  ],
+  "min_m": [
+   -0.349,
+   -0.783,
+   -0.006
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_13": {
+  "pivot": "between the feet, face to -Y, pose 14 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.635,
+   1.927,
+   2.863
+  ],
+  "min_m": [
+   -0.343,
+   -0.793,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_14": {
+  "pivot": "between the feet, face to -Y, pose 15 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.627,
+   1.952,
+   2.868
+  ],
+  "min_m": [
+   -0.334,
+   -0.813,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_15": {
+  "pivot": "between the feet, face to -Y, pose 16 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.621,
+   1.989,
+   2.865
+  ],
+  "min_m": [
+   -0.325,
+   -0.839,
+   0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_16": {
+  "pivot": "between the feet, face to -Y, pose 17 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.617,
+   2.025,
+   2.858
+  ],
+  "min_m": [
+   -0.317,
+   -0.866,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_17": {
+  "pivot": "between the feet, face to -Y, pose 18 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.615,
+   2.049,
+   2.843
+  ],
+  "min_m": [
+   -0.31,
+   -0.889,
+   -0.0
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_18": {
+  "pivot": "between the feet, face to -Y, pose 19 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8058
+  ],
+  "size_m": [
+   0.612,
+   2.052,
+   2.823
+  ],
+  "min_m": [
+   -0.302,
+   -0.905,
+   -0.001
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomMarchSpear_19": {
+  "pivot": "between the feet, face to -Y, pose 20 of 20 of a stride",
+  "posts": [],
+  "triangles": [
+   8042
+  ],
+  "size_m": [
+   0.609,
+   2.035,
+   2.806
+  ],
+  "min_m": [
+   -0.295,
+   -0.913,
+   -0.002
+  ],
+  "materials": [
+   "MI_HairBlack",
+   "MI_SwarmerHead",
+   "MI_SwarmerSkin",
+   "MI_CordIndigo",
+   "MI_Hemp",
+   "MI_HempBlack",
+   "MI_HempDyed",
+   "MI_LacquerBlack",
+   "MI_Leather",
+   "MI_LinenIndigo",
+   "MI_Rope",
+   "MI_StrawGold",
+   "MI_LacquerBrown"
+  ],
+  "collision_hulls": 0
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "room_ch5_bridge_assault", "map": "/Game/Hata/Maps/Ch5/L_ch5_bridge_assault", "kind": "combat", "name": "强攻町桥",
+ "design": {
+  "silhouette": "A bridge as a black bar across a river that shines; on the other bank a fence of planks from one end of the picture to the other, one great fire before it, and over it nothing but dark roofs and the keep.",
+  "landmark": "The wet planks: the great fire of the other bank lies on them in long streaks, and in front of the streaks stand two bundles of bamboo, side by side.",
+  "fight": "Twelve metres of planks and nothing to hide behind. Cover stands only at the two ends. Two bundles side by side shut the bridge: somebody has to be pulled away from them, or one waits at this end until they come over.",
+  "story": "The pot of the two armies stands on the bank and people eat out of it, a red one beside a white one. Below the rail single sandals drift against the piles."
+ },
+ "light": {"preset": "night", "ev": 2.5, "sky": {"nits": 3.8, "turn": 0.743}, "sky_scale": 1.8, "sun": {"yaw": -142, "pitch": -25, "lux": 7.5, "temperature": 7400}, "fog": {"density": 0.017, "luminance": [0.44, 0.56, 0.74], "glow": [0.1, 0.06, 0.03], "start": 10}},
+ "ground": {"layers": ["street", "mud", "grass", "pebbles"], "noise": 0.03, "seed": 571, "forest": [0.03, 0.036, 0.03], "loose": 1},
+ "hills": {"start": 96, "rise": 36, "open": [[-16, 26], [38, 16], [180, 30]], "horizon": 0.4},
+ "height": [
+  {"path": [[-34, -150], [-8, -64], [-1, -36], [0, -20], [0, -8], [0, 8], [0, 20], [3, 40], [16, 78], [60, 150]], "width": 9.8, "soft": 1.1, "to": -3.6}, {"area": [[28, -60], [28, 60], [90, 60], [90, -60]], "soft": 14, "by": 1.6}
+ ],
+ "water": [
+  {"path": [[-34, -150], [-8, -64], [-1, -36], [0, -20], [0, -8], [0, 8], [0, 20], [3, 40], [16, 78], [60, 150]], "width": 13.0, "z": -1.75, "look": {"Speed": 0.4, "Rough": 0.16, "Foam": 0.03}}
+ ],
+ "paint": [
+  {"area": [[-90, -90], [-20, -60], [-17, -9], [-22, -4], [-60, -3.6], [-60, 4.6], [-22, 4.4], [-17, 9], [-20, 60], [-90, 90]], "soft": 2.6, "ragged": 1.8, "layer": 2}, {"at": [-11.5, 0], "r": 5.6, "soft": 2.2, "ragged": 1.4, "layer": 1, "amount": 0.45}, {"path": [[-60, 0.4], [-20, 0.2], [-6, 0]], "width": 3.0, "soft": 1.6, "ragged": 1.0, "layer": 1, "amount": 0.9},
+  {"path": [[-34, -150], [-8, -64], [-1, -36], [0, -20], [0, -8], [0, 8], [0, 20], [3, 40], [16, 78], [60, 150]], "width": 10.8, "soft": 0.6, "ragged": 0.4, "layer": 3}, {"path": [[-6.3, -40], [-6.3, -4.6]], "width": 0.6, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"path": [[-6.3, 4.6], [-6.3, 40]], "width": 0.6, "soft": 0.7, "ragged": 0.5, "layer": 2},
+  {"path": [[6.4, -40], [6.4, -4.6]], "width": 0.6, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"path": [[6.4, 4.6], [6.4, 40]], "width": 0.6, "soft": 0.7, "ragged": 0.5, "layer": 2}, {"at": [-9.4, 1.0], "r": 1.7, "soft": 1.4, "ragged": 0.9, "layer": "wet", "amount": 0.5}, {"at": [-14.2, -2.6], "r": 1.6, "soft": 1.4, "ragged": 0.9, "layer": "wet", "amount": 0.46},
+  {"at": [9.2, 0.8], "r": 1.7, "soft": 1.4, "ragged": 0.9, "layer": "wet", "amount": 0.46}, {"at": [12.4, -4.0], "r": 1.6, "soft": 1.4, "ragged": 0.9, "layer": "wet", "amount": 0.44}, {"path": [[-40, -1.0], [-10, -1.0], [-6.4, -0.8]], "width": 0.3, "soft": 0.26, "ragged": 0.08, "layer": "wet", "amount": 0.56},
+  {"path": [[-40, 0.5], [-10, 0.5], [-6.4, 0.7]], "width": 0.3, "soft": 0.26, "ragged": 0.08, "layer": "wet", "amount": 0.56}
+ ],
+ "decks": [
+  {"area": [[-6.0, -3.2], [6.0, -3.2], [6.0, 3.2], [-6.0, 3.2]], "z": 0.02}
+ ],
+ "walk": [[-19.0, -5.4], [-16.6, -7.2], [-8.6, -7.2], [-7.4, -3.6], [-6.8, -2.95], [6.6, -2.95], [7.2, -3.8], [7.6, -9.4], [17.2, -9.4], [17.4, -2.2], [19.2, -1.4], [19.2, 1.4], [17.4, 2.2], [17.2, 9.4], [7.6, 9.4], [7.2, 3.8], [6.6, 2.95], [-6.8, 2.95], [-7.4, 3.6], [-8.6, 7.2], [-16.6, 7.2], [-19.0, 5.4]],
+ "fight": [4.7, 0, 8.0],
+ "things": [
+  {"m": "TownBridge_B", "at": [-6.0, 0], "z": 0.02, "yaw": 180, "mats": {"MI_TownWood": "MI_KeepFloor", "MI_TownWoodNew": "MI_KeepFloor"}}, {"m": "TownBridge_A", "at": [-2.0, 0], "z": 0.02, "yaw": 0, "mats": {"MI_TownWood": "MI_KeepFloor", "MI_TownWoodNew": "MI_KeepFloor"}}, {"m": "TownBridge_A", "at": [2.0, 0], "z": 0.02, "yaw": 180, "mats": {"MI_TownWood": "MI_KeepFloor", "MI_TownWoodNew": "MI_KeepFloor"}},
+  {"m": "TownBridge_B", "at": [6.0, 0], "z": 0.02, "yaw": 0, "mats": {"MI_TownWood": "MI_KeepFloor", "MI_TownWoodNew": "MI_KeepFloor"}}, {"m": "LimeBundle_A", "at": [-8.17, -3.9], "yaw": 90, "cover": 0, "tag": "bamboo", "r": 1.0}, {"m": "RedCart_B", "at": [-7.84, 3.83], "yaw": 76, "cover": 0, "tag": "cart", "r": 1.15}, {"m": "TownBales_B", "at": [8.5, -3.71], "yaw": 94, "cover": 0, "tag": "stone", "r": 1.05},
+  {"m": "LimeBundle_A", "at": [8.67, 3.8], "yaw": -90, "cover": 0, "tag": "bamboo", "r": 1.0}, {"m": "LimeStack_B", "at": [10.36, 5.79], "yaw": 20, "cover": 0, "tag": "stone", "r": 1.1}, {"m": "RoadStove_A", "at": [-13.2, 6.6], "face": -90, "post": 0.9}, {"m": "TownBales_A", "at": [-17.6, 5.4], "yaw": 70, "post": 0.8}, {"m": "RoadMat_A", "at": [-15.6, 4.4], "yaw": 14, "solid": false},
+  {"m": "LimeFirewood_A", "at": [-10.6, 7.6], "yaw": -12, "post": 0.6}, {"m": "WoodBucket", "at": [-11.2, 5.6], "yaw": 10, "solid": false}, {"m": "RiverBowl_A", "at": [-15.2, 4.7, 0.06], "yaw": 0, "solid": false}, {"m": "RiverBowl_A", "at": [-15.9, 4.2, 0.06], "yaw": 0, "solid": false}, {"m": "TownFireBasket_A", "at": [-9.6, -6.5], "yaw": 30, "post": 0.35, "shadow": false},
+  {"m": "Shield_A", "at": [-13.0, -7.0], "face": 84, "post": 0.45}, {"m": "Shield_A", "at": [-14.1, -7.1], "face": 98, "post": 0.45}, {"m": "RedCart_A", "at": [-17.6, -5.6], "yaw": 20, "post": 1.0}, {"m": "FerryBoat_A", "at": [-7.6, -12.6], "yaw": 100, "solid": false}, {"m": "FerryBoat_A", "at": [3.4, 13.4], "z": -1.86, "yaw": -82, "solid": false}, {"m": "FerryBoat_A", "at": [3.3, -12.0], "z": -1.86, "yaw": 80, "solid": false},
+  {"m": "LimeFirewood_A", "at": [17.4, -9.6], "yaw": 84, "post": 0.6}, {"m": "MinkaBeam_A", "at": [15.3, -6.48], "yaw": 74.2, "z": -2.29, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false, "post": 1.0}, {"m": "MinkaBeam_A", "at": [16.26, -6.49], "yaw": 77.8, "z": -2.29, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false},
+  {"m": "MinkaBeam_A", "at": [15.1, -5.91], "yaw": -8.8, "z": -2.12, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false}, {"m": "MinkaBeam_A", "at": [15.09, -5.07], "yaw": -5.2, "z": -2.12, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false}, {"m": "MinkaBeam_A", "at": [15.52, -6.51], "yaw": 88.2, "z": -1.95, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false},
+  {"m": "MinkaBeam_A", "at": [16.48, -6.51], "yaw": 91.8, "z": -1.95, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false}, {"m": "MinkaBeam_A", "at": [15.09, -6.13], "yaw": 5.2, "z": -1.78, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false}, {"m": "MinkaBeam_A", "at": [15.1, -5.29], "yaw": 8.8, "z": -1.78, "mats": {"MI_WoodDark": "MI_WoodCharred"}, "solid": false},
+  {"m": "TownKido_A", "at": [19.2, 0], "face": 180, "post": 0.14}, {"m": "TownGateLeaf_A", "at": [19.3, -1.5], "face": 262}, {"m": "SpearRack_A", "at": [17.4, 5.4], "face": 180, "post": 0.4}, {"m": "LimePail_A", "at": [16.4, 4.6], "yaw": 0, "solid": false}, {"m": "LimeKeg_A", "at": [16.7, 5.6], "yaw": 0, "post": 0.35}, {"m": "LimeKeg_A", "at": [16.8, 6.4], "yaw": 50, "post": 0.35},
+  {"m": "TownLantern_A", "at": [3.0, -10.2], "z": -1.02, "yaw": 20, "solid": false, "shadow": false}, {"m": "SandalLost_A", "at": [1.9, -9.5], "z": -1.735, "yaw": 20, "s": 1.5, "solid": false}, {"m": "SandalLost_A", "at": [1.2, -10.4], "z": -1.735, "yaw": 140, "s": 1.5, "solid": false}, {"m": "SandalLost_A", "at": [2.3, -8.5], "z": -1.735, "yaw": 250, "s": 1.5, "solid": false},
+  {"m": "SandalLost_A", "at": [0.5, -9.2], "z": -1.735, "yaw": 80, "s": 1.5, "solid": false}, {"m": "SandalLost_A", "at": [1.6, -11.6], "z": -1.735, "yaw": 10, "s": 1.5, "solid": false}, {"m": "SandalLost_A", "at": [2.0, -10.6], "z": -1.735, "yaw": 200, "s": 1.5, "solid": false}, {"m": "SandalLost_A", "at": [3.2, -7.7], "z": -1.735, "yaw": 300, "s": 1.5, "solid": false},
+  {"m": "SandalLost_A", "at": [-0.4, -10.6], "z": -1.735, "yaw": 60, "s": 1.5, "solid": false}, {"m": "BambooSpear_A", "at": [1.7, -3.509], "z": 0.765, "yaw": -90.0, "pitch": -13.0, "s": [0.442, 1.1, 1.1], "solid": false, "mats": {"MI_Bamboo": "MI_TownBamboo", "MI_BambooPale": "MI_TownBamboo"}}
+ ],
+ "rows": [
+  {"m": "TownFence_A", "pts": [[20.0, -22.2], [19.9, -2.6]], "step": 4, "s": 1.16, "post": false}, {"m": "TownFence_A", "pts": [[19.9, 2.6], [20.0, 22.2]], "step": 4, "s": 1.16, "post": false}, {"m": "StakeYarai_A", "step": 4, "post": false, "pts": [[7.0, 4.1], [7.0, 12.1]]}, {"m": "StakeYarai_A", "step": 4, "post": false, "pts": [[7.0, -12.1], [7.0, -4.1]]},
+  {"m": "TownFence_A", "pts": [[-6.9, -12.4], [-6.9, -8.4]], "step": 4, "s": 0.62, "post": false, "solid": false}
+ ],
+ "sets": [
+  {"set": "keep", "at": [112, -33], "yaw": -17, "z": -6.6}, {"set": "town", "at": [27, 2], "yaw": 3}
+ ],
+ "fires": [
+  {"at": [-9.6, -6.5, 1.28], "size": 0.42, "lumens": 2300, "reach": 12, "lift": 0.35, "shadow": true}, {"at": [16.0, -5.6, 0.45], "size": 2.3, "lumens": 12000, "reach": 24, "lift": 1.5, "shadow": false}, {"at": [-13.6, 6.0, 0.35], "size": 0.5, "lumens": 1500, "reach": 9, "lift": 0.3, "shadow": false}
+ ],
+ "lamps": [
+  {"at": [2.75, -10.0, 2.75], "lumens": 900, "reach": 8, "source": 0.1, "shadow": false}
+ ],
+ "embers": [
+  {"at": [16.0, -5.6, 1.0], "r": 0.7, "tall": 6}
+ ],
+ "smoke": [
+  {"at": [16.0, -5.6, 1.6], "drift": [1.6, 2.2], "tall": 10, "size": 1.7, "amount": 0.42, "speed": 0.05, "shade": 1.5}, {"at": [-13.2, 6.4, 1.4], "drift": [2.0, -1.0], "tall": 6, "size": 0.9, "amount": 0.3, "speed": 0.05, "shade": 1.4}
+ ],
+ "mist": [
+  {"at": [0, 30, -1.7], "size": 12, "amount": 0.3, "drift": [0, -10], "tall": 1.1, "speed": 0.01}, {"at": [0, -32, -1.7], "size": 12, "amount": 0.34, "drift": [0, 10], "tall": 1.1, "speed": 0.01}, {"at": [0, -11, -1.7], "size": 5, "amount": 0.16, "drift": [0, 5], "tall": 0.5, "speed": 0.012}, {"at": [52, -12, 4], "size": 34, "amount": 0.26, "drift": [4, 12], "tall": 3, "speed": 0.005}
+ ],
+ "people": [
+  {"who": "red_ladle", "does": "soldier_stand", "at": [-13.0, 5.0], "face": 88, "post": 0.4, "alarm": "hub_squat"}, {"who": "lean_soldier", "does": "eats", "at": [-16.3, 4.7, 0.03], "face": -10, "post": 0.4, "holds": "RiverBowl_A", "left": "RiverChopsticks_A"}, {"who": "red_sitter", "does": "bowl", "at": [-15.0, 3.7, 0.03], "face": 150, "post": 0.4, "holds": "RiverBowl_A"},
+  {"who": "ferry_folk_b", "does": "bowl", "at": [-16.8, -6.3], "face": 60, "post": 0.4, "holds": "RiverBowl_A"}
+ ],
+ "plants": [
+  {"m": "Reeds_A", "path": [[-5.6, -40], [-5.6, -6]], "width": 0.8, "every": 0.9, "s": [0.6, 1.0], "clump": 0.6}, {"m": "Reeds_A", "path": [[-5.6, 5], [-5.6, 36]], "width": 0.8, "every": 0.9, "s": [0.6, 1.0], "clump": 0.6}, {"m": "Reeds_A", "path": [[5.5, 5], [5.5, 30]], "width": 0.8, "every": 1.0, "s": [0.6, 1.0], "clump": 0.6},
+  {"use": "tufts", "path": [[-6.7, -30], [-6.7, -4.6]], "width": 1.0, "every": 0.45, "s": [0.6, 1.3], "clump": 0.3}, {"use": "tufts", "path": [[-6.7, 4.6], [-6.7, 30]], "width": 1.0, "every": 0.45, "s": [0.6, 1.3], "clump": 0.3}, {"use": "tufts", "path": [[6.6, -30], [6.6, -4.6]], "width": 0.8, "every": 0.45, "s": [0.6, 1.2], "clump": 0.4},
+  {"use": "tufts", "path": [[6.6, 4.6], [6.6, 30]], "width": 0.8, "every": 0.45, "s": [0.6, 1.2], "clump": 0.4}, {"use": "stones", "path": [[-5.2, -34], [-5.2, 34]], "width": 0.6, "every": 0.9, "s": [0.2, 0.5]}, {"use": "stones", "path": [[5.3, -34], [5.3, 34]], "width": 0.6, "every": 0.9, "s": [0.2, 0.5]}, {"use": "tufts", "on": 2, "area": [[-50, -30], [-17, -30], [-17, 30], [-50, 30]], "every": 1.2},
+  {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [-13.6, 4.6], "r": 3.0, "every": 1.4}, {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [84, 200], "shade": 115, "open": [[-17, 28], [38, 14]], "clear": true}
+ ],
+ "markers": {
+  "start": [-12.6, 0, 0],
+  "enemies": [[9.6, -2.6, 180], [9.7, 2.6, 180], [3.4, -1.1, 180], [3.5, 1.1, 180], [5.4, 0.0, 180], [11.4, -4.6, 175], [11.8, 4.4, 185], [12.8, 0.0, 180], [14.0, -1.2, 180]],
+  "doors": [[13.4, -8.4, 90], [17.8, 0, 180], [13.4, 8.4, -90]],
+  "look": [{"id": "line_ch5_room_bridge_water_01", "at": [1.8, -9.8, 1.95]}],
+  "reward": [7.8, 0.2, 180],
+  "listen": [0, 0, 17]
+ },
+ "shots": {"game": [-7.0, 0.4, 0], "fight": [-1.4, -0.2, 2], "wide": {"eye": [-15, -10, 8.6], "look": [3, 0.5, 0.2], "fov": 78}}
+}

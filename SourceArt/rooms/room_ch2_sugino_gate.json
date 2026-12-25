@@ -1,0 +1,84 @@
+{
+ "id": "room_ch2_sugino_gate", "map": "/Game/Hata/Maps/Ch2/L_ch2_sugino_gate", "kind": "combat", "name": "杉野村口",
+ "design": {
+  "silhouette": "The same line of field stone and the same bare zelkova as at the gate of Kuzuha, but here the gate stands, with a beam over it and two leaves that turn; behind it a string of small lamps climbs into the mountain.",
+  "landmark": "The whole gate with one leaf open, and the lamps on the mountain path in the opening.",
+  "fight": "The wall splits the ground in two. The gate is the straight way and the way of the charge; the gap for carts on the right and the low end on the left are the ways round, and behind each of them somebody can wait with a pot.",
+  "story": "The people of Sugino are carrying their rice away before it rains; they take the guns for thunder. Whoever oils a gate at night wants nobody to hear it."
+ },
+ "light": {"preset": "night", "ev": 2.25, "sun": {"yaw": -96, "pitch": -34, "lux": 10.5}, "sky": {"nits": 4.4}, "sky_scale": 2.4, "fog": {"density": 0.011, "luminance": [0.6, 0.72, 0.94]}},
+ "ground": {"layers": ["earth", "leaves", "grass", "stone"], "noise": 0.06, "seed": 21, "forest": [0.024, 0.03, 0.018], "loose": 1, "forest_from": [44, 100]},
+ "hills": {"start": 32, "rise": 56, "open": [[-150, 20]], "horizon": 0.5},
+ "height": [
+  {"area": [[-22, -24], [-1.5, -24], [-1.5, -5.6], [-8, -4.6], [-22, -6]], "soft": 2.0, "to": 0.42}, {"area": [[-30, 6.6], [-2, 6.2], [-2, 24], [-30, 24]], "soft": 1.4, "to": -0.4}, {"at": [9.6, -9.2], "r": 5.6, "soft": 1.6, "to": 0.22},
+  {"at": [10.8, 10.2], "r": 5.4, "soft": 1.6, "to": 0.18}, {"path": [[56, 4], [90, 4], [130, 8]], "width": 14.0, "soft": 30.0, "to": [10.5, 34.0]},
+  {"path": [[18, 0.6], [27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 3.0, "soft": 5.0, "to": [0.0, 33.0]}
+ ],
+ "paint": [
+  {"area": [[-60, -60], [60, -60], [60, 60], [-60, 60]], "soft": 2, "layer": 2}, {"path": [[-40, 1.6], [-20, 0.6], [-10, 0.3], [0, 0], [10, 0.2], [18, 0.5]], "width": 3.4, "soft": 2.4, "ragged": 1.4, "layer": 0},
+  {"area": [[1, -6], [14, -5], [15, 6], [2, 7]], "soft": 2.6, "ragged": 1.6, "layer": 0}, {"path": [[13, -1.5], [16.5, -4.6], [24, -10], [36, -14]], "width": 1.7, "soft": 1.6, "ragged": 0.9, "layer": 0, "amount": 0.9},
+  {"path": [[12, 0.4], [18, 0.6], [27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 1.7, "soft": 1.6, "ragged": 0.9, "layer": 0, "amount": 0.9},
+  {"path": [[13, 2.0], [16.5, 5.2], [24, 11], [34, 20], [44, 30]], "width": 1.7, "soft": 1.6, "ragged": 0.9, "layer": 0, "amount": 0.9},
+  {"path": [[-20, 1.2], [-8, 0.9], [2, 0.4], [14, 0.7]], "width": 0.35, "soft": 0.8, "ragged": 0.4, "layer": "wet", "amount": 0.68},
+  {"path": [[-20, -0.4], [-8, -0.7], [2, -0.9], [14, -0.4]], "width": 0.35, "soft": 0.8, "ragged": 0.4, "layer": "wet", "amount": 0.68}, {"at": [-3.6, -7.4], "r": 4.4, "soft": 3.0, "ragged": 1.4, "layer": 1},
+  {"area": [[6.98, -11.42], [12.22, -11.42], [12.22, -6.18], [6.98, -6.18]], "soft": 0.35, "layer": 0}, {"area": [[13.88, 12.33], [8.67, 12.88], [8.12, 7.67], [13.33, 7.12]], "soft": 0.35, "layer": 0}
+ ],
+ "walk": [[-17.5, -2.8], [-12.5, -3.2], [-11.2, -10.2], [-1, -11.6], [5.2, -11.2], [5.6, -5.0], [13.6, -5.0], [15.0, -6.8], [17.4, -5.6], [17.4, 5.8], [15.4, 6.6], [6.8, 6.4], [6.4, 11.6], [-1, 11.8], [-10.6, 10.6], [-12.4, 3.4], [-17.5, 3.0]],
+ "fight": [1.0, 0.2, 9.6],
+ "houses": [
+  {"layout": "Minka_B_Shut", "at": [9.6, -8.8], "face": 90}, {"layout": "Minka_B_Shut", "at": [11.0, 10.0], "face": -96}, {"layout": "Minka_A", "at": [24.5, -12.0], "face": 110, "post": false},
+  {"layout": "Minka_B_Shut", "at": [24.0, 14.5], "face": -130, "post": false}
+ ],
+ "things": [
+  {"m": "Post_A", "at": [0.1, -1.95], "yaw": 30, "s": [0.74, 0.74, 0.89], "post": 0.32}, {"m": "Post_A", "at": [0.1, 1.95], "yaw": 200, "s": [0.74, 0.74, 0.87], "post": 0.32},
+  {"m": "Post_A", "at": [0.1, 3.05], "z": 4.12, "yaw": 90, "pitch": 90, "s": [0.62, 0.62, 1.07], "solid": false}, {"m": "Post_C", "at": [0.1, 2.5], "z": 3.72, "yaw": 90, "pitch": 90, "s": [0.42, 0.42, 1.95], "solid": false},
+  {"m": "RoomRoadGateLeaf_A", "at": [0.12, -1.55], "yaw": 14}, {"m": "RoomRoadGateLeaf_A", "at": [0.12, 1.55], "yaw": -24}, {"m": "SandalBundle", "at": [0.36, -1.76, 1.7], "face": 0, "solid": false},
+  {"m": "RoomRoadTree_A", "at": [-3.6, -7.6], "yaw": 210, "s": 1.05, "post": 0.6}, {"m": "Cart", "at": [5.4, -2.7], "yaw": 172, "post": 0.9}, {"m": "RiceBale", "at": [4.6, -2.55], "z": 0.86, "yaw": 84},
+  {"m": "RiceBale", "at": [5.2, -2.65], "z": 0.86, "yaw": 80}, {"m": "RiceBale", "at": [4.95, -2.6], "z": 1.22, "yaw": 88}, {"m": "RiceBale", "at": [3.1, 3.2], "yaw": 20, "post": 0.45}, {"m": "RiceBale", "at": [3.6, 3.8], "yaw": 30, "post": 0.45},
+  {"m": "RiceBale", "at": [3.3, 3.5, 0.36], "yaw": 28}, {"m": "RiceBale", "at": [4.2, 4.6], "yaw": 100, "post": 0.45}, {"m": "LimeBasket_B", "at": [7.0, -4.4], "yaw": 40, "post": 0.5}, {"m": "WoodBucket", "at": [6.5, 4.9], "yaw": 50},
+  {"m": "RoomPeddlerPack", "at": [6.2, 5.6], "yaw": 200, "solid": false}, {"m": "LowTable", "at": [7.7, -3.9, 0.32], "yaw": 60, "roll": 180, "solid": false}, {"m": "Ladder", "at": [7.3, -6.0, 0.0], "face": 90, "pitch": 0, "solid": false},
+  {"m": "LogPile", "at": [-9.0, 6.6], "yaw": 12, "s": 0.85, "post": 1.0}, {"m": "RockRiver_C", "at": [-5.4, 3.5, -0.12], "yaw": 24, "s": [0.86, 0.96, 0.72], "cover": 0, "r": 0.95}, {"m": "RockRiver_C", "at": [5.6, 8.6, -0.2], "yaw": 80, "s": 1.0, "cover": 0},
+  {"m": "RoomRoadBales_A", "at": [2.6, -7.2], "face": 8, "s": 0.94, "cover": 0, "r": 0.95}, {"m": "RockRiver_B", "at": [1.3, 9.0, -0.05], "yaw": 20, "s": 0.8}, {"m": "StonePile", "at": [0.75, 9.55], "yaw": 70, "solid": false}, {"m": "StonePile", "at": [-0.7, 9.35], "yaw": 190, "s": 0.8, "solid": false}, {"m": "RockRiver_B", "at": [-0.55, 6.95, -0.06], "yaw": 130, "s": 0.55, "solid": false}, {"m": "JizoStatue", "at": [-9.8, -4.4], "face": 40, "post": 0.4},
+  {"m": "FireBasket", "at": [11.6, 3.4], "yaw": 20, "post": 0.35}, {"m": "Lamp", "at": [3.0, 1.75], "yaw": 30, "solid": false},
+  {"m": "RoomRoadLantern_A", "at": [27.46, 4.06], "yaw": 91, "s": 1.0}, {"m": "RoomRoadLantern_A", "at": [34.58, 10.77], "yaw": -47, "s": 1.0}, {"m": "RoomRoadLantern_A", "at": [43.54, 7.51], "yaw": 69, "s": 1.06},
+  {"m": "RoomRoadLantern_A", "at": [52.34, 4.14], "yaw": -149, "s": 1.17}, {"m": "RoomRoadLantern_A", "at": [58.87, -3.74], "yaw": 140, "s": 1.25}, {"m": "RoomRoadLantern_A", "at": [66.45, 2.4], "yaw": -53, "s": 1.35},
+  {"m": "RoomRoadLantern_A", "at": [74.35, 7.42], "yaw": 135, "s": 1.46}, {"m": "RoomRoadLantern_A", "at": [81.09, 12.85], "yaw": -129, "s": 1.56}, {"m": "RoomRoadLantern_A", "at": [89.1, 7.24], "yaw": 88, "s": 1.66},
+  {"m": "RoomRoadLantern_A", "at": [96.8, 2.13], "yaw": -129, "s": 1.76}, {"m": "RoomRoadLantern_A", "at": [103.43, -4.03], "yaw": 110, "s": 1.85}, {"m": "RoomRoadLantern_A", "at": [111.16, 1.85], "yaw": -83, "s": 1.95},
+  {"m": "RoomRoadLantern_A", "at": [119.54, 6.06], "yaw": 154, "s": 2.06}, {"m": "RoomRoadLantern_A", "at": [124.86, 14.34], "yaw": -39, "s": 2.14}
+ ],
+ "rows": [
+  {"m": "StoneWall", "pts": [[0, -13.4], [0.2, -2.3]], "step": 3.7, "s": 1.1, "vary": 0.05}, {"m": "StoneWall", "pts": [[0.2, 2.3], [0.1, 6.5]], "step": 3.7, "s": 1.1, "vary": 0.05}, {"m": "StoneWall", "pts": [[0, 9.8], [0, 13.5]], "step": 3.7, "s": 1.0},
+  {"m": "FenceBamboo", "pts": [[14.6, -6.4], [18.6, -5.8]], "step": 1.9}, {"m": "FenceBamboo", "pts": [[15.2, 6.7], [19, 6.4]], "step": 1.9}, {"m": "FenceBamboo", "pts": [[-12.8, -3.6], [-18.4, -3.2]], "step": 1.9},
+  {"m": "FenceBamboo", "pts": [[-12.8, 3.8], [-18.6, 3.4]], "step": 1.9}
+ ],
+ "plants": [
+  {"use": "tufts", "on": 2, "area": [[-24, -24], [24, -24], [24, 24], [-24, 24]]}, {"use": "susuki", "area": [[-14, -11.6], [-1, -12.6], [-1, -10.6], [-12, -9.4]], "clump": 0.35}, {"use": "susuki", "area": [[-24, 11], [6, 12], [6, 24], [-24, 24]]},
+  {"m": "RiceStubble", "area": [[-28, 7.2], [-2.4, 7.0], [-2.4, 26], [-28, 26]], "every": 0.42, "across": 0.46, "line": 6, "s": [0.8, 1.3]}, {"use": "straw", "area": [[-6, -8], [14, -8], [14, 8], [-6, 8]]},
+  {"m": "LeafLitter", "at": [-3.6, -7.4], "r": 4.5, "soft": 2, "every": 1.0, "s": [0.7, 1.2]}, {"use": "bushes", "path": [[6, -13.6], [16, -15.6], [27, -18]], "width": 3}, {"use": "bushes", "path": [[6, 15], [16, 17], [28, 20]], "width": 3},
+  {"use": "scrub", "ring": [24, 50], "every": 2.4, "not": [{"path": [[-60, 2], [-18, 0.6]], "width": 6, "soft": 1}, {"path": [[18, 0.6], [27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 7, "soft": 1}]},
+  {"use": "bushes", "path": [[27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 15, "every": 2.7, "s": [0.8, 1.6], "not": [{"path": [[18, 0.6], [27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 3.6, "soft": 0.8}]},
+  {"use": "cedars", "open": [[-150, 16]], "ring": [30, 175], "every": 5.4, "not": [{"path": [[18, 0.6], [27, 5], [37, 11], [48, 7], [58, -3], [68, 2], [78, 13], [90, 8], [101, -4], [114, 2], [126, 14]], "width": 13, "soft": 2}, {"path": [[-90, 3], [-20, 0.6]], "width": 8, "soft": 1}]}
+ ],
+ "fires": [
+  {"at": [11.6, 3.4, 1.15], "size": 0.55, "lumens": 6500, "reach": 12}
+ ],
+ "lamps": [
+  {"at": [3.0, 1.75, 0.55], "lumens": 520, "reach": 7, "source": 0.1},
+  {"at": [27.46, 4.06, 1.0], "lumens": 130, "reach": 4.5, "source": 0.1, "shadow": false, "temperature": 1900},
+  {"at": [34.58, 10.77, 1.0], "lumens": 130, "reach": 4.5, "source": 0.1, "shadow": false, "temperature": 1900},
+  {"at": [43.54, 7.51, 1.0], "lumens": 130, "reach": 4.5, "source": 0.1, "shadow": false, "temperature": 1900}
+ ],
+ "smoke": [{"at": [9.8, -9.6, 4.6], "drift": [-5, 3], "tall": 13, "size": 1.2, "amount": 0.16, "speed": 0.04, "shade": 0.7}],
+ "embers": [{"at": [11.6, 3.4, 1.3], "tall": 2.6, "drift": [-0.4, 0.2], "size": 0.5}],
+ "mist": [{"at": [-16, 18, -0.4], "size": 11, "amount": 0.22, "drift": [10, 2], "tall": 0.5, "speed": 0.01}],
+ "markers": {
+  "start": [-15.6, 0.6, 0],
+  "enemies": [[9.4, 0.3, 180], [2.6, 7.6, 215], [3.0, -4.4, 160], [6.6, 1.6, 180], [-4.4, -4.0, 180], [-3.6, 8.6, 200], [11.0, -2.4, 175], [2.2, -9.4, 130]],
+  "doors": [[15.8, -4.0, 180], [16.4, 0.5, 180], [15.8, 5.2, 180]],
+  "npcs": [{"id": "村人", "at": [2.7, 2.35, 200]}],
+  "look": [{"id": "line_ch2_room_gate_empty_01", "at": [0.12, 1.5, 0.45]}],
+  "reward": [4.4, 0.2, 180],
+  "listen": [0, 0, 16]
+ },
+ "shots": {"game": [-15.6, 0.6, 0], "fight": [-5.6, 0.2, 4], "close": [-1.8, 0.4, 40], "wide": {"eye": [-13, 7.4, 6.0], "look": [3.5, -1.0, 0.8], "fov": 76}}
+}

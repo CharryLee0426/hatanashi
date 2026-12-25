@@ -1,0 +1,66 @@
+{
+ "note": "Poly Haven, CC0 1.0 (https://polyhaven.com/license). DirectX normals, ORM from the ARM map. room_kit_lime.py makes the files from the 2K downloads: averaged down to 'size', values drawn towards their median by 'contrast', and dark veins by 'veins', patches of yellow-grey as strong as 'weather', saved as JPEG with 'quality'. 'sha256' is the finished file, 'made' says from what.",
+ "textures": {
+  "LimeRock": {
+   "asset": "marble_rock_01",
+   "page": "https://polyhaven.com/a/marble_rock_01",
+   "author": "Amal Kumar",
+   "tile_metres": 2.0,
+   "sha256": {
+    "D": "d6d367db995b7e88ce285276d9ee58bc4d4630553a10c6c1232f7bcbb013bdb4",
+    "N": "c68631561e82a9f0d5df72eb56d324a9168e9d3abf8f3edcef495e403a1db52b",
+    "ORM": "39fa06e795865b90e0164426819994d5b9f0ccdf25d5f5cbd3a49fd2eb03acb7"
+   },
+   "made": {
+    "D": {
+     "size": 2048,
+     "quality": 84,
+     "contrast": 0.48,
+     "veins": 0.16,
+     "weather": 0.05,
+     "download_sha256": "503b267f22292390430a53812bc8cbcb5c85d62bd4e439d2a50bcb7501158649"
+    },
+    "N": {
+     "size": 2048,
+     "quality": 78,
+     "download_sha256": "21c3bc535801703c291e8cc8d9910013301f79c055bc3c22a6dde6bb94ceb896"
+    },
+    "ORM": {
+     "size": 1024,
+     "quality": 86,
+     "contrast": 0.8,
+     "veins": 0.35,
+     "download_sha256": "dd9a2e8fc0e8a39d0e926e06af591f1153672425a51bfcf42f164f154139b08f"
+    }
+   }
+  },
+  "LimeGravel": {
+   "asset": "stadium_limestone_gravel_floor",
+   "page": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+   "author": "Dimitrios Savva",
+   "tile_metres": 2.0,
+   "sha256": {
+    "D": "2399b367af2f2d830316bd78ba942ddd21e46979927c7a619003657315fc6825",
+    "N": "92d1d81575d8672cff900dab9b1066301284f8f11c027688b8400049b57e0ef3",
+    "ORM": "c28342bd332c1d17b7e59525c18c686ddb53a3be2616bf34c49b8d1164df166a"
+   },
+   "made": {
+    "D": {
+     "size": 2048,
+     "quality": 78,
+     "download_sha256": "485f70b46b28f176f975276dd9d091282de81f3975351d79d9e32283c82ccbba"
+    },
+    "N": {
+     "size": 1024,
+     "quality": 84,
+     "download_sha256": "750516f174bd9b1443242b2714a19c6549e3338c3e62d5018348e8e8c696d10c"
+    },
+    "ORM": {
+     "size": 1024,
+     "quality": 84,
+     "download_sha256": "f967b451f1206a8cde4c99e365c601b3d2afa401201be70cc98cb059a88798f8"
+    }
+   }
+  }
+ }
+}

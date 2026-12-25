@@ -1,0 +1,26 @@
+{
+  "styles": [
+    {"id": "wall", "base": "spear", "strike": "spear_wall_thrust"},
+    {"id": "charger", "base": "katana", "strike": "ashigaru_slash"},
+    {"id": "gonzo", "base": "spear", "strike": "gonzo_thrust"}
+  ],
+  "props": {"SM_GonzoSpear_A": "SM_AshigaruSpear_A"},
+  "bodies": [
+    {"id": "ashigaru_swarmer", "style": "katana", "wear": ["SM_Jingasa_A"]},
+    {"id": "spear_wall", "style": "wall", "scale": 1.03, "wear": ["SM_Jingasa_A", "SM_DoOkegawa_A"]},
+    {"id": "charger", "style": "charger", "scale": 1.06, "wear": ["SM_DoOkegawa_A", "SM_KatanaSaya_A"]},
+    {"id": "archer", "style": "bow", "scale": 0.98, "wear": ["SM_Jingasa_A", "SM_Quiver_A"]},
+    {"id": "gonzo", "style": "gonzo", "scale": 1.16, "wear": ["SM_DoOkegawa_A", "SM_GonzoMask_A"], "mask": "SM_GonzoMask_A", "brokenMask": "SM_GonzoMask_B"},
+
+    {"id": "nun", "names": ["寂舟"], "style": "hub", "pose": "kneel", "scale": 0.97},
+    {"id": "yoichi", "names": ["与市"], "style": "hub", "pose": "stand", "scale": 1.03},
+    {"id": "kahei", "names": ["嘉平"], "style": "hub", "pose": "slouch"},
+    {"id": "child", "names": ["孩子"], "style": "hub", "pose": "squat", "scale": 0.7},
+    {"id": "hiiragi", "names": ["柊木"], "style": "hub", "pose": "stand"},
+    {"id": "otsune", "names": ["阿常"], "style": "hub", "pose": "stand"},
+    {"id": "peddler", "names": ["行商"], "style": "hub", "pose": "stand"},
+    {"id": "porter", "names": ["民夫"], "style": "hub", "pose": "squat"},
+    {"id": "sakube", "names": ["作兵卫"], "style": "hub", "pose": "slouch"},
+    {"id": "charcoal", "names": ["烧炭人"], "style": "hub", "pose": "squat"}
+  ]
+}

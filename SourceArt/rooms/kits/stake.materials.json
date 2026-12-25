@@ -1,0 +1,8 @@
+{
+ "MI_StakeOld": {"from": "MI_WoodGrey", "tint": [1.05, 1.04, 1.02], "roughness_scale": 1.1, "tone_variation": 0.6, "vary": 0.06},
+ "MI_StakePlane": {"from": "MI_WoodGrey", "tint": [1.45, 1.42, 1.36], "roughness_scale": 1.05, "normal_strength": 0.7, "tone_variation": 0.5, "vary": 0.05},
+ "MI_StakeBare": {"from": "MI_WoodGrey", "tint": [2.35, 2.2, 1.95], "roughness_scale": 1.05, "normal_strength": 0.7, "tone_variation": 0.45, "vary": 0.05},
+ "MI_StakeWhite": {"from": "MI_WoodGrey", "tint": [3.5, 3.2, 2.75], "normal_strength": 0.6, "tone_variation": 0.3, "vary": 0.03},
+ "MI_StakeThread": {"from": "MI_Rope", "tint": [2.4, 0.11, 0.06], "tone_variation": 0.35},
+ "MI_StakePaper": {"textures": {"D": "T_KeepGlow_D"}, "tint": [1.0, 0.94, 0.82], "roughness_scale": 0.9, "normal_strength": 0.0, "tone_variation": 0.4, "translucent": 0.9, "two_sided": true, "vary": 0.02}
+}

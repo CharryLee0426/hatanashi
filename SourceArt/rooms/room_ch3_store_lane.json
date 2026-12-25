@@ -1,0 +1,50 @@
+{
+ "id": "room_ch3_store_lane", "map": "/Game/Hata/Maps/Ch3/L_ch3_store_lane", "kind": "combat", "name": "藏间窄巷",
+ "design": {
+  "silhouette": "A gorge of storehouses: on the left a white wall in full moonlight, on the right a black one, and between their roofs a strip of sky.",
+  "landmark": "The white wall on the left with one tub of water under its eaves, and two small lanterns where the lane ends.",
+  "fight": "Eight metres between white and black. The gaps between the stores are as dark as the men who stand in them, and while the third cut of the swordsman is still in the air somebody has already jumped.",
+  "story": "Everything of value in the town is locked away here, and nobody lives here. Behind the wall somebody calls the hour, and in the water tub lies a second moon."
+ },
+ "light": {"preset": "night", "ev": 2.3, "sun": {"yaw": -64, "pitch": -47, "lux": 13.5, "temperature": 7300, "angle": 0.5}, "sky": {"nits": 3.4, "turn": 0.493}, "sky_scale": 1.9, "fog": {"density": 0.012, "luminance": [0.66, 0.80, 1.05]}},
+ "ground": {"layers": ["street", "swept", "grass", "stone"], "noise": 0.03, "seed": 577, "forest": [0.018, 0.022, 0.018], "loose": 1},
+ "hills": {"start": 82, "rise": 40, "open": [[0, 30], [180, 24]], "horizon": 0.4},
+ "height": [],
+ "paint": [
+  {"path": [[-60, 0.6], [-14, 0.2], [0, -0.4], [12, 0.2], [18, 0], [60, 0]], "width": 3.0, "soft": 1.8, "ragged": 1.0, "layer": 1, "amount": 0.45}, {"path": [[14.8, -40], [14.8, 40]], "width": 2.6, "soft": 1.6, "ragged": 0.9, "layer": 1, "amount": 0.45},
+  {"path": [[-30, -0.8], [0, -1.3], [13, -0.8]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.62}, {"path": [[-30, 0.8], [0, 0.3], [13, 0.8]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.62},
+  {"at": [-5.4, 1.6], "r": 0.9, "soft": 1.0, "ragged": 0.6, "layer": "wet", "amount": 0.62}, {"at": [2.4, -2.0], "r": 1.2, "soft": 1.0, "ragged": 0.6, "layer": "wet", "amount": 0.64}, {"at": [8.6, 1.4], "r": 1.0, "soft": 1.0, "ragged": 0.6, "layer": "wet", "amount": 0.62}, {"path": [[-12, -4.3], [12, -4.6]], "width": 0.5, "soft": 0.8, "ragged": 0.5, "layer": "wet", "amount": 0.5}
+ ],
+ "walk": [[-17.4, -3.6], [-12.6, -4.2], [-0.45, -4.3], [-0.45, -8.4], [1.65, -8.4], [1.65, -4.3], [6.0, -4.4], [12.2, -4.8], [12.4, -9.8], [17.4, -9.8], [17.4, 9.8], [12.6, 9.8], [12.4, 3.9], [6.2, 3.9], [6.1, 8.4], [4.0, 8.4], [3.9, 4.3], [-12.6, 4.2], [-17.4, 3.6]],
+ "fight": [1.4, 0, 8.0],
+ "cells": [{"cell": "A", "at": [-14.8, -4.9], "yaw": 0}, {"cell": "C", "at": [-14.7, 4.9], "yaw": 180}, {"cell": "A", "at": [-19.0, -4.9], "yaw": 0}, {"cell": "A", "at": [-18.9, 4.9], "yaw": 181}],
+ "things": [
+  {"m": "TownStore_A", "at": [-9.6, -5.2], "yaw": 1}, {"m": "TownStore_A", "at": [-3.6, -5.2], "yaw": 0}, {"m": "TownStore_B", "at": [3.85, -5.2], "yaw": 0}, {"m": "TownStore_A", "at": [9.05, -5.6], "yaw": 1},
+  {"m": "TownStore_B", "at": [-10.5, 5.1], "yaw": 180}, {"m": "TownStore_A", "at": [-5.3, 5.2], "yaw": 181}, {"m": "TownStore_A", "at": [0.8, 5.2], "yaw": 180}, {"m": "TownStore_A", "at": [9.35, 4.8], "yaw": 180},
+  {"m": "TownMudGate_A", "at": [18.4, 0], "face": 180, "post": 0.25}, {"m": "TownKido_A", "at": [14.9, -11.0], "face": 90, "post": 0.14}, {"m": "TownKido_A", "at": [14.9, 11.0], "face": -90, "post": 0.14}, {"m": "TownGateLeaf_A", "at": [13.4, 11.1], "face": -8},
+  {"m": "TownStore_A", "at": [19.4, 14.4], "face": 180, "solid": false}, {"m": "TownStore_A", "at": [19.4, -14.6], "face": 180, "solid": false}, {"m": "TownStore_A", "at": [11.0, -14.6], "face": 0, "solid": false}, {"m": "TownStore_A", "at": [11.2, 14.4], "face": 0, "solid": false},
+  {"m": "CastleMoonTub_A", "at": [3.0, -4.4], "yaw": 150, "post": 0.5}, {"m": "TownBales_B", "at": [-3.0, 3.2], "yaw": 86, "post": 0.9}, {"m": "TownTub_A", "at": [-7.1, -4.45], "yaw": 24, "post": 0.45}, {"m": "TownBales_A", "at": [8.8, -4.2], "yaw": 2, "post": 0.7}, {"m": "TownCart_A", "at": [9.6, 2.9], "yaw": 184, "post": 0.8}, {"m": "WoodBucket", "at": [-9.6, 3.6], "yaw": 40},
+  {"m": "TownLantern_B", "at": [12.9, -5.6], "yaw": 30, "post": 0.12, "shadow": false}, {"m": "TownLantern_B", "at": [12.9, 4.7], "yaw": -40, "post": 0.12, "shadow": false}
+ ],
+ "rows": [
+  {"m": ["TownMudWall_D", "TownMudWall_A"], "pts": [[18.4, -10.0], [18.4, -2.0]], "step": 4, "post": false}, {"m": ["TownMudWall_A", "TownMudWall_D"], "pts": [[18.4, 2.0], [18.4, 10.0]], "step": 4, "post": false}, {"m": "TownMudWall_B", "pts": [[-0.6, -9.2], [1.8, -9.2]], "step": 2, "post": false}, {"m": "TownMudWall_B", "pts": [[6.4, 9.2], [3.8, 9.2]], "step": 2, "post": false},
+  {"m": "TownDrain_A", "pts": [[-12.4, -4.45], [-0.6, -4.45]], "step": 4, "solid": false, "post": false}, {"m": "TownDrain_A", "pts": [[-8.2, 4.45], [3.8, 4.45]], "step": 4, "solid": false, "post": false}
+ ],
+ "sets": [{"set": "keep", "at": [128, 18], "yaw": 8}, {"set": "town", "at": [-24, 0], "yaw": 180}, {"set": "town", "at": [22, 0], "yaw": 0}],
+ "plants": [
+  {"use": "tufts", "path": [[-12, -4.6], [12, -4.9]], "width": 0.4, "every": 0.5, "s": [0.4, 0.9], "clump": 0.55}, {"use": "tufts", "path": [[-12, 4.6], [12, 4.4]], "width": 0.4, "every": 0.5, "s": [0.4, 0.9], "clump": 0.55}, {"use": "tufts", "path": [[17.9, -9], [17.9, 9]], "width": 0.4, "every": 0.5, "s": [0.5, 1.0], "clump": 0.5},
+  {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[-4, 1.4], [0, 1.4], [0, 4], [-4, 4]], "every": 1.4}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [0.6, -6.6], "r": 1.2, "every": 0.8}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [5.0, 6.8], "r": 1.2, "every": 0.8}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[-10, -3.6], [10, -3.6], [10, 3], [-10, 3]], "every": 3.2},
+  {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [84, 200], "shade": 115, "open": [[8, 32]], "clear": true}
+ ],
+ "lamps": [{"at": [13.19, -5.43, 1.82], "lumens": 420, "reach": 9, "source": 0.08}, {"at": [13.15, 4.49, 1.82], "lumens": 420, "reach": 9, "source": 0.08}],
+ "mist": [{"at": [14, 0, 0.1], "size": 6, "amount": 0.12, "drift": [-4, 0], "tall": 0.5, "speed": 0.010}],
+ "markers": {
+  "start": [-11.6, 0, 0],
+  "enemies": [[1.6, 0.2, 180], [6.0, -1.8, 175], [5.6, 2.4, 190], [8.4, 0.4, 180], [-0.6, -2.4, 170], [10.8, -2.2, 175], [3.6, 0.8, 180], [-1.0, 2.8, 195], [12.8, 1.0, 180], [7.8, -3.0, 170]],
+  "doors": [[14.9, -9.0, 90], [16.8, 0, 180], [14.9, 9.0, -90]],
+  "look": [{"id": "line_ch3_room_two_moons_01", "at": [3.05, -4.38, 0.88]}],
+  "points": [{"id": "hide", "order": 0, "at": [0.6, -6.6], "yaw": 90}, {"id": "hide", "order": 1, "at": [5.05, 6.4], "yaw": -90}, {"id": "hide", "order": 2, "at": [-1.8, 3.4], "yaw": 200}],
+  "reward": [5.0, 0.2, 180], "listen": [1.4, 0, 16]
+ },
+ "shots": {"game": [-7.0, 0.0, 0], "fight": [-2.6, 0.0, 0], "close": [1.8, -2.4, -50], "wide": {"eye": [-13.0, 1.6, 6.6], "look": [3, -0.6, 0.4], "fov": 78}}
+}

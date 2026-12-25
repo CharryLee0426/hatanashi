@@ -1,0 +1,31 @@
+{
+ "id": "room_ch1_charcoal_hut", "map": "/Game/Hata/Maps/Ch1/L_ch1_charcoal_hut", "kind": "rest", "name": "砦门外的炭棚",
+ "design": {
+  "silhouette": "A round clay kiln glowing at the mouth like one open eye, a lean-to roof beside it, night forest all around.",
+  "landmark": "The charcoal kiln with its lit mouth.",
+  "fight": "No enemies. The last warm place before the camp: a small yard, a fire, three dark ways on.",
+  "story": "The charcoal burner sells to the fort and feeds whoever runs from it. A pot of thin millet porridge stands by the fire, with two bowls."
+ },
+ "light": {"preset": "night", "ev": 2.3, "sky": {"nits": 5.5}, "sun": {"lux": 9.0}, "sky_scale": 2.2},
+ "ground": {"layers": ["earth", "leaves", "burnt", "stone"], "noise": 0.05, "seed": 206, "forest": [0.022, 0.028, 0.018]},
+ "hills": {"start": 22, "rise": 46, "open": [], "horizon": 0.6},
+ "height": [{"at": [0.6, 0], "r": 6.0, "soft": 3.4, "to": 0.0}, {"area": [[-30, -8.4], [30, -8.4], [30, -40], [-30, -40]], "soft": 4, "by": 2.6}, {"path": [[-34, 1], [-14, 0], [-4, 0]], "width": 3.0, "soft": 2.4, "to": 0.0}],
+ "paint": [
+  {"area": [[-60, -60], [60, -60], [60, 60], [-60, 60]], "soft": 1, "layer": 1}, {"at": [1.4, 0], "r": 6.0, "soft": 2.4, "ragged": 1.6, "layer": 0}, {"path": [[-34, 1], [-14, 0], [-4, 0]], "width": 1.9, "soft": 1.4, "ragged": 0.9, "layer": 0}, {"path": [[6, -1], [12, -4.8], [24, -8]], "width": 1.4, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.9}, {"path": [[6, 0], [14, 0.4], [26, 0]], "width": 1.4, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.9}, {"path": [[6, 1], [12, 5], [24, 9]], "width": 1.4, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.9},
+  {"at": [2.0, -4.0], "r": 2.6, "soft": 1.8, "ragged": 1.0, "layer": 2, "amount": 0.95}
+ ],
+ "walk": [[-17.0, -2.2], [-10.4, -2.8], [-7.2, -6.0], [-1, -7.4], [6.4, -7.4], [12.0, -7.2], [16.6, -7.0], [16.8, 7.2], [12.0, 7.4], [6.4, 7.6], [-1, 7.2], [-7.2, 5.8], [-10.4, 2.8], [-17.0, 2.4]],
+ "fight": [0.6, 0, 7.2],
+ "things": [
+  {"m": "Kiln", "at": [3.4, -5.6], "z": 0.08, "face": 112, "post": 1.6}, {"m": "LeanTo", "at": [3.4, 5.0], "face": -96, "post": 0.25}, {"m": "LogPile", "at": [-2.4, -5.8, -0.4], "yaw": 14, "s": 0.85, "post": 1.1}, {"m": "Hearth", "at": [1.6, 1.4, 0.02], "yaw": -10, "solid": false}, {"m": "WoodBucket", "at": [2.6, 2.4], "yaw": 0, "solid": false}, {"m": "RiceBale", "at": [4.9, 5.2], "yaw": -8, "post": 0.45}, {"m": "RiceBale", "at": [1.6, 5.6], "yaw": 10, "post": 0.45}, {"m": "LowTable", "at": [3.4, 4.4], "yaw": -6}, {"m": "WoodBucket", "at": [6.4, -2.6], "yaw": 60, "solid": false}, {"m": "StoneBlock_B", "at": [0.3, 0.2], "yaw": 12, "s": 0.55, "solid": false}, {"m": "StoneBlock_B", "at": [0.2, 3.0], "yaw": 50, "s": 0.6, "solid": false},
+  {"m": "Shield", "at": [8.0, 6.6], "face": 200, "post": 0.45}, {"m": "TreeCedar_A", "at": [-5.6, 4.6], "yaw": 0, "s": 1.2, "post": 0.55}, {"m": "TreeCedar_B", "at": [9.0, -6.2], "yaw": 100, "s": 1.25, "post": 0.55}, {"m": "TreeCedar_A", "at": [10.4, 2.8], "yaw": 160, "s": 1.2, "post": 0.55}, {"m": "RockRiver_C", "at": [-6.0, -4.4, -0.3], "yaw": 60}
+ ],
+ "plants": [
+  {"use": "ferns", "on": 1, "area": [[-22, -18], [22, -18], [22, 18], [-22, 18]]}, {"use": "litter", "on": 1, "area": [[-18, -12], [19, -12], [19, 12], [-18, 12]]}, {"use": "sasa", "path": [[-20, -5], [-8, -8.6], [8, -9.8], [22, -9.6]], "width": 4}, {"use": "sasa", "path": [[-20, 5], [-8, 8.6], [8, 10], [22, 9.8]], "width": 4}, {"use": "bushes", "path": [[-22, -9], [0, -12.6], [22, -13]], "width": 5}, {"use": "bushes", "path": [[-22, 9], [0, 12.6], [22, 13]], "width": 5}, {"use": "scrub"}, {"use": "cedars", "far": [[45, "TreeCedar", "CedarMid"], [90, "CedarMid", "CedarFar"]], "ring": [15, 150], "every": 4.6, "clump": 0.4, "s": [0.85, 1.3], "shut": 34, "open": [[0, 8], [180, 8], [-32, 26], [24, 6]]}
+ ],
+ "fires": [{"at": [1.6, 1.4, 0.18], "size": 0.42, "lumens": 1800, "reach": 11, "lift": 0.6}, {"at": [2.80, -4.15, 0.16], "size": 0.34, "lumens": 3000, "reach": 8, "lift": 0.35}],
+ "smoke": [{"at": [3.5, -5.9, 1.8], "drift": [5, 3], "tall": 11, "size": 1.3, "amount": 0.20, "speed": 0.05, "shade": 0.8, "fire": 0.0}],
+ "embers": [{"at": [1.6, 1.4, 0.4], "tall": 3, "drift": [0.6, 0.4], "size": 0.5}],
+ "markers": {"start": [-15.0, 0.2, 0], "enemies": [], "doors": [[14.8, -5.2, 180], [15.2, 0.2, 180], [14.8, 5.6, 180]], "npcs": [{"id": "烧炭人", "at": [2.9, 0.4, 160]}, {"id": "民夫", "at": [-8.6, -3.2, 152]}], "reward": [-1.0, -0.6, 10], "listen": [2, 0, 10]},
+ "shots": {"game": [-10.2, 0, 0], "fight": [-1.6, 0.2, -16], "wide": {"eye": [-7.4, 2.4, 4.0], "look": [3.2, -1.4, 0.8], "fov": 76}}
+}

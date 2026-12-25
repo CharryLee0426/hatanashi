@@ -1,0 +1,1427 @@
+{
+ "SM_RoomTownBales_A": {
+  "pivot": "middle on the ground, the row along X",
+  "posts": [],
+  "triangles": [
+   10444
+  ],
+  "size_m": [
+   2.525,
+   1.079,
+   0.791
+  ],
+  "min_m": [
+   -1.076,
+   -0.458,
+   -0.048
+  ],
+  "materials": [
+   "MI_StrawGold",
+   "MI_Rope"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownBales_B": {
+  "pivot": "middle on the ground, 2 m along X; 1.65 m high, to hide behind",
+  "posts": [],
+  "triangles": [
+   18262
+  ],
+  "size_m": [
+   2.141,
+   1.024,
+   1.691
+  ],
+  "min_m": [
+   -1.06,
+   -0.512,
+   0.003
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_StrawGold",
+   "MI_Rope",
+   "MI_ThatchCut",
+   "MI_TownBamboo"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownBridge_A": {
+  "pivot": "middle of the deck surface, along X for 4 m",
+  "posts": [],
+  "triangles": [
+   18988
+  ],
+  "size_m": [
+   4.0,
+   7.1,
+   4.792
+  ],
+  "min_m": [
+   -2.0,
+   -3.55,
+   -3.908
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodNew"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomTownBridge_B": {
+  "pivot": "end of the deck on the bank, the bridge lies to -X for 2 m; the ground has to be level up to X = 0. Fighters also stand on 1.1 m of hull beyond it, but the walk of validate_rooms.py --engine sees only what is visible",
+  "posts": [
+   [
+    0.05,
+    -3.2,
+    0.13
+   ],
+   [
+    0.05,
+    3.2,
+    0.13
+   ]
+  ],
+  "triangles": [
+   23952
+  ],
+  "size_m": [
+   2.282,
+   9.015,
+   4.615
+  ],
+  "min_m": [
+   -2.0,
+   -4.107,
+   -3.289
+  ],
+  "materials": [
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_Stone"
+  ],
+  "collision_hulls": 8
+ },
+ "SM_RoomTownCart_A": {
+  "pivot": "under the axle on the ground, shafts to +X",
+  "posts": [],
+  "triangles": [
+   24448
+  ],
+  "size_m": [
+   3.932,
+   1.82,
+   1.718
+  ],
+  "min_m": [
+   -1.381,
+   -0.91,
+   -0.012
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_StrawGold",
+   "MI_Rope",
+   "MI_ThatchCut"
+  ],
+  "collision_hulls": 8
+ },
+ "SM_RoomTownDrain_A": {
+  "pivot": "left end at the level of the street, along +X for 4 m",
+  "posts": [],
+  "triangles": [
+   5258
+  ],
+  "size_m": [
+   4.0,
+   0.694,
+   0.198
+  ],
+  "min_m": [
+   0.0,
+   -0.353,
+   -0.131
+  ],
+  "materials": [
+   "MI_TownCobble",
+   "MI_RoomStillWater",
+   "MI_TownWood"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownDyeCloth_A": {
+  "pivot": "middle of the bar, hanging to -Z by 2.8 m",
+  "posts": [],
+  "triangles": [
+   4892
+  ],
+  "size_m": [
+   3.35,
+   0.248,
+   2.832
+  ],
+  "min_m": [
+   -1.718,
+   -0.146,
+   -2.79
+  ],
+  "materials": [
+   "MI_TownIndigo",
+   "MI_TownIndigoMid",
+   "MI_TownCloth",
+   "MI_TownIndigoPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownDyeCloth_B": {
+  "pivot": "middle of the bar, hanging to -Z by 2.8 m",
+  "posts": [],
+  "triangles": [
+   4524
+  ],
+  "size_m": [
+   3.333,
+   0.298,
+   2.701
+  ],
+  "min_m": [
+   -1.718,
+   -0.153,
+   -2.659
+  ],
+  "materials": [
+   "MI_TownCloth",
+   "MI_TownIndigoPale",
+   "MI_TownIndigoMid"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownDyeCloth_C": {
+  "pivot": "middle of the bar, hanging to -Z by 2.7 m",
+  "posts": [],
+  "triangles": [
+   4222
+  ],
+  "size_m": [
+   3.376,
+   0.328,
+   2.715
+  ],
+  "min_m": [
+   -1.718,
+   -0.154,
+   -2.673
+  ],
+  "materials": [
+   "MI_TownIndigo",
+   "MI_TownCloth",
+   "MI_TownIndigoMid",
+   "MI_TownPersimmon"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownDyePoles_A": {
+  "pivot": "middle between the poles on the ground, bar along X at 3.35 m",
+  "posts": [
+   [
+    -1.95,
+    0.0,
+    0.08
+   ],
+   [
+    1.95,
+    0.0,
+    0.08
+   ]
+  ],
+  "triangles": [
+   5380
+  ],
+  "size_m": [
+   4.75,
+   1.191,
+   3.629
+  ],
+  "min_m": [
+   -2.35,
+   -0.231,
+   -0.101
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_Rope",
+   "MI_TownCobble",
+   "MI_TownBamboo"
+  ],
+  "collision_hulls": 4
+ },
+ "SM_RoomTownFence_A": {
+  "pivot": "left end on the ground, along +X for 4 m, front to -Y",
+  "posts": [],
+  "triangles": [
+   5196
+  ],
+  "size_m": [
+   4.0,
+   0.378,
+   2.188
+  ],
+  "min_m": [
+   0.0,
+   -0.153,
+   -0.05
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodNew"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownFireBasket_A": {
+  "pivot": "centre on the ground; fire at 1.35 m",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.18
+   ]
+  ],
+  "triangles": [
+   4098
+  ],
+  "size_m": [
+   0.832,
+   0.817,
+   1.554
+  ],
+  "min_m": [
+   -0.366,
+   -0.475,
+   -0.052
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_Rope",
+   "MI_IronForged",
+   "MI_Embers",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGateLeaf_A": {
+  "pivot": "hinge on the ground, along +X for 1.5 m, outside to -Y",
+  "posts": [],
+  "triangles": [
+   1952
+  ],
+  "size_m": [
+   1.536,
+   0.166,
+   2.54
+  ],
+  "min_m": [
+   0.0,
+   -0.058,
+   0.11
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGateLeaf_B": {
+  "pivot": "hinge on the ground, along +X for 1.5 m, outside to -Y",
+  "posts": [],
+  "triangles": [
+   2538
+  ],
+  "size_m": [
+   1.482,
+   0.21,
+   2.68
+  ],
+  "min_m": [
+   -0.002,
+   -0.073,
+   0.07
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_IronForged",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGateLeaf_C": {
+  "pivot": "as B for the right side: hinge on the ground, along -X for 1.5 m, outside to -Y",
+  "posts": [],
+  "triangles": [
+   2538
+  ],
+  "size_m": [
+   1.481,
+   0.208,
+   2.68
+  ],
+  "min_m": [
+   -1.48,
+   -0.073,
+   0.07
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_IronForged",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGoods_A": {
+  "pivot": "middle on the floor or the bench, front to -Y",
+  "posts": [],
+  "triangles": [
+   4334
+  ],
+  "size_m": [
+   1.5,
+   0.6,
+   0.381
+  ],
+  "min_m": [
+   -0.75,
+   -0.297,
+   -0.0
+  ],
+  "materials": [
+   "MI_TownWoodDark",
+   "MI_TownIndigo",
+   "MI_TownWood",
+   "MI_TownCloth",
+   "MI_TownIndigoMid",
+   "MI_TownPersimmon",
+   "MI_TownIndigoPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGoods_B": {
+  "pivot": "middle on the ground, front to -Y",
+  "posts": [],
+  "triangles": [
+   11385
+  ],
+  "size_m": [
+   1.64,
+   1.001,
+   0.478
+  ],
+  "min_m": [
+   -0.82,
+   -0.5,
+   0.004
+  ],
+  "materials": [
+   "MI_ThatchCut",
+   "MI_TownPot"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownGoods_C": {
+  "pivot": "middle on the ground, front to -Y",
+  "posts": [],
+  "triangles": [
+   15612
+  ],
+  "size_m": [
+   1.877,
+   0.926,
+   1.225
+  ],
+  "min_m": [
+   -0.957,
+   -0.288,
+   -0.005
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_ThatchCut",
+   "MI_TownCloth",
+   "MI_LeafBamboo",
+   "MI_TownClayOld",
+   "MI_RoomPersimmon",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownHouse_A": {
+  "pivot": "middle of the front wall on the ground, street to -Y; cell of 4 m",
+  "posts": [],
+  "triangles": [
+   17002
+  ],
+  "size_m": [
+   4.108,
+   5.641,
+   3.427
+  ],
+  "min_m": [
+   -2.055,
+   -0.523,
+   -0.097
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownClay",
+   "MI_Stone",
+   "MI_TownPaper"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownHouse_B": {
+  "pivot": "middle of the front wall on the ground, street to -Y; cell of 6 m",
+  "posts": [],
+  "triangles": [
+   22866
+  ],
+  "size_m": [
+   6.007,
+   5.997,
+   3.43
+  ],
+  "min_m": [
+   -3.033,
+   -0.873,
+   -0.1
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownClay",
+   "MI_Stone",
+   "MI_TownClayOld",
+   "MI_IronForged",
+   "MI_TownIndigoMid",
+   "MI_TownPersimmon",
+   "MI_TownCloth",
+   "MI_ClothGrey",
+   "MI_TownPot"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownHouse_C": {
+  "pivot": "middle of the front wall on the ground, street to -Y; cell of 4 m",
+  "posts": [],
+  "triangles": [
+   20780
+  ],
+  "size_m": [
+   4.115,
+   5.99,
+   3.593
+  ],
+  "min_m": [
+   -2.063,
+   -0.873,
+   -0.1
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownClay",
+   "MI_Stone",
+   "MI_TownClayOld",
+   "MI_IronForged",
+   "MI_ClothGrey",
+   "MI_TownPot",
+   "MI_TownPersimmon",
+   "MI_TownCloth"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownKeep_A": {
+  "pivot": "middle of the keep at the foot of its stones, front to -Y; for 80 m and more",
+  "posts": [],
+  "triangles": [
+   50346
+  ],
+  "size_m": [
+   57.217,
+   18.085,
+   25.958
+  ],
+  "min_m": [
+   -26.566,
+   -9.042,
+   -4.25
+  ],
+  "materials": [
+   "MI_TownCobble",
+   "MI_TownWoodDark",
+   "MI_TownPlaster",
+   "MI_TownPaperLit",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownKido_A": {
+  "pivot": "middle of the threshold on the ground, outside to -Y; 6 m wide with its fences",
+  "posts": [
+   [
+    -1.63,
+    0.0,
+    0.13
+   ],
+   [
+    1.63,
+    0.0,
+    0.13
+   ]
+  ],
+  "triangles": [
+   6520
+  ],
+  "size_m": [
+   6.16,
+   1.343,
+   3.593
+  ],
+  "min_m": [
+   -3.08,
+   -0.316,
+   -0.088
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_TownWood",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomTownLantern_A": {
+  "pivot": "hook, hanging to -Z; light 0.32 m below, its source no larger than 0.06 m or it shines on the paper from outside. Not over ground where one fights: it is too low to fade before the camera",
+  "posts": [],
+  "triangles": [
+   1964
+  ],
+  "size_m": [
+   0.257,
+   0.253,
+   0.489
+  ],
+  "min_m": [
+   -0.128,
+   -0.126,
+   -0.489
+  ],
+  "materials": [
+   "MI_IronForged",
+   "MI_TownLantern",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownLantern_B": {
+  "pivot": "foot on the ground, the lantern to +X; light at (0.33, 0, 1.82), its source no larger than 0.08 m",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.1
+   ]
+  ],
+  "triangles": [
+   2978
+  ],
+  "size_m": [
+   0.858,
+   0.72,
+   2.311
+  ],
+  "min_m": [
+   -0.36,
+   -0.36,
+   0.009
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_IronForged",
+   "MI_TownLantern",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownMudGate_A": {
+  "pivot": "middle of the threshold on the ground, outside to -Y; the wall goes on at 2 m on both sides",
+  "posts": [
+   [
+    -1.75,
+    0.0,
+    0.25
+   ],
+   [
+    -1.64,
+    0.83,
+    0.1
+   ],
+   [
+    1.75,
+    0.0,
+    0.25
+   ],
+   [
+    1.64,
+    0.83,
+    0.1
+   ]
+  ],
+  "triangles": [
+   17538
+  ],
+  "size_m": [
+   4.772,
+   2.606,
+   4.148
+  ],
+  "min_m": [
+   -2.386,
+   -1.261,
+   -0.089
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_TownWood",
+   "MI_TownEarth",
+   "MI_TownClay",
+   "MI_TownWoodDark",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomTownMudWall_A": {
+  "pivot": "left end on the ground, on the axis of the wall, along +X for 4 m; mix A, D and E",
+  "posts": [],
+  "triangles": [
+   18578
+  ],
+  "size_m": [
+   4.041,
+   1.571,
+   2.538
+  ],
+  "min_m": [
+   -0.02,
+   -0.786,
+   -0.109
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownMudWall_B": {
+  "pivot": "as A, 2 m long",
+  "posts": [],
+  "triangles": [
+   10170
+  ],
+  "size_m": [
+   2.042,
+   1.568,
+   2.537
+  ],
+  "min_m": [
+   -0.018,
+   -0.784,
+   -0.108
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownMudWall_C": {
+  "pivot": "the corner on the ground, on the axis of both walls, 2 m along +X and 2 m along +Y",
+  "posts": [],
+  "triangles": [
+   19262
+  ],
+  "size_m": [
+   2.816,
+   2.818,
+   2.538
+  ],
+  "min_m": [
+   -0.795,
+   -0.795,
+   -0.109
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownMudWall_D": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   18578
+  ],
+  "size_m": [
+   4.038,
+   1.575,
+   2.542
+  ],
+  "min_m": [
+   -0.017,
+   -0.789,
+   -0.112
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownMudWall_E": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   18194
+  ],
+  "size_m": [
+   4.046,
+   1.577,
+   2.537
+  ],
+  "min_m": [
+   -0.023,
+   -0.788,
+   -0.108
+  ],
+  "materials": [
+   "MI_TownEarth",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownTile"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownNoren_A": {
+  "pivot": "middle of the pole, hanging to -Z by 0.95 m; for an opening of one bay",
+  "posts": [],
+  "triangles": [
+   1620
+  ],
+  "size_m": [
+   1.78,
+   0.072,
+   0.965
+  ],
+  "min_m": [
+   -0.89,
+   -0.032,
+   -0.947
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_TownIndigo",
+   "MI_TownCloth"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownNoren_B": {
+  "pivot": "middle of the pole, hanging to -Z by 1.6 m; keeps sun and looks out",
+  "posts": [],
+  "triangles": [
+   1956
+  ],
+  "size_m": [
+   1.8,
+   0.087,
+   1.621
+  ],
+  "min_m": [
+   -0.9,
+   -0.033,
+   -1.602
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_TownCloth",
+   "MI_TownIndigoMid"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownNoren_C": {
+  "pivot": "middle of the pole, hanging to -Z by 0.42 m; runs along the eaves over two bays. Not over ground where one fights: it is too low to fade before the camera",
+  "posts": [],
+  "triangles": [
+   2416
+  ],
+  "size_m": [
+   3.74,
+   0.073,
+   0.451
+  ],
+  "min_m": [
+   -1.87,
+   -0.031,
+   -0.432
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_TownPersimmon"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownRoof_A": {
+  "pivot": "as SM_RoomTownHouse_A",
+  "posts": [],
+  "triangles": [
+   21030
+  ],
+  "size_m": [
+   3.964,
+   7.051,
+   1.654
+  ],
+  "min_m": [
+   -1.981,
+   -1.279,
+   1.965
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownCobble",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownRoof_B": {
+  "pivot": "as SM_RoomTownHouse_B",
+  "posts": [],
+  "triangles": [
+   37608
+  ],
+  "size_m": [
+   5.96,
+   6.926,
+   1.661
+  ],
+  "min_m": [
+   -2.98,
+   -1.203,
+   1.965
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownBamboo",
+   "MI_TownCobble",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownRoof_C": {
+  "pivot": "as SM_RoomTownHouse_C",
+  "posts": [],
+  "triangles": [
+   24286
+  ],
+  "size_m": [
+   4.157,
+   6.705,
+   1.752
+  ],
+  "min_m": [
+   -2.085,
+   -1.255,
+   1.984
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownCobble",
+   "MI_Rope"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownShutter_A": {
+  "pivot": "middle of a bay on the ground, on the line of the front wall, outside to -Y",
+  "posts": [],
+  "triangles": [
+   1488
+  ],
+  "size_m": [
+   1.78,
+   0.131,
+   1.5
+  ],
+  "min_m": [
+   -0.89,
+   -0.121,
+   0.436
+  ],
+  "materials": [
+   "MI_TownWoodDark",
+   "MI_TownWood",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTownStall_A": {
+  "pivot": "middle on the ground, front to -Y",
+  "posts": [
+   [
+    -1.12,
+    -0.62,
+    0.045
+   ],
+   [
+    -1.12,
+    0.72,
+    0.045
+   ],
+   [
+    1.12,
+    -0.62,
+    0.045
+   ],
+   [
+    1.12,
+    0.72,
+    0.045
+   ]
+  ],
+  "triangles": [
+   10114
+  ],
+  "size_m": [
+   2.606,
+   2.007,
+   2.65
+  ],
+  "min_m": [
+   -1.303,
+   -0.985,
+   -0.051
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_Rope",
+   "MI_TownBamboo",
+   "MI_ThatchCut",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 5
+ },
+ "SM_RoomTownSteps_A": {
+  "pivot": "middle of the lowest edge on the ground, up along +Y by 0.8 m over 2 m",
+  "posts": [],
+  "triangles": [
+   14628
+  ],
+  "size_m": [
+   3.576,
+   2.351,
+   1.252
+  ],
+  "min_m": [
+   -1.788,
+   -0.17,
+   -0.311
+  ],
+  "materials": [
+   "MI_Stone"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownStore_A": {
+  "pivot": "middle of the front wall on the ground, door to -Y; cell of 6 m",
+  "posts": [],
+  "triangles": [
+   46190
+  ],
+  "size_m": [
+   6.132,
+   6.198,
+   4.979
+  ],
+  "min_m": [
+   -3.066,
+   -0.94,
+   -0.083
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownPlaster",
+   "MI_TownCobble",
+   "MI_TownWood",
+   "MI_IronForged",
+   "MI_Stone",
+   "MI_TownTile",
+   "MI_TownShake",
+   "MI_TownWoodNew"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownStore_B": {
+  "pivot": "middle of the front wall on the ground, door to -Y; cell of 4 m",
+  "posts": [],
+  "triangles": [
+   44344
+  ],
+  "size_m": [
+   4.182,
+   6.863,
+   4.307
+  ],
+  "min_m": [
+   -2.087,
+   -0.788,
+   -0.082
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownPlaster",
+   "MI_TownCobble",
+   "MI_TownWood",
+   "MI_IronForged",
+   "MI_Stone",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_Rope"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomTownTower_A": {
+  "pivot": "middle of the threshold on the ground, outside to -Y",
+  "posts": [
+   [
+    -1.86,
+    0.0,
+    0.26
+   ],
+   [
+    1.86,
+    0.0,
+    0.26
+   ]
+  ],
+  "triangles": [
+   69276
+  ],
+  "size_m": [
+   9.612,
+   7.156,
+   8.412
+  ],
+  "min_m": [
+   -4.806,
+   -1.926,
+   -0.113
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownCoat",
+   "MI_TownPaper",
+   "MI_TownTile",
+   "MI_TownPlaster"
+  ],
+  "collision_hulls": 8
+ },
+ "SM_RoomTownTub_A": {
+  "pivot": "centre on the ground, pail to -Y",
+  "posts": [],
+  "triangles": [
+   7172
+  ],
+  "size_m": [
+   0.938,
+   0.936,
+   1.261
+  ],
+  "min_m": [
+   -0.469,
+   -0.46,
+   -0.001
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownBamboo",
+   "MI_RoomStillWater"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownVats_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   10158
+  ],
+  "size_m": [
+   2.4,
+   2.4,
+   1.271
+  ],
+  "min_m": [
+   -1.2,
+   -1.2,
+   -0.024
+  ],
+  "materials": [
+   "MI_TownClayOld",
+   "MI_TownPot",
+   "MI_TownVat",
+   "MI_TownFoam",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownBamboo",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWall_A": {
+  "pivot": "left end on the ground, on the axis of the wall, along +X for 4 m; mix A, E and F",
+  "posts": [],
+  "triangles": [
+   9722
+  ],
+  "size_m": [
+   4.0,
+   1.171,
+   2.559
+  ],
+  "min_m": [
+   0.0,
+   -0.556,
+   -0.11
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWall_B": {
+  "pivot": "as A, 2 m long",
+  "posts": [],
+  "triangles": [
+   5588
+  ],
+  "size_m": [
+   2.007,
+   1.152,
+   2.557
+  ],
+  "min_m": [
+   -0.004,
+   -0.554,
+   -0.108
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWall_C": {
+  "pivot": "the corner on the ground, on the axis of both walls, 2 m along +X and 2 m along +Y",
+  "posts": [],
+  "triangles": [
+   10036
+  ],
+  "size_m": [
+   2.563,
+   2.554,
+   2.559
+  ],
+  "min_m": [
+   -0.562,
+   -0.553,
+   -0.11
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_Rope",
+   "MI_TownPlaster"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomTownWall_D": {
+  "pivot": "where the wall ends, 0.4 m along +X; turn it by 180 for the left end of a wall",
+  "posts": [
+   [
+    0.17,
+    0.0,
+    0.21
+   ]
+  ],
+  "triangles": [
+   2904
+  ],
+  "size_m": [
+   0.409,
+   1.092,
+   2.552
+  ],
+  "min_m": [
+   -0.001,
+   -0.533,
+   -0.103
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWall_E": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   9914
+  ],
+  "size_m": [
+   4.01,
+   1.16,
+   2.563
+  ],
+  "min_m": [
+   -0.003,
+   -0.568,
+   -0.113
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWoodNew",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWall_F": {
+  "pivot": "as A",
+  "posts": [],
+  "triangles": [
+   9928
+  ],
+  "size_m": [
+   4.003,
+   1.191,
+   2.563
+  ],
+  "min_m": [
+   -0.002,
+   -0.558,
+   -0.113
+  ],
+  "materials": [
+   "MI_TownCoat",
+   "MI_TownWoodDark",
+   "MI_TownCobble",
+   "MI_TownShake",
+   "MI_TownWood",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTownWell_A": {
+  "pivot": "centre on the ground, beam along X",
+  "posts": [
+   [
+    -0.735,
+    0.0,
+    0.07
+   ],
+   [
+    0.735,
+    0.0,
+    0.07
+   ]
+  ],
+  "triangles": [
+   12618
+  ],
+  "size_m": [
+   2.666,
+   2.655,
+   2.537
+  ],
+  "min_m": [
+   -1.391,
+   -1.357,
+   -0.127
+  ],
+  "materials": [
+   "MI_TownCobble",
+   "MI_TownWood",
+   "MI_RoomStillWater",
+   "MI_TownWoodDark",
+   "MI_IronForged",
+   "MI_Rope",
+   "MI_TownBamboo"
+  ],
+  "collision_hulls": 3
+ }
+}

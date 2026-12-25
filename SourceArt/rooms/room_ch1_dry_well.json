@@ -1,0 +1,37 @@
+{
+ "id": "room_ch1_dry_well", "map": "/Game/Hata/Maps/Ch1/L_ch1_dry_well", "kind": "hidden", "name": "枯井下的地藏",
+ "design": {
+  "silhouette": "A low tunnel held up by pit frames, black between them, and far in one small lamp with a stone figure behind it.",
+  "landmark": "The small jizo in the chamber, with a bowl of clear water that somebody still changes.",
+  "fight": "Four metres wide between the frames. Spears fit exactly; the niches and the side tunnel are the only way past a point.",
+  "story": "The wall behind the jizo is covered with wooden tags, one name on each. The newest ones hang low, where a child can reach."
+ },
+ "light": {"preset": "cellar"},
+ "ground": {"layers": ["earth", "gravel", "mud", "earthwall"], "noise": 0.05, "seed": 217, "forest": [0, 0, 0]},
+ "height": [{"at": [8.4, 0], "r": 3.6, "soft": 1.2, "to": 0.10}, {"at": [-1.0, -7.6], "r": 2.0, "soft": 1.6, "to": -0.22}],
+ "paint": [
+  {"path": [[-16, 0], [-6, 0.4], [2, -0.4], [12, 0]], "width": 1.6, "soft": 1.4, "ragged": 0.9, "layer": 2, "amount": 0.8}, {"at": [8.4, 0], "r": 3.6, "soft": 1.4, "ragged": 0.8, "layer": 1, "amount": 0.85}, {"at": [-1.0, -7.6], "r": 1.4, "soft": 1.6, "layer": "wet", "amount": 0.80}, {"at": [-7.6, 0.8], "r": 0.7, "soft": 1.2, "layer": "wet", "amount": 0.74}, {"at": [3.2, 5.2], "r": 0.7, "soft": 1.2, "layer": "wet", "amount": 0.74}
+ ],
+ "roof": {"z": 3.05, "noise": 0.35, "holes": [[-14.6, -0.6, 1.1]], "pillars": [[-7.4, -3.0, 1.1], [0.2, -3.7, 1.25], [-0.6, 3.2, 1.2], [-7.0, 3.0, 0.8], [6.4, -4.4, 0.75], [6.6, 4.4, 0.75]]},
+ "walk": [[-17.0, -2.6], [-12.4, -2.9], [-10.8, -4.0], [-9.4, -8.8], [-4.0, -10.2], [2.4, -9.8], [5.2, -7.6], [9.6, -7.2], [13.2, -6.6], [15.6, -7.6], [17.6, -6.4], [17.6, 6.4], [15.6, 7.6], [13.0, 6.6], [8.0, 7.6], [3.0, 8.8], [-3.4, 8.6], [-8.0, 6.4], [-10.6, 3.6], [-12.4, 2.8], [-17.0, 2.6]],
+ "block": [],
+ "fight": [-1.0, -0.6, 9.0],
+ "things": [
+  {"m": "Ladder", "at": [-15.3, -1.75], "face": 206, "solid": false}, {"m": "WoodBucket", "at": [-13.4, 1.8], "yaw": 30, "roll": 85, "solid": false},
+  {"m": "PitFrame_B", "at": [-11.2, 0], "yaw": 90, "post": 0.2, "note": "B: no boards over the fighting line, they would hang in front of the camera"}, {"m": "PitFrame_B", "at": [-3.0, -0.2], "yaw": 90, "post": 0.2}, {"m": "PitFrame_B", "at": [4.4, 0], "yaw": 90, "post": 0.2}, {"m": "PitFrame", "at": [-6.0, -6.2], "yaw": 60, "post": 0.2}, {"m": "PitFrame", "at": [2.2, -7.0], "yaw": 110, "post": 0.2}, {"m": "PitFrame", "at": [-3.6, 5.8], "yaw": 100, "post": 0.2}, {"m": "PitFrame", "at": [3.4, 6.0], "yaw": 80, "post": 0.2}, {"m": "PitFrame", "at": [13.0, -4.6], "yaw": 84, "post": 0.2}, {"m": "PitFrame", "at": [13.0, 4.6], "yaw": 96, "post": 0.2},
+  {"m": "Lamp", "at": [2.0, -8.4], "yaw": 0, "s": 0.8, "solid": false}, {"m": "Lamp", "at": [2.8, 7.4], "yaw": 40, "s": 0.8, "solid": false}, {"m": "Lamp", "at": [-4.6, 1.6], "yaw": 10, "s": 0.8, "solid": false}, {"m": "RockRiver_A", "at": [-9.6, -6.6], "yaw": 40, "post": 0.55},
+  {"m": "JizoStatue", "at": [9.8, 0], "face": 180, "s": 1.05, "post": 0.4}, {"m": "StoneBlock_A", "at": [10.0, 0, -0.35], "yaw": 90, "s": [0.9, 0.9, 0.7], "solid": false}, {"m": "WaterBowl", "at": [8.9, 0.05], "yaw": 0, "solid": false}, {"m": "Lamp", "at": [9.0, 0.8, 0.0], "yaw": 0, "solid": false}, {"m": "TagWall", "at": [11.4, -1.15], "face": 180, "s": 1.0}, {"m": "TagWall", "at": [11.4, 1.15], "face": 180, "s": 1.0}, {"m": "SandalsSmall", "at": [8.7, -0.7, 0.0], "yaw": 0, "solid": false}
+ ],
+ "plants": [{"m": ["RockRiver_B", "RockRiver_A"], "area": [[-18, -11], [18, -11], [18, 10], [-18, 10]], "every": 1.0, "s": [0.12, 0.42], "clump": 0.55, "dz": -0.03, "not": [{"at": [9.3, 0.1], "r": 1.7, "soft": 0.3}]}],
+ "lamps": [
+  {"at": [9.0, 0.8, 0.50], "lumens": 1300, "reach": 16, "source": 0.10}, {"at": [-14.6, 0, 4.4], "lumens": 2600, "reach": 14, "temperature": 7500, "source": 0.6}, {"at": [2.0, -8.4, 0.45], "lumens": 800, "reach": 11, "shadow": false, "temperature": 2100}, {"at": [2.8, 7.4, 0.45], "lumens": 800, "reach": 11, "shadow": false, "temperature": 2100}, {"at": [-4.6, 1.6, 0.45], "lumens": 900, "reach": 11, "temperature": 2100}
+ ],
+ "markers": {
+  "start": [-14.6, 0, 0],
+  "enemies": [[2.6, 0.2, 180], [6.0, -1.8, 180], [6.0, 1.8, 180], [-2.4, -7.8, 170], [-0.6, 6.4, 200], [-4.4, -4.6, 150], [8.2, -5.6, 170], [8.2, 5.4, 190]],
+  "doors": [[15.8, -5.2, 180], [16.0, 0, 180], [15.8, 5.2, 180]],
+  "look": [{"id": "line_ch1_well_bottom_01", "at": [9.8, 0, 0.6]}, {"id": "line_ch1_well_empty_bowl_01", "at": [8.9, 0.05, 0.12]}],
+  "reward": [7.6, 0.2, 0], "listen": [4, 0, 14]
+ },
+ "shots": {"game": [-11.8, 0.2, 0], "fight": [2.6, 0.4, 0], "wide": {"eye": [-1.0, 0.6, 2.2], "look": [9.4, 0, 0.7], "fov": 84}}
+}

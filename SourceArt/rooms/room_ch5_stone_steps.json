@@ -1,0 +1,77 @@
+{
+ "id": "room_ch5_stone_steps", "map": "/Game/Hata/Maps/Ch5/L_ch5_stone_steps", "kind": "combat", "name": "石垣坂道",
+ "design": {
+  "silhouette": "Two walls of piled stone, the right one higher than the left, and in the notch between them the keep, so near that it fills the gap.",
+  "landmark": "The upper landing: at the head of the slope a stone way goes on up into the mist, and there the last monk of the temple stands and calls the roll. A lantern burns pale at every bend of the wall.",
+  "fight": "He stands at the top and whoever fell and still breathes gets up when he calls. Below, at the foot of the slope, his voice does not reach so far: either run up to him past all of them, or let them come down and fight where he cannot see them.",
+  "story": "The night is over, but not the mist. On the left one looks back over the roofs of the town. Two men lie at the head of the way; they get up when they are called."
+ },
+ "light": {"preset": "mist", "sky": {"nits": 92, "turn": 0.62, "horizon": [0.92, 0.96, 1.04], "zenith": [0.62, 0.72, 0.96], "glow": [96, 90, 84], "cap": 330, "low": 0.175}, "sky_scale": 1.5, "sun": {"yaw": 163, "pitch": -15, "lux": 86, "temperature": 7000, "angle": 8}, "fog": {"density": 0.034, "falloff": 0.13, "luminance": [34, 38, 44], "glow": [0.7, 0.6, 0.55], "start": 8, "max": 0.95}, "ev": 6.6, "warmth": 5350, "saturation": 0.9},
+ "ground": {"layers": ["street", "swept", "grass", "pebbles"], "noise": 0.02, "seed": 655, "forest": [0.03, 0.036, 0.03], "loose": 1},
+ "hills": {"start": 120, "rise": 30, "open": [[-8, 24], [-100, 40]], "horizon": 0.4},
+ "height": [
+  {"path": [[-4.0, 0], [4.8, 0]], "width": 60, "soft": 20, "to": [-0.82, 0.82]}, {"area": [[-120, -9.2], [-2.2, -9.2], [-2.2, -130], [-120, -130]], "soft": 0.8, "to": -6.5}, {"area": [[-1.4, -9.7], [8.2, -9.7], [8.2, -44], [-1.4, -44]], "soft": 0.8, "to": 3.3}, {"area": [[-60, 10.4], [8.4, 10.4], [8.4, 60], [-60, 60]], "soft": 0.9, "to": 4.7}, {"area": [[18.2, -4.1], [18.2, -60], [70, -60], [70, -4.1]], "soft": 0.8, "to": 3.4},
+  {"area": [[18.2, 4.1], [18.2, 60], [70, 60], [70, 4.1]], "soft": 0.8, "to": 3.4}, {"path": [[15.2, 0], [19.2, 0]], "width": 6.4, "soft": 0.5, "to": [0.82, 2.02]}, {"area": [[19.2, -3.2], [19.2, 3.2], [27, 3.2], [27, -3.2]], "soft": 0.5, "to": 2.02}, {"path": [[13.3, 7.4], [13.3, 13.4]], "width": 4.4, "soft": 0.5, "to": [0.76, 3.16]}, {"area": [[11.0, 13.4], [15.6, 13.4], [15.6, 18], [11.0, 18]], "soft": 0.5, "to": 3.16}
+ ],
+ "paint": [
+  {"path": [[-40, 0], [-14, 0], [-4, 0.2], [6, -0.2], [15, 0]], "width": 4.2, "soft": 1.8, "ragged": 0.9, "layer": 1, "amount": 0.6}, {"path": [[-17, -7.6], [-3.0, -7.6], [-1.6, -6.2], [9, -6.2]], "width": 0.9, "soft": 0.6, "ragged": 0.4, "layer": 3}, {"path": [[-17, 6.2], [11, 6.2]], "width": 0.9, "soft": 0.6, "ragged": 0.4, "layer": 3}, {"path": [[14.8, -6.4], [14.8, 6.4]], "width": 0.9, "soft": 0.6, "ragged": 0.4, "layer": 3},
+  {"path": [[-4.4, -6.6], [-4.4, 6.6]], "width": 1.0, "soft": 0.6, "ragged": 0.5, "layer": 3, "amount": 0.8}, {"path": [[5.2, -6.6], [5.2, 6.6]], "width": 1.0, "soft": 0.6, "ragged": 0.5, "layer": 3, "amount": 0.8}, {"path": [[-2.5, -6.6], [-2.2, 6.6]], "width": 0.42, "soft": 0.25, "ragged": 0.2, "layer": 3, "amount": 0.85},
+  {"path": [[-0.6, -6.6], [-0.3, 6.6]], "width": 0.42, "soft": 0.25, "ragged": 0.2, "layer": 3, "amount": 0.85}, {"path": [[1.3, -6.6], [1.6, 6.6]], "width": 0.42, "soft": 0.25, "ragged": 0.2, "layer": 3, "amount": 0.85}, {"path": [[3.2, -6.6], [3.5, 6.6]], "width": 0.42, "soft": 0.25, "ragged": 0.2, "layer": 3, "amount": 0.85},
+  {"path": [[-40, -1.0], [-5, -0.8], [6, -1.2], [14, -0.8]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.3}, {"path": [[-40, 0.6], [-5, 0.8], [6, 0.4], [14, 0.7]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.3}, {"area": [[-60, -9.0], [-3.0, -9.0], [-3.0, -70], [-60, -70]], "soft": 0.8, "ragged": 0.5, "layer": 2},
+  {"area": [[-1.4, -9.4], [8.4, -9.4], [8.4, -44], [-1.4, -44]], "soft": 0.5, "layer": 2}, {"area": [[-60, 10.0], [8.6, 10.0], [8.6, 60], [-60, 60]], "soft": 0.5, "layer": 2}, {"area": [[18.0, -3.6], [18.0, -60], [70, -60], [70, -3.6]], "soft": 0.5, "layer": 2}, {"area": [[18.0, 3.6], [18.0, 60], [70, 60], [70, 3.6]], "soft": 0.5, "layer": 2},
+  {"path": [[13, -1.2], [2, -2.6], [-6, -2.2], [-12, -4.4]], "width": 0.7, "soft": 0.7, "ragged": 0.4, "layer": "wet", "amount": 0.34}, {"path": [[14, 3.6], [4, 3.0], [-5, 3.8], [-13, 3.0]], "width": 0.6, "soft": 0.7, "ragged": 0.4, "layer": "wet", "amount": 0.34}, {"at": [-9.6, -4.6], "r": 2.0, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.4}
+ ],
+ "walk": [[-16.6, -7.3], [-3.4, -7.3], [-2.0, -5.9], [13.9, -5.9], [13.9, 5.9], [-16.6, 5.9]],
+ "fight": [0.4, -0.2, 10.4],
+ "things": [
+  {"m": "KeepStoneEnd_A", "at": [-2.6, -7.0], "z": -1.2, "yaw": 0}, {"m": "KeepStoneEnd_B", "at": [9.4, -7.0], "z": -1.2, "yaw": 0}, {"m": "KeepStoneEnd_A", "at": [11.0, 7.0], "z": -1.3, "yaw": 180, "s": 1.3}, {"m": "KeepStoneEnd_B", "at": [15.6, -3.4], "z": -1.2, "yaw": 90}, {"m": "KeepStoneEnd_A", "at": [15.6, 3.4], "z": -1.2, "yaw": 90}, {"m": "KeepRamp_A", "at": [15.0, 0], "z": 0.82, "yaw": 0},
+  {"m": "TownMudGate_A", "at": [11.5, -8.3], "z": 0.82, "face": 90}, {"m": "TownGateLeaf_B", "at": [10.0, -8.4], "z": 0.82, "face": 168}, {"m": "TownGateLeaf_C", "at": [13.0, -8.4], "z": 0.82, "face": 72}, {"m": "TownSteps_A", "at": [13.3, 7.4], "z": 0.76, "face": -90, "solid": true}, {"m": "TownSteps_A", "at": [13.3, 9.4], "z": 1.56, "face": -90, "solid": false},
+  {"m": "TownSteps_A", "at": [13.3, 11.4], "z": 2.36, "face": -90, "solid": false}, {"m": "TownTower_A", "at": [-22.4, 0], "z": -0.82, "face": 180, "s": 1.1, "mats": {"MI_TownPaper": "MI_TownPaperLit"}}, {"m": "TownGateLeaf_B", "at": [-22.2, -1.6], "z": -0.82, "face": 262, "s": 1.1}, {"m": "TownGateLeaf_C", "at": [-22.2, 1.6], "z": -0.82, "face": 98, "s": 1.1}, {"m": "TownLantern_B", "at": [8.4, -6.1], "yaw": 40, "post": 0.12},
+  {"m": "TownLantern_B", "at": [1.2, 6.1], "yaw": 250, "post": 0.12}, {"m": "TownLantern_B", "at": [-3.6, -6.6], "yaw": 60, "post": 0.12}, {"m": "TownLantern_B", "at": [-11.6, 5.9], "yaw": 250, "post": 0.12}, {"m": "TownFireBasket_A", "at": [13.9, -4.7], "yaw": 20, "post": 0.35, "shadow": false}, {"m": "StoneBlock_C", "at": [5.6, 4.3], "yaw": 24, "post": 1.0}, {"m": "StoneBlock_B", "at": [4.0, 5.2], "yaw": 70, "post": 0.45},
+  {"m": "TownTub_A", "at": [-4.8, 5.3], "yaw": 30, "post": 0.45}, {"m": "WoodBucket", "at": [-5.7, 5.4], "yaw": 10, "solid": false}, {"m": "TownTub_A", "at": [13.6, 4.9], "yaw": 0, "post": 0.45}, {"m": "Spikes_A", "at": [-7.6, -6.2], "yaw": 12, "post": 0.5}, {"m": "Shield_A", "at": [2.6, -6.2], "face": 84, "post": 0.45}, {"m": "Shield_A", "at": [1.5, -6.15], "face": 96, "post": 0.45},
+  {"m": "QuarrySledge_A", "at": [-13.6, 4.6], "yaw": 172, "post": 0.8, "mats": {"MI_LimeRock": "MI_Stone", "MI_LimeRockBurnt": "MI_StoneMossy"}}, {"m": "StoneBlock_A", "at": [-15.6, -6.0], "yaw": 20, "post": 0.6}, {"m": "RoadMat_A", "at": [19.9, 1.5], "yaw": 8, "solid": false}, {"m": "RoadMat_A", "at": [21.4, -1.4], "yaw": 80, "solid": false}, {"m": "TownKeep_A", "at": [96, -16], "z": 2.0, "face": 182, "solid": false},
+  {"m": "TownTower_A", "at": [62, -33], "z": 4.0, "face": 186, "s": 1.1, "solid": false, "mats": {"MI_TownPaper": "MI_TownPaperLit"}}, {"m": "TownTower_A", "at": [58, 19], "z": 3.4, "face": 172, "s": 1.1, "solid": false}
+ ],
+ "rows": [
+  {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[0.4, -7.0], [6.4, -7.0]], "step": 6, "z": -1.2, "post": false, "tilt": false}, {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[8.0, 7.0], [-28.0, 7.0]], "step": 6, "z": -1.3, "s": 1.3, "post": false, "tilt": false}, {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[15.6, -18.4], [15.6, -6.4]], "step": 6, "z": -1.2, "post": false, "tilt": false},
+  {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[15.6, 6.4], [15.6, 18.4]], "step": 6, "z": -1.2, "post": false, "tilt": false}, {"m": ["TownWall_A", "TownWall_E", "TownWall_F"], "pts": [[-0.6, -9.3], [7.4, -9.3]], "step": 4, "z": 3.45, "post": false, "solid": false},
+  {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[-1.4, -46.2], [-1.4, -10.2]], "step": 6, "z": -6.7, "s": 2.0, "post": false, "tilt": false, "solid": false}, {"m": ["TownWall_A", "TownWall_E", "TownWall_F"], "pts": [[1.4, -45.6], [1.4, -9.6]], "step": 4, "z": 3.4, "post": false, "solid": false}, {"m": "TownMudWall_B", "pts": [[13.5, -8.3], [15.5, -8.3]], "step": 2, "z": 0.82, "post": false},
+  {"m": ["TownMudWall_A", "TownMudWall_D"], "pts": [[17.4, 16.6], [9.4, 16.6]], "step": 4, "z": 3.1, "post": false, "solid": false}, {"m": "TownFence_A", "pts": [[-17.4, -8.0], [-3.0, -8.0]], "step": 4, "s": 0.62, "post": false}, {"m": ["TownWall_A", "TownWall_E", "TownWall_F"], "pts": [[-21.4, -8.4], [-21.4, -5.2]], "step": 4, "z": -0.82, "post": false},
+  {"m": ["TownWall_A", "TownWall_E", "TownWall_F"], "pts": [[-21.4, 5.2], [-21.4, 7.4]], "step": 4, "z": -0.82, "post": false}, {"m": ["KeepStoneWall_A", "KeepStoneWall_B"], "pts": [[60, -54], [58, -8], [57, 34]], "step": 6, "z": -3.0, "s": 1.75, "post": false, "tilt": false, "solid": false},
+  {"m": ["TownWall_A", "TownWall_E", "TownWall_F"], "pts": [[63, -54], [61, -8], [60, 34]], "step": 4.4, "z": 5.4, "s": 1.1, "post": false, "solid": false}
+ ],
+ "sets": [
+  {"set": "town", "at": [-14, -40], "yaw": -96, "z": -6.5}
+ ],
+ "fires": [
+  {"at": [13.9, -4.7, 1.28], "size": 0.42, "lumens": 13000, "reach": 14, "lift": 0.35, "shadow": true}
+ ],
+ "lamps": [
+  {"at": [8.4, -6.1, 1.95], "lumens": 2100, "reach": 9, "temperature": 2500, "source": 0.12, "shadow": false}, {"at": [1.2, 6.1, 1.95], "lumens": 2100, "reach": 9, "temperature": 2500, "source": 0.12, "shadow": false}, {"at": [-3.6, -6.6, 1.95], "lumens": 2100, "reach": 9, "temperature": 2500, "source": 0.12, "shadow": false},
+  {"at": [-11.6, 5.9, 1.95], "lumens": 2100, "reach": 9, "temperature": 2500, "source": 0.12, "shadow": false}
+ ],
+ "smoke": [
+  {"at": [13.9, -4.7, 2.0], "drift": [-1.0, 1.0], "tall": 4.5, "size": 0.8, "amount": 0.25, "speed": 0.05, "shade": 1.4}
+ ],
+ "mist": [
+  {"at": [20, 0, 2.0], "size": 7.5, "amount": 0.34, "drift": [-4, 2], "tall": 1.7, "speed": 0.012}, {"at": [40, -4, 3.4], "size": 24, "amount": 0.42, "drift": [2, 10], "tall": 2.6, "speed": 0.006}, {"at": [-11, -19, -5.0], "size": 15, "amount": 0.4, "drift": [8, 2], "tall": 2.6, "speed": 0.008}, {"at": [-14, -38, -5.5], "size": 26, "amount": 0.42, "drift": [12, 2], "tall": 2.4, "speed": 0.006},
+  {"at": [-19, 0, -0.8], "size": 8, "amount": 0.3, "drift": [3, 3], "tall": 1.0, "speed": 0.01}
+ ],
+ "plants": [
+  {"use": "tufts", "path": [[-17, -7.7], [-3.2, -7.7]], "width": 0.5, "every": 0.5, "s": [0.4, 0.9], "clump": 0.4}, {"use": "tufts", "path": [[-16, 6.5], [10, 6.5]], "width": 0.4, "every": 0.6, "s": [0.4, 0.9], "clump": 0.4}, {"use": "tufts", "path": [[-1.6, -6.5], [9, -6.5]], "width": 0.4, "every": 0.6, "s": [0.4, 0.9], "clump": 0.4}, {"use": "tufts", "on": 2, "area": [[-24, 10.4], [8, 10.4], [8, 22], [-24, 22]], "every": 0.8},
+  {"use": "bushes", "path": [[-20, 12.0], [7, 11.6]], "width": 2.0}, {"use": "stones", "path": [[-4.4, -5.7], [-4.2, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]}, {"use": "stones", "path": [[-2.5, -5.7], [-2.3, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]}, {"use": "stones", "path": [[-0.6, -5.7], [-0.4, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]},
+  {"use": "stones", "path": [[1.3, -5.7], [1.5, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]}, {"use": "stones", "path": [[3.2, -5.7], [3.4, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]}, {"use": "stones", "path": [[5.2, -5.7], [5.4, 5.7]], "width": 0.36, "every": 0.42, "s": [0.1, 0.2]}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [-9.0, 3.4], "r": 2.6, "every": 1.6},
+  {"use": "crumbs", "at": [4.8, 4.6], "r": 2.0, "every": 0.9}, {"m": ["TreeCedar_A", "TreeCedar_C"], "path": [[-20, 15.5], [7, 15.0]], "width": 4.5, "every": 4.4, "s": [0.7, 1.05]}, {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [84, 190], "shade": 110, "open": [[-8, 30], [-98, 46]], "clear": true}
+ ],
+ "people": [
+  {"who": "sentry", "does": "flat", "alarm": "soldier_stand", "at": [19.9, 1.5], "face": 190}, {"who": "sentry_b", "does": "flat", "alarm": "soldier_stand", "at": [21.4, -1.4], "face": 176}
+ ],
+ "markers": {
+  "start": [-10.6, 0, 0],
+  "enemies": [[12.0, 0.4, 180], [5.6, -2.6, 180], [6.2, 1.6, 180], [9.0, -4.0, 175], [8.8, 3.6, 185], [2.2, -3.4, 180], [2.6, 3.4, 180], [10.4, -2.2, 180], [-0.6, 0.2, 180]],
+  "doors": [[11.4, -5.2, 90], [13.2, 0, 180], [12.6, 5.2, -90]],
+  "reward": [-1.0, 0.2, 180],
+  "listen": [2, 0, 17]
+ },
+ "shots": {"game": [-3.0, -0.8, 0], "fight": [4.4, -1.0, 2], "wide": {"eye": [-15, -13, 9.5], "look": [7, 1.0, 0.4], "fov": 74}}
+}

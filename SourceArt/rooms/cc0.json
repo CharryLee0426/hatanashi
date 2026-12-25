@@ -1,0 +1,38 @@
+{
+ "note": "Poly Haven, CC0 1.0 (https://polyhaven.com/license). 2K JPG, DirectX normals, ORM from the ARM map.",
+ "textures": {
+  "RoomPebbles": {
+   "asset": "ganges_river_pebbles",
+   "page": "https://polyhaven.com/a/ganges_river_pebbles",
+   "author": "Amal Kumar",
+   "tile_metres": 2.16,
+   "sha256": {
+    "D": "4284c19b6a546c8536a2d5383e5dcdbbae83ab6c2c337c7a0fb25284b0bea419",
+    "N": "b1db07ae90dd27aa65ffa1919c99bf86dab0150257511bba5578e1e000378967",
+    "ORM": "0eff7b74b212195259a5b84daaa06bf57f8d4cb22ff9c568dd89bccc1b0a55dc"
+   }
+  },
+  "RoomLeafFloor": {
+   "asset": "leaves_forest_ground",
+   "page": "https://polyhaven.com/a/leaves_forest_ground",
+   "author": "Dario Barresi, Dimitrios Savva",
+   "tile_metres": 1.26,
+   "sha256": {
+    "D": "bda0ffc30570af7c067a3d6922cb1c7f31ada4fcece24b8f2cc4c5dde742e22c",
+    "N": "25f681a31235c38a94aeb74a612d0acc991272dee456c583d8047f02685388cc",
+    "ORM": "95a3652c4af181225d90f9c22f6bc1e8401073f41cf8ae42c7f929802ce64f5f"
+   }
+  },
+  "RoomGravel": {
+   "asset": "rocky_trail",
+   "page": "https://polyhaven.com/a/rocky_trail",
+   "author": "Amal Kumar",
+   "tile_metres": 2.0,
+   "sha256": {
+    "D": "5434c6377a0b74be356c6f1f0a13842a38111a3dcec9934bf74f7c6f6396c54b",
+    "N": "197847bd8b96598a5b2bc6a8d696450872ec55f464e21d3d3453d9fda0c58f79",
+    "ORM": "cb3ec682ee4fc1d95b6d0a05dadcb03a0438f73ed0d7bb55b205c2c84d29dbef"
+   }
+  }
+ }
+}

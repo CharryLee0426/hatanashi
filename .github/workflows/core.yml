@@ -1,0 +1,76 @@
+# Engine-independent checks. Unreal Engine is not available here, so a green run says nothing about the packaged game.
+name: core
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: core-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  core:
+    name: ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, windows-2025, ubuntu-24.04]
+    steps:
+      # LFS content is not needed: the licence check reads the hashes from the pointers.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Core tests
+        if: runner.os != 'Windows'
+        run: sh Tests/run.sh
+
+      - name: Core tests with sanitizers
+        if: runner.os != 'Windows'
+        run: sh Tests/run.sh --sanitize
+
+      - name: Core tests (MSVC)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $PSNativeCommandUseErrorActionPreference = $true
+          cmake -S Tests/Core -B out/tests
+          cmake --build out/tests --config RelWithDebInfo -j 4
+          ctest --test-dir out/tests -C RelWithDebInfo -j 4 --output-on-failure
+
+      - name: Tool tests
+        run: python -m unittest discover -v -s Tools/QA/tests
+
+      - name: Packaging script tests
+        run: python -m unittest discover -v -s Build/Scripts
+
+      - name: Room files
+        run: python Tools/QA/validate_rooms.py
+
+      - name: Data ids
+        run: python Tools/QA/validate_data.py
+
+      - name: Asset licences
+        run: python Tools/QA/validate_licenses.py
+
+      - name: Private paths
+        run: python Tools/QA/validate_private.py
+
+      - name: PowerShell syntax
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: |
+          $errors = $null
+          [void][System.Management.Automation.Language.Parser]::ParseFile("$PWD\Build\Scripts\package_win.ps1", [ref]$null, [ref]$errors)
+          $errors | ForEach-Object { Write-Host $_ }
+          if ($errors.Count) { exit 1 }

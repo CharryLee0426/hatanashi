@@ -1,0 +1,15 @@
+{
+  "boons": [
+    {"id": "boon_powder_count", "name": "数药", "school": "镰影", "rarity": 1, "minRank": "ashigaru", "fromChapterId": "ch2", "behaviour": "near_miss_damage",
+      "description": "敌人的箭或弹丸从你身边 1 米内掠过却没有打中你，此后 1.5 秒内，你下一次命中的伤害提高 40%；这一击同时打中几个人，个个都算。靠闪避躲开的也算。齐射贴着你扫过时，等它停下才开始计时。再次掠过只刷新时间，不叠加；打空或被格挡不会用掉。"},
+    {"id": "boon_gap_runner", "name": "走空", "school": "镰影", "rarity": 0, "minRank": "ashigaru", "fromChapterId": "ch2", "behaviour": "gap_run",
+      "description": "6 米以内没有敌人正在起手时，移动速度提高 18%。有人起手，加成立即消失，等他出了手才回来。装药不算起手。加成在身时，箭、弹丸和爆炸对你的伤害降低 30%，齐射不算。闪避的距离不变。",
+      "fourthDescription": "6 米以内没有敌人正在起手时，移动速度提高 18%。有人起手，加成立即消失，等他出了手才回来。装药不算起手。加成在身时，箭、弹丸和爆炸对你的伤害降低 30%，齐射不算。闪避的距离不变。首领在场时，这份加成全都没有。"},
+    {"id": "boon_cover_breath", "name": "靠壁", "school": "竹枪", "rarity": 0, "minRank": "ashigaru", "fromChapterId": "ch2", "behaviour": "cover_breath",
+      "description": "离竹束、石垛这类挡得住弹丸的遮挡 1.2 米以内时，气力回复速度提高 40%，受到的伤害降低 30%。距离从遮挡边缘量到你的身体中心，前后左右都算；敌人举在手里的竹束不算。"},
+    {"id": "boon_brace_powder", "name": "引火", "school": "怨火", "rarity": 1, "minRank": "ashigaru", "fromChapterId": "ch2", "behaviour": "brace_fire",
+      "description": "架枪迎击冲锋成功时，对方脚下起火，烧 3 秒：半径 1.5 米内的敌人每 0.5 秒受到 3 点伤害。火不伤你，也不会打断敌人的动作；烧死的算你击杀。火会点着旁边的火药桶，火药桶炸开照样伤你。"},
+    {"id": "boon_return_fire", "name": "还火", "school": "怨火", "rarity": 1, "minRank": "ashigaru", "fromChapterId": "ch2", "behaviour": "kicked_pot",
+      "description": "被你踢开的焙烙，爆炸半径从 2.3 米扩大到 2.9 米，对敌人的伤害提高 50%。对你自己的伤害不变，但你也要躲得更远。"}
+  ]
+}

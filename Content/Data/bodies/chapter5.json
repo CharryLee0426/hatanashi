@@ -1,0 +1,46 @@
+{
+  "bodies": [
+    {"id": "attendant", "names": ["仁助"], "style": "charger", "mesh": "SK_attendant", "wear": ["SM_KatanaSaya_A"]},
+    {"id": "attendant_b", "names": ["又四郎"], "style": "charger", "mesh": "SK_attendant_b", "insteadOf": "attendant", "inRooms": ["room_ch5_guard_floor"], "wear": ["SM_KatanaSaya_A"]},
+    {"id": "attendant_tenshu", "first": {"room_ch5_tenshu": "attendant"}, "style": "charger", "mesh": "SK_attendant_b", "insteadOf": "attendant", "inRooms": ["room_ch5_tenshu"], "wear": ["SM_KatanaSaya_A"]},
+    {"id": "attendant_c", "style": "charger", "mesh": "SK_attendant_c", "insteadOf": "attendant", "inRooms": ["room_ch5_castle_gate", "room_ch5_inner_bailey", "room_ch5_torn_pages"], "wear": ["SM_KatanaSaya_A"]},
+    {"id": "attendant_d", "style": "charger", "mesh": "SK_attendant_d", "insteadOf": "attendant", "inRooms": ["room_ch5_armoury", "room_ch5_ledger_ruin", "room_ch5_stair_hall"], "wear": ["SM_KatanaSaya_A"]},
+    {"id": "monk_of_the_keep", "style": "naginata", "mesh": "SK_keep_monk", "insteadOf": "monk", "inRooms": ["room_ch5_two_armies", "room_ch5_bridge_assault", "room_ch5_castle_gate", "room_ch5_shut_town", "room_ch5_wounded_store", "room_ch5_stone_steps", "room_ch5_drum_tower", "room_ch5_armoury", "room_ch5_ledger_ruin", "room_ch5_inner_bailey", "room_ch5_stair_hall", "room_ch5_guard_floor", "room_ch5_torn_pages", "room_ch5_tenshu"]},
+
+    {"id": "genkei_keep", "style": "genkeispear", "mesh": "SK_genkei_keep", "insteadOf": "genkei", "inRooms": ["room_ch5_tenshu"], "wear": ["SM_KatanaSaya_A", "SM_Katana_A"], "banner": "SM_GenkeiBanner_A", "bannerDown": "SM_GenkeiBannerDown_A",
+      "states": {"last_words": "genkei_yields", "speaks": "genkei_says_spear"},
+      "becomes": {"genkei_draw": "genkei_sword", "genkei_reads": "genkei_sword", "genkei_men": "genkei_sword", "genkei_calls": "genkei_sword", "genkei_banner": "genkei_sword", "genkei_order_volley": "genkei_sword", "genkei_order_charge": "genkei_sword", "genkei_order_shield": "genkei_sword", "genkei_alone": "genkei_last", "last_part": "genkei_last"}},
+    {"id": "genkei_sword", "style": "genkeisword", "mesh": "SK_genkei_keep", "wear": ["SM_KatanaSaya_A"], "banner": "SM_GenkeiBanner_A", "bannerDown": "SM_GenkeiBannerDown_A",
+      "states": {"last_words": "genkei_yields", "speaks": "genkei_says_sword"},
+      "becomes": {"genkei_alone": "genkei_last", "last_part": "genkei_last"}},
+    {"id": "genkei_last", "style": "genkeilast", "mesh": "SK_genkei_last", "wear": ["SM_KatanaSaya_A"],
+      "states": {"last_words": "genkei_yields", "speaks": "genkei_says_last"}},
+
+    {"id": "ally_matsukichi", "style": "spear", "mesh": "SK_ally_matsukichi", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_choshichi", "names": ["长七"], "style": "spear", "mesh": "SK_ally_choshichi", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_genkichi", "style": "spear", "mesh": "SK_ally_genkichi", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_sahei", "style": "spear", "mesh": "SK_ally_sahei", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_tomekichi", "style": "spear", "mesh": "SK_ally_tomekichi", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_kogo", "style": "spear", "mesh": "SK_ally_kogo", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_newcomer", "style": "spear", "mesh": "SK_ally_yahei", "clips": {"move_ally_thrust": "player_spear_thrust"}},
+
+    {"id": "ally_toothless_cord", "style": "spear", "mesh": "SK_ally_toothless", "wear": ["SM_WhiteCord_A"], "insteadOf": "ally_toothless", "inRooms": ["room_ch5_two_armies", "room_ch5_bridge_assault", "room_ch5_castle_gate", "room_ch5_shut_town", "room_ch5_wounded_store", "room_ch5_stone_steps", "room_ch5_drum_tower", "room_ch5_armoury", "room_ch5_ledger_ruin", "room_ch5_inner_bailey", "room_ch5_stair_hall", "room_ch5_guard_floor", "room_ch5_torn_pages", "room_ch5_tenshu"], "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_yahei_cord", "style": "spear", "mesh": "SK_ally_yahei", "wear": ["SM_WhiteCord_A"], "insteadOf": "ally_yahei", "inRooms": ["room_ch5_two_armies", "room_ch5_bridge_assault", "room_ch5_castle_gate", "room_ch5_shut_town", "room_ch5_wounded_store", "room_ch5_stone_steps", "room_ch5_drum_tower", "room_ch5_armoury", "room_ch5_ledger_ruin", "room_ch5_inner_bailey", "room_ch5_stair_hall", "room_ch5_guard_floor", "room_ch5_torn_pages", "room_ch5_tenshu"], "clips": {"move_ally_thrust": "player_spear_thrust"}},
+    {"id": "ally_saburota_cord", "style": "bundle", "mesh": "SK_ally_saburota", "wear": ["SM_WhiteCord_A"], "insteadOf": "ally_saburota", "inRooms": ["room_ch5_two_armies", "room_ch5_bridge_assault", "room_ch5_castle_gate", "room_ch5_shut_town", "room_ch5_wounded_store", "room_ch5_stone_steps", "room_ch5_drum_tower", "room_ch5_armoury", "room_ch5_ledger_ruin", "room_ch5_inner_bailey", "room_ch5_stair_hall", "room_ch5_guard_floor", "room_ch5_torn_pages", "room_ch5_tenshu"], "clips": {"move_ally_shield": "bundle_jab"}},
+
+    {"id": "sakube_at_home", "style": "hub", "pose": "sakube_sit", "mesh": "SK_sakube", "insteadOf": "sakube", "inRooms": ["room_ch5_home"], "carries": [{"mesh": "SM_Crutch_A", "at": [0.05, -0.44, 0.0], "turn": [22, 0, 0]}]},
+    {"id": "alin_in_the_keep", "style": "hub", "pose": "alin_read", "mesh": "SK_alin_ledger", "insteadOf": "alin", "inRooms": ["room_ch5_tenshu"]},
+    {"id": "kanta", "names": ["勘太"], "style": "hub", "pose": "stand", "mesh": "SK_red_wall", "wear": ["SM_WhiteCord_A"]},
+    {"id": "kanta_binds", "style": "hub", "pose": "earth", "mesh": "SK_red_wall", "wear": ["SM_WhiteCord_A"], "insteadOf": "kanta", "inRooms": ["room_ch5_wounded_store"]},
+    {"id": "wounded_a", "names": ["断了胳膊的兵"], "style": "hub", "pose": "hub_sling", "mesh": "SK_wounded_a"},
+    {"id": "wounded_b", "names": ["蒙着眼的兵"], "style": "hub", "pose": "slouch", "mesh": "SK_wounded_b"},
+    {"id": "wounded_c", "names": ["发烧的兵"], "style": "hub", "pose": "hub_lie", "mesh": "SK_red_sitter_b", "carries": [{"mesh": "SM_RedBlanket_A", "at": [0, 0, 0], "turn": [0, -90, 0], "size": [1.24, 1.0, 1.33]}]},
+    {"id": "moved_in_child", "names": ["搬来的孩子"], "style": "hub", "pose": "squat", "scale": 0.76, "mesh": "SK_moved_in_child"},
+    {"id": "rabbit_man", "names": ["抱兔子的人"], "style": "hub", "pose": "slouch", "mesh": "SK_sugino_villager", "carries": [{"mesh": "SM_Rabbit_A", "at": [-0.03, 0.20, 0.26], "turn": [0, 200, 0]}]}
+  ],
+  "styles": [
+    {"id": "genkeispear", "base": "spear", "strike": "genkei_thrust_1"},
+    {"id": "genkeisword", "base": "katana", "strike": "genkei_cut_1"},
+    {"id": "genkeilast", "base": "katana", "strike": "genkei_five_cut"}
+  ]
+}

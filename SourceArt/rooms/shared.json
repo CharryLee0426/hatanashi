@@ -1,0 +1,309 @@
+{
+ "surfaces": {
+  "burnt": {"texture": "GroundBurnt", "tile": 1.7, "tint": [0.45, 0.43, 0.42], "rough": 1.5, "normal": 1.0},
+  "mud": {"texture": "MudWet", "tile": 1.8, "tint": [0.80, 0.72, 0.62], "rough": 1.4, "normal": 1.0},
+  "soil": {"texture": "PaddySoil", "tile": 1.9, "tint": [0.85, 0.78, 0.68], "rough": 1.0, "normal": 1.0},
+  "earth": {"texture": "MudWet", "tile": 2.4, "tint": [1.25, 1.12, 0.95], "rough": 1.5, "normal": 0.7},
+  "grass": {"texture": "GrassWithered", "tile": 2.4, "tint": [0.29, 0.30, 0.18], "rough": 1.0, "normal": 1.0},
+  "stone": {"texture": "Stone", "tile": 3.4, "tint": [0.30, 0.30, 0.265], "rough": 1.0, "normal": 1.1},
+  "earthwall": {"texture": "PaddySoil", "tile": 2.2, "tint": [0.62, 0.52, 0.42], "rough": 1.0, "normal": 1.4},
+  "pebbles": {"texture": "RoomPebbles", "tile": 2.16, "tint": [0.72, 0.72, 0.70], "rough": 1.0, "normal": 1.0},
+  "leaves": {"texture": "RoomLeafFloor", "tile": 2.0, "tint": [0.70, 0.66, 0.55], "rough": 1.0, "normal": 1.0},
+  "gravel": {"texture": "RoomGravel", "tile": 2.4, "tint": [0.62, 0.62, 0.62], "rough": 1.0, "normal": 1.0},
+  "lime": {"texture": "LimeGravel", "tile": 2.2, "tint": [0.98, 1.16, 1.50], "rough": 1.0, "normal": 1.0},
+  "quarry": {"texture": "LimeGravel", "tile": 2.2, "tint": [0.76, 0.83, 0.96], "rough": 1.0, "normal": 1.2},
+  "limestone": {"texture": "LimeRock", "tile": 3.2, "tint": [0.50, 0.53, 0.57], "rough": 1.0, "normal": 1.2},
+  "street": {"texture": "LimeGravel", "tile": 1.55, "tint": [0.45, 0.445, 0.43], "rough": 1.0, "normal": 0.8},
+  "swept": {"texture": "LimeGravel", "tile": 1.3, "tint": [0.70, 0.735, 0.77], "rough": 1.0, "normal": 0.8},
+  "sand": {"texture": "LimeGravel", "tile": 1.15, "tint": [1.10, 1.30, 1.66], "rough": 1.0, "normal": 1.0},
+  "hillside": {"texture": "GrassWithered", "tile": 2.4, "tint": [0.235, 0.235, 0.125], "rough": 1.0, "normal": 1.0},
+  "rustgrass": {"texture": "GrassWithered", "tile": 2.4, "tint": [0.50, 0.40, 0.13], "rough": 1.0, "normal": 1.0},
+  "ridgegrass": {"texture": "GrassWithered", "tile": 2.4, "tint": [0.25, 0.245, 0.135], "rough": 1.0, "normal": 1.0}
+ },
+ "materials_note": "\"from\" takes the numbers of an art material and changes what else is listed. MI_GrassWithered is darker and greener here than on its own: in the open and in clumps the art tint looks like dry straw",
+ "materials": {
+  "MI_GrassWithered": {"from": "MI_GrassWithered", "tint": [0.40, 0.42, 0.25]},
+  "MI_RoomLeafCedarDark": {"from": "MI_LeafCedar", "tint": [0.52, 0.60, 0.50], "tone_variation": 0.4},
+  "MI_RoomBambooGreen": {"from": "MI_Bamboo", "tint": [0.42, 0.62, 0.22], "roughness_scale": 0.8, "tone_variation": 0.5, "vary": 0.25},
+  "MI_RoomLogFresh": {"from": "MI_BarkZelkova", "tint": [0.80, 0.68, 0.54], "normal_strength": 0.8, "tone_variation": 0.35, "vary": 0.12},
+  "MI_RoomAsh": {"from": "MI_MudWall", "tint": [0.62, 0.64, 0.66], "roughness_scale": 1.2, "normal_strength": 0.6},
+  "MI_RoomMudFresh": {"from": "MI_MudWall", "tint": [0.34, 0.27, 0.20], "roughness_scale": 0.72, "tone_variation": 0.35},
+  "MI_RoomPlasterWhite": {"from": "MI_PlasterAged", "tint": [1.42, 1.44, 1.42], "tone_variation": 0.25},
+  "MI_RoomVine": {"from": "MI_Rope", "tint": [0.42, 0.40, 0.24]},
+  "MI_RoomPersimmon": {"from": "MI_Stone", "tint": [2.2, 0.62, 0.10], "roughness_scale": 0.45, "normal_strength": 0.15, "tone_variation": 0.35},
+  "MI_RoomLampPaper": {"from": "MI_Linen", "tint": [1.0, 0.86, 0.62], "emission": [1.0, 0.56, 0.22, 26.0]},
+  "MI_RoomStillWater": {"from": "MI_LacquerBlack", "tint": [0.3, 0.3, 0.3], "roughness_scale": 0.12, "normal_strength": 0.1},
+  "MI_BarkCedar": {"textures": {"D": "T_RoomBarkCedar_D", "N": "T_RoomBarkCedar_N", "ORM": "T_RoomBarkCedar_ORM"}, "tint": [0.24, 0.20, 0.17], "normal_strength": 1.3, "tone_variation": 0.25, "vary": 0.2},
+  "MI_RoomBambooLeaf": {"textures": {"D": "T_RoomBambooLeaf_D", "N": "T_RoomBambooLeaf_N"}, "tint": [1.0, 1.0, 0.92], "alpha": true, "two_sided": true, "translucent": 0.75, "tone_variation": 0.45, "vary": 0.3, "normal_strength": 0.7},
+  "MI_RoomBushLeaf": {"textures": {"D": "T_RoomBushLeaf_D", "N": "T_RoomBushLeaf_N"}, "tint": [0.9, 0.9, 0.85], "alpha": true, "two_sided": true, "translucent": 0.45, "tone_variation": 0.5, "vary": 0.35, "normal_strength": 0.7}
+ },
+ "wind_note": "centimetres of sway at the top, height of the plant in centimetres, share of the normal that points up, light that shines through. A banner has two more: centimetres of flapping at its free edge, and how wide the cloth is from the pole at x = 0 to that edge; a negative number says how long it hangs down from the height",
+ "wind": {
+  "SM_RiceClump_A": [5.0, 60, 0.6, 0.85], "SM_GrassSusuki_A": [10.0, 130, 0.5, 0.8], "SM_GrassTuft_A": [2.2, 20, 0.7, 0.6], "SM_RiceStubble_A": [0.0, 20, 0.6, 0.6],
+  "SM_RoomBambooMid_A": [42.0, 1100, 0.35, 0.9], "SM_RoomBamboo_A": [42.0, 1100, 0.35, 0.9], "SM_RoomBambooMid_B": [36.0, 900, 0.35, 0.9], "SM_RoomBamboo_B": [36.0, 900, 0.35, 0.9], "SM_RoomBambooMid_C": [30.0, 1300, 0.35, 0.9], "SM_RoomBamboo_C": [30.0, 1300, 0.35, 0.9],
+  "SM_RoomSasa_A": [3.0, 50, 0.6, 0.7], "SM_RoomBush_A": [3.5, 110, 0.45, 0.5], "SM_RoomFern_A": [3.0, 45, 0.6, 0.7], "SM_RoomKudzuKnot_A": [0.0, 60, 0.3, 0.6],
+  "SM_RoomTownNoren_A": [5.0, -95, 0.0, 0.35],
+  "SM_RoomTownNoren_B": [8.0, -160, 0.0, 0.45],
+  "SM_RoomTownNoren_C": [2.5, -42, 0.0, 0.35],
+  "SM_RoomTownDyeCloth_A": [16.0, -280, 0.0, 0.35],
+  "SM_RoomTownDyeCloth_B": [18.0, -266, 0.0, 0.45],
+  "SM_RoomTownDyeCloth_C": [14.0, -268, 0.0, 0.4],
+  "SM_RoomTownLantern_A": [1.5, -48, 0.0, 0.0],
+   "SM_RoomRedBanner_A": [14, 420, 0.0, 0.22, 16, -340], "SM_RoomRedBanner_B": [14, 420, 0.0, 0.22, 16, -340], "SM_RoomRedBanner_C": [14, 420, 0.0, 0.0, 16, -340], "SM_RoomRedNobori_A": [7, 240, 0.0, 0.22, 14, 50],
+   "SM_RoomRedNobori_B": [7, 240, 0.0, 0.22, 14, 50], "SM_RoomRedNobori_C": [7, 240, 0.0, 0.22, 14, 50], "SM_RoomRedNobori_D": [7, 240, 0.0, 0.22, 14, 50], "SM_RoomRedNobori_E": [7, 240, 0.0, 0.22, 14, 50],
+   "SM_RoomRedNobori_F": [7, 240, 0.0, 0.22, 14, 50], "SM_RoomRedRidge_A": [9, 290, 0.0, 0.22], "SM_RoomRedRidge_B": [9, 290, 0.0, 0.22], "SM_RoomRedCurtain_A": [4, -170, 0.0, 0.22],
+   "SM_RoomRedCurtain_B": [4, -170, 0.0, 0.22], "SM_RoomRedCurtain_C": [3, -170, 0.0, 0.22]
+ },
+ "lumen_note": "without: meshes that get no cards in Lumen's surface cache. Every stem of bamboo took about ten, and the grove alone filled the whole atlas; its light looks the same without them",
+ "lumen": {"without": ["SM_RoomBamboo_A", "SM_RoomBamboo_B", "SM_RoomBamboo_C", "SM_RoomBambooMid_A", "SM_RoomBambooMid_B", "SM_RoomBambooMid_C"]},
+ "march_note": "the stride that SourceArt/rooms/scripts/room_kit_march.py makes: metres a second, and seconds from one step of the left foot to the next",
+ "march": {"speed": 1.2, "stride": 1.0667},
+ "camera_note": "slender: shells and trees whose posts and trunks must not push the camera forward, on top of all covers, everything thin and everything made of thin posts. fades: further things that turn into a sieve between the camera and a fighter, like the covers, solid or not and however low; of the slender ones those that are taller than 0.9 m do so too. reach: metres around the walk area within which those of them that are not solid do so, because the camera hangs that far behind him",
+ "camera": {
+  "slender": ["SM_RoomTempleBurnt_A", "SM_RoomTempleOld_A", "SM_TempleGate_A", "SM_TreeCedar_A", "SM_TreeCedar_B", "SM_TreeCedar_C", "SM_RoomStakeTree_A",
+   "SM_RoomTownRoof_A", "SM_RoomTownRoof_B", "SM_RoomTownRoof_C", "SM_RoomTownKido_A", "SM_RoomTownTower_A", "SM_RoomTownMudGate_A",
+   "SM_RoomTownWell_A", "SM_RoomTownStall_A", "SM_RoomTownDyePoles_A", "SM_RoomTownLantern_B", "SM_RoomTownFireBasket_A", "SM_RoomTownBridge_A",
+   "SM_RoomTownBridge_B", "SM_RoomTownGateLeaf_A",
+   "SM_RoomRedBannerPole_A", "SM_RoomRedNobori_A", "SM_RoomRedNobori_B", "SM_RoomRedNobori_C", "SM_RoomRedNobori_D",
+   "SM_RoomRedNobori_E", "SM_RoomRedNobori_F", "SM_RoomRedFence_A", "SM_RoomRedFence_B", "SM_RoomRedFence_C",
+   "SM_RoomRedFence_D", "SM_RoomRedTetherRail_A", "SM_RoomRedCurtainPole_A"],
+  "fades": ["SM_RoomShield_A", "SM_RoomFortGate_A", "SM_RoomTower_A", "SM_RoomLeanTo_A", "SM_RoomPalisade_A", "SM_RoomPalisade_B", "SM_RoomDrum_A", "SM_RoomSpearRack_A", "SM_RoomShrine_A", "SM_RoomCurtain_A", "SM_RoomCart_A", "SM_RoomLogPile_A", "SM_TreeZelkova_A", "SM_RoomRoadTree_A", "SM_BannerPole_A",
+   "SM_RoomLimeKiln_A", "SM_RoomLimeKiln_B", "SM_RoomLimeMouth_A", "SM_RoomLimeShed_A", "SM_RoomLimeGunRack_A", "SM_RoomLimeMatchRack_A", "SM_RoomLimeFirewood_A", "SM_RoomLimeTub_A", "SM_RoomLimeTarget_A", "SM_RoomLimeTarget_B", "SM_RoomLimeCart_A",
+   "SM_RoomQuarryFace_A", "SM_RoomQuarryFace_B", "SM_RoomQuarryFace_C", "SM_RoomQuarryHoist_A", "SM_RoomWorksSandalRack_A", "SM_RoomWorksCauldron_A", "SM_RoomWorksSoil_A", "SM_RoomBamboo_A", "SM_RoomBamboo_B", "SM_RoomBamboo_C",
+   "SM_RoomTownHouse_A", "SM_RoomTownHouse_B", "SM_RoomTownHouse_C", "SM_RoomTownStore_A", "SM_RoomTownStore_B", "SM_RoomTownWall_A",
+   "SM_RoomTownWall_B", "SM_RoomTownWall_C", "SM_RoomTownWall_D", "SM_RoomTownWall_E", "SM_RoomTownWall_F", "SM_RoomTownMudWall_A",
+   "SM_RoomTownMudWall_B", "SM_RoomTownMudWall_C", "SM_RoomTownMudWall_D", "SM_RoomTownMudWall_E", "SM_RoomTownFence_A", "SM_RoomTownCart_A",
+   "SM_RoomTownBales_B", "SM_RoomTownTub_A", "SM_RoomTownGateLeaf_B", "SM_RoomTownGateLeaf_C", "SM_RoomTownShutter_A", "SM_RoomTownNoren_A",
+   "SM_RoomTownNoren_B", "SM_RoomTownNoren_C", "SM_RoomTownDyeCloth_A", "SM_RoomTownDyeCloth_B", "SM_RoomTownDyeCloth_C", "SM_RoomTownLantern_A",
+   "SM_RoomTownGoods_C",
+   "SM_RoomCastleKudzu_A",
+   "SM_RoomCastleLanterns_A",
+   "SM_RoomCastleRiceHall_A",
+   "SM_RoomKeepWall_A", "SM_RoomKeepWall_B", "SM_RoomKeepHeader_A", "SM_RoomKeepHeader_B", "SM_RoomKeepHeader_C", "SM_RoomKeepHeader_D",
+   "SM_RoomKeepOpening_A", "SM_RoomKeepWindow_A", "SM_RoomKeepWindow_B", "SM_RoomKeepFusuma_A", "SM_RoomKeepFusuma_B", "SM_RoomKeepScreen_A", "SM_RoomKeepGreatPost_C", "SM_RoomKeepShoji_A",
+   "SM_RoomKeepShoji_B", "SM_RoomKeepPost_A", "SM_RoomKeepGreatPost_A", "SM_RoomKeepGreatPost_B", "SM_RoomKeepBeam_A", "SM_RoomKeepBeam_B",
+   "SM_RoomKeepCeiling_A", "SM_RoomKeepShelf_A", "SM_RoomKeepShelf_B", "SM_RoomKeepBooks_B", "SM_RoomKeepWeaponRack_A", "SM_RoomKeepBell_A",
+   "SM_RoomKeepStoneWall_A", "SM_RoomKeepStoneWall_B", "SM_RoomKeepStoneCorner_A", "SM_RoomKeepStoneEnd_A", "SM_RoomKeepStoneEnd_B", "SM_RoomKeepLantern_A",
+   "SM_RoomKeepVeranda_A", "SM_RoomKeepEaves_A", "SM_RoomKeepStair_A", "SM_RoomKeepStair_B", "SM_RoomKeepStage_A", "SM_RoomKeepEdge_A",
+   "SM_RoomKeepRail_A", "SM_RoomKeepRailPost_A", "SM_RoomKeepScroll_A", "SM_RoomKeepScroll_B",
+   "SM_RoomStakeYarai_A", "SM_RoomStakeBoard_A", "SM_RoomStakeWindow_A", "SM_RoomStakeWindow_B", "SM_RoomStakePost_A",
+   "SM_RoomRedBanner_A", "SM_RoomRedBanner_B", "SM_RoomRedBanner_C", "SM_RoomRedCurtain_A", "SM_RoomRedCurtain_B",
+   "SM_RoomRedCurtain_C", "SM_RoomRedCurtainPoles_A", "SM_RoomRedDrum_A", "SM_RoomRedCart_A", "SM_RoomRedCart_B"],
+  "reach": 3.5
+ },
+ "light": {
+  "dawn": {
+   "sky": {"hdri": "OvercastDay", "nits": 270, "horizon": [1.36, 1.10, 0.92], "zenith": [0.74, 0.86, 1.08], "glow": [260, 168, 105], "cap": 980, "turn": 0.0, "cover": 0.9},
+   "sun": {"pitch": -10, "yaw": -128, "lux": 5200, "temperature": 4300, "angle": 1.2, "shafts": 0.6},
+   "sky_scale": 1.6,
+   "fog": {"density": 0.010, "falloff": 0.10, "luminance": [172, 160, 152], "glow": [48, 33, 23], "max": 0.92, "start": 0, "volumetric": 0},
+   "ev": 9.5, "bloom": 0.35, "saturation": 0.95, "contrast": 1.04, "warmth": 6300
+  },
+  "overcast": {
+   "sky": {"hdri": "OvercastDay", "nits": 1900, "horizon": [0.86, 0.92, 1.0], "zenith": [0.95, 0.98, 1.05], "glow": [0, 0, 0], "cap": 12000, "turn": 0.2, "cover": 1.0},
+   "sun": {"pitch": -48, "yaw": -110, "lux": 2600, "temperature": 6300, "angle": 9.0, "shafts": 0.0},
+   "fog": {"density": 0.020, "falloff": 0.06, "luminance": [900, 985, 1080], "glow": [0, 0, 0], "max": 0.95, "start": 0, "volumetric": 0},
+   "ev": 9.9, "bloom": 0.3, "saturation": 0.95, "contrast": 1.05, "warmth": 6500
+  },
+  "dusk": {
+   "sky": {"hdri": "OvercastDay", "nits": 400, "horizon": [1.75, 1.02, 0.74], "zenith": [0.70, 0.74, 0.90], "glow": [560, 270, 130], "cap": 1500, "turn": 0.55, "cover": 0.9},
+   "sun": {"pitch": -8, "yaw": 122, "lux": 5400, "temperature": 3000, "angle": 1.0, "shafts": 0.6},
+   "fog": {"density": 0.0065, "falloff": 0.09, "luminance": [150, 124, 124], "glow": [70, 30, 15], "max": 0.86, "start": 0, "volumetric": 0},
+   "sky_scale": 1.42, "ev": 9.0, "bloom": 0.4, "saturation": 0.95, "contrast": 1.04, "warmth": 5900
+  },
+  "night": {
+   "sky": {"hdri": "MoonNight", "nits": 3.6, "horizon": [0.80, 0.92, 1.15], "zenith": [0.70, 0.85, 1.15], "glow": [0, 0, 0], "cap": 60, "turn": 0.0, "cover": 1.0},
+   "sun": {"pitch": -38, "yaw": 145, "lux": 7.0, "temperature": 6800, "angle": 0.6, "shafts": 0.0},
+   "sky_scale": 1.6,
+   "fog": {"density": 0.014, "falloff": 0.10, "luminance": [0.62, 0.72, 0.90], "glow": [0, 0, 0], "max": 0.92, "start": 0, "volumetric": 0},
+   "flame": 24, "flame_tint": [1.0, 0.62, 0.26], "ev": 3.0, "bloom": 0.5, "saturation": 0.92, "contrast": 1.03, "warmth": 4300
+  },
+  "mist": {
+   "sky": {"hdri": "OvercastDay", "nits": 1500, "horizon": [0.88, 0.94, 1.0], "zenith": [0.92, 0.98, 1.06], "glow": [900, 760, 600], "cap": 9000, "turn": 0.35, "cover": 1.0},
+   "sun": {"pitch": -24, "yaw": -150, "lux": 2400, "temperature": 5200, "angle": 6.0, "shafts": 0.0},
+   "fog": {"density": 0.065, "falloff": 0.12, "luminance": [900, 960, 1010], "glow": [900, 720, 520], "max": 0.97, "start": 0, "volumetric": 0},
+   "ev": 10.3, "bloom": 0.4, "saturation": 0.88, "contrast": 1.02, "warmth": 6500
+  },
+  "cellar": {
+   "sky": null, "sun": null,
+   "fog": {"density": 0.02, "falloff": 0.01, "luminance": [0.010, 0.009, 0.008], "glow": [0, 0, 0], "max": 0.6, "start": 0, "volumetric": 0},
+   "ev": 0.5, "bloom": 0.45, "saturation": 0.95, "contrast": 1.0, "warmth": 4600
+  }
+ },
+ "plants": {
+  "tufts": {"m": "GrassTuft", "every": 0.45, "s": [0.7, 1.5], "clump": 0.4, "beyond": [6, 0.55]},
+  "susuki": {"m": "GrassSusuki", "every": 1.3, "s": [0.7, 1.15], "clump": 0.55},
+  "sasa": {"m": "Sasa", "every": 0.75, "s": [0.7, 1.35], "clump": 0.45},
+  "ferns": {"m": "Fern", "every": 0.62, "s": [0.4, 0.85], "clump": 0.5},
+  "bushes": {"m": "Bush", "every": 1.7, "s": [0.6, 1.25], "clump": 0.45, "outside": true},
+  "litter": {"m": "LeafLitter", "every": 1.5, "s": [0.7, 1.3], "clump": 0.3},
+  "crumbs": {"m": "LimeCrumbs", "every": 1.5, "s": [0.6, 1.25], "clump": 0.45},
+  "straw": {"m": "StrawLitter", "every": 2.4, "s": [0.7, 1.2]},
+  "stones": {"m": ["RockRiver_A", "RockRiver_B", "RockRiver_C"], "every": 3.0, "s": [0.3, 1.0], "clump": 0.6, "dz": -0.12, "lean": 14, "outside": true, "steep": 3.0},
+  "scrub": {"m": ["Bush", "Sasa", "Bush", "Fern"], "ring": [17, 62], "every": 2.1, "s": [0.8, 1.7], "clump": 0.4, "outside": true},
+  "cedars": {"m": ["TreeCedar_A", "TreeCedar_B", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_B"], "ring": [27, 185], "every": 5.5, "s": [0.75, 1.15], "clump": 0.62, "outside": true, "far": [[62, "TreeCedar", "CedarMid"], [115, "CedarMid", "CedarFar"]], "shade": 130, "sparse": [115, 0.3]},
+  "bamboo": {"m": ["Bamboo_A", "Bamboo_B", "Bamboo_C"], "every": 1.05, "s": [0.8, 1.2], "clump": 0.3, "outside": true, "far": [[21, "Bamboo_", "BambooMid_"]]}
+ },
+ "sets_note": "a set is a piece of a room file in a frame of its own, X away from the room and Y to the right; see room_plan.py. Every room that shows the fort shows the same one. fort: the fort of the mask, chapter 1. castle: the whitewashed castle of the lime works, chapter 2 up to depth 6",
+ "sets": {
+  "fort": {
+   "note": "Three steps cut into a spur, half built: a gate with a storey on top and plastered walls below, a log fence and barracks above, on the summit the bare posts of the hall, and a line of posts that climbs up to it. From below a road climbs along the slope to the gate; a fence, fires and carts at its outer edge show where it runs. The front of the lowest step is at x = -13.",
+   "fine": {"area": [[-60, -80], [100, 80]], "cell": 1.7},
+   "height": [
+    {"path": [[96, 6], [150, 26], [230, 10]], "width": 40, "soft": 62, "to": [22, 46]},
+    {"at": [44, 0], "r": 42, "soft": 52, "to": 6.5},
+    {"area": [[-8, -52], [-3, -36], [-11, -22], [-13.5, -6], [-13.5, 11], [-7, 26], [-1, 40], [8, 54], [60, 62], [100, 40], [100, -44], [50, -62]], "soft": 7.5, "to": 11},
+    {"path": [[-17, -56], [-12, -38], [-21, -23], [-23, -8]], "width": 2.2, "soft": 4.0, "by": -3.2}, {"path": [[-23, 15], [-16, 29], [-9, 44]], "width": 2.2, "soft": 4.0, "by": -3.2},
+    {"path": [[-92, -30], [-60, -27], [-38, -14], [-26, 0], [-12, 3]], "width": 3.6, "soft": 5.0, "to": [-0.6, 11]},
+    {"area": [[14, -40], [10, -24], [17, -10], [16, 8], [11, 22], [20, 40], [56, 46], [84, 30], [84, -34], [50, -46]], "soft": 5.5, "to": 19.5},
+    {"path": [[0, 38], [18, 32]], "width": 3.0, "soft": 3.0, "to": [11, 19.5]},
+    {"area": [[36, -14], [33, 2], [36, 18], [46, 28], [70, 28], [78, 8], [68, -14], [50, -20]], "soft": 6.5, "to": 30}
+   ],
+   "clear": [{"area": [[-34, -58], [-30, -32], [-44, -14], [-44, 14], [-27, 34], [-14, 60], [60, 72], [102, 42], [102, -46], [50, -72]], "soft": 12, "ragged": 7}, {"path": [[-92, -30], [-60, -27], [-38, -14]], "width": 4.5, "soft": 2.5, "ragged": 1.5}],
+   "paint": [
+    {"area": [[-50, -76], [-54, 0], [-40, 76], [106, 84], [106, -84]], "soft": 6, "layer": ["earth", "gravel"]}, {"path": [[-92, -30], [-60, -27], [-38, -14]], "width": 8, "soft": 2, "layer": ["earth", "gravel"]},
+    {"path": [[-24, -58], [-18, -36], [-28, -18], [-34, 4], [-24, 30], [-10, 58]], "width": 9, "soft": 6, "ragged": 9, "layer": "grass", "amount": 0.75, "seed": 5}, {"path": [[8, -42], [4, -24], [10, -8], [9, 10], [4, 24]], "width": 3, "soft": 4, "ragged": 7, "layer": "grass", "amount": 0.6, "seed": 8},
+    {"path": [[29, -16], [26, 2], [29, 20]], "width": 4, "soft": 4, "ragged": 7, "layer": "grass", "amount": 0.55, "seed": 9}, {"path": [[-60, -27], [-38, -14], [-26, 0], [-12, 3]], "width": 1.6, "soft": 1.6, "ragged": 1.0, "layer": "wet", "amount": 0.7}
+   ],
+   "things": [
+    {"m": "GateTower", "at": [-12.0, 3.0], "face": 180, "s": 1.2}, {"m": "Turret_A", "at": [0.6, -35.0], "face": 198, "s": 1.15}, {"m": "Turret_B", "at": [-3.4, 27.0], "face": 160, "s": 1.15},
+    {"m": "Barrack", "at": [1.5, -13.0], "face": 186}, {"m": "Barrack", "at": [2.5, 17.0], "face": 170}, {"m": "Barrack", "at": [27.0, -19.0], "face": 176, "s": 1.1}, {"m": "Barrack", "at": [25.0, 15.0], "face": 192},
+    {"m": "RoomTower_A", "at": [17.5, -33.0], "face": 10, "s": 1.25}, {"m": "RoomTower_A", "at": [9.5, 46.5], "face": -30, "s": 1.15},
+    {"m": "GreatFrame", "at": [50.0, 5.0], "face": 180, "s": 1.3}, {"m": "RoomScaffold_A", "at": [38.2, -9.5], "face": 172, "s": 1.15}, {"m": "RoomScaffold_A", "at": [19.6, 30.0], "face": 150},
+    {"m": "RoomLogPile_A", "at": [37.0, 17.0], "yaw": 80, "s": 1.3}, {"m": "RoomLogPile_A", "at": [-24.0, -9.0], "yaw": 60, "s": 1.3}, {"m": "RoomLogPile_A", "at": [-30.0, 14.0], "yaw": 110, "s": 1.2},
+    {"m": "Post_B", "at": [1.0, 36.5], "yaw": 10, "s": 1.05}, {"m": "Post_B", "at": [4.6, 35.2], "yaw": 70, "s": 1.1}, {"m": "Post_B", "at": [8.2, 33.8], "yaw": 130, "s": 1.0}, {"m": "Post_B", "at": [11.8, 32.4], "yaw": 200, "s": 1.1}, {"m": "Post_B", "at": [15.4, 31.0], "yaw": 250, "s": 1.05},
+    {"m": "Post_B", "at": [22.6, 27.6], "yaw": 20, "s": 1.05}, {"m": "Post_B", "at": [26.0, 25.6], "yaw": 80, "s": 1.1}, {"m": "Post_B", "at": [29.4, 23.6], "yaw": 160, "s": 1.0}, {"m": "Post_B", "at": [32.8, 21.6], "yaw": 220, "s": 1.1}, {"m": "Post_B", "at": [36.2, 20.0], "yaw": 300, "s": 1.05},
+    {"m": "BannerPole", "at": [-15.4, -6.6], "yaw": 90, "s": 2.2}, {"m": "BannerPole", "at": [-15.4, 10.6], "yaw": 90, "s": 2.2}, {"m": "BannerPole", "at": [17.0, -3.0], "yaw": 84, "s": 2.0}, {"m": "BannerPole", "at": [35.6, 9.5], "yaw": 96, "s": 2.3},
+    {"m": "RoomCageCart_A", "at": [-33.6, -8.2], "yaw": 49}, {"m": "RoomCart_A", "at": [-49.6, -21.0], "yaw": 31}, {"m": "FireBasket", "at": [-60.4, -24.4], "s": 1.5}, {"m": "FireBasket", "at": [-39.6, -11.6], "yaw": 70, "s": 1.5}, {"m": "FireBasket", "at": [-27.6, 2.4], "yaw": 20, "s": 1.5},
+    {"m": "FireBasket", "at": [-17.0, -2.6], "s": 1.7}, {"m": "FireBasket", "at": [-17.0, 8.4], "yaw": 40, "s": 1.7}, {"m": "FireBasket", "at": [36.0, -2.0], "s": 1.7},
+    {"m": "CedarMid_A", "at": [-52, -47], "yaw": 40, "s": 1.05}, {"m": "CedarMid_B", "at": [-57, -52], "yaw": 140, "s": 0.85}, {"m": "CedarMid_B", "at": [-44, 40], "yaw": 250, "s": 1.0}, {"m": "CedarMid_C", "at": [-60, 47], "yaw": 10, "s": 1.1}, {"m": "CedarMid_A", "at": [66, -10], "yaw": 80, "s": 0.95}
+   ],
+   "rows": [
+    {"m": "EarthWall", "pts": [[-12.4, -3.4], [-12.2, -7.0], [-9.6, -21.5], [-3.6, -31.0]], "step": 4.0, "s": 1.25, "post": false}, {"m": "EarthWall", "pts": [[-12.4, 9.2], [-10.4, 17.4]], "step": 4.0, "s": 1.25, "post": false}, {"m": "EarthWall_B", "pts": [[-10.2, 17.6], [-8.4, 22.4]], "step": 4.0, "s": 1.25, "post": false},
+    {"m": "EarthWall_B", "pts": [[4.6, 41.0], [1.6, 36.8]], "step": 4.0, "s": 1.2, "post": false}, {"m": "RoomPalisade_A", "pts": [[2.8, -40.0], [-3.0, -51.0], [14.0, -58.0]], "step": 2.0, "s": 1.25, "vary": 0.06, "post": false}, {"m": "RoomPalisade_A", "pts": [[13.0, 52.0], [34.0, 56.0]], "step": 2.0, "s": 1.25, "vary": 0.06, "post": false},
+    {"m": "RoomPalisade_A", "pts": [[22.0, -41.0], [15.6, -38.6], [12.0, -24.0], [18.8, -10.2], [18.4, -5.0]], "step": 2.0, "s": 1.25, "vary": 0.06, "post": false}, {"m": "RoomPalisade_A", "pts": [[17.8, 2.0], [17.4, 8.0], [13.0, 21.0]], "step": 2.0, "s": 1.25, "vary": 0.06, "post": false},
+    {"m": "EarthWall", "pts": [[34.8, 1.5], [37.2, -13.0], [51.0, -18.6]], "step": 4.0, "s": 1.15, "post": false},
+    {"m": "FenceBamboo_A", "pts": [[-59.4, -24.6], [-40.6, -13.4]], "step": 2.0, "vary": 0.05, "post": false}, {"m": "FenceBamboo_A", "pts": [[-38.8, -11.8], [-28.4, 0.8], [-20.0, 3.4]], "step": 2.0, "vary": 0.05, "post": false}
+   ],
+   "plants": [
+    {"m": "Stump", "area": [[-50, -40], [-28, -62], [-12, -58], [-16, -26], [-26, 2], [-15, 40], [4, 60], [-18, 64], [-38, 32], [-54, 2]], "every": 4.4, "s": [0.8, 1.6], "steep": 9, "seed": 2}, {"m": "Stump", "area": [[4, -44], [2, -22], [10, -8], [8, 10], [3, 26], [12, 26], [18, 10], [18, -10], [12, -24], [14, -42]], "every": 3.6, "s": [0.7, 1.3], "steep": 9, "seed": 3},
+    {"m": ["Bush", "Bush", "GrassSusuki"], "area": [[-56, -44], [-28, -66], [-10, -58], [-14, -26], [-24, 2], [-13, 40], [6, 60], [-18, 70], [-42, 34], [-60, 2]], "every": 3.0, "s": [0.9, 1.9], "clump": 0.6, "steep": 9, "seed": 4}, {"m": "Bush", "area": [[24, -18], [22, 4], [26, 22], [33, 20], [32, 2], [34, -16]], "every": 2.8, "s": [0.7, 1.4], "clump": 0.55, "steep": 9, "seed": 6},
+    {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[-74, -104], [70, -104], [96, -52], [48, -78], [0, -72], [-40, -68], [-70, -62]], "every": 5.4, "s": [0.7, 1.15], "clump": 0.35, "steep": 3, "seed": 7}, {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[-66, 66], [-24, 68], [14, 70], [62, 80], [104, 50], [96, 104], [-60, 110]], "every": 5.4, "s": [0.7, 1.15], "clump": 0.35, "steep": 3, "seed": 8},
+    {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[104, -60], [240, -70], [240, 90], [104, 52]], "every": 6.2, "s": [0.7, 1.15], "clump": 0.25, "steep": 3, "seed": 9}
+   ],
+   "fires": [
+    {"at": [-60.4, -24.4, 1.7], "size": 1.1, "lumens": 0}, {"at": [-39.6, -11.6, 1.7], "size": 1.1, "lumens": 0}, {"at": [-27.6, 2.4, 1.7], "size": 1.1, "lumens": 0},
+    {"at": [-17.0, -2.6, 1.9], "size": 1.25, "lumens": 42000, "reach": 15, "shadow": false}, {"at": [-17.0, 8.4, 1.9], "size": 1.25, "lumens": 42000, "reach": 15, "shadow": false}, {"at": [36.0, -2.0, 1.9], "size": 1.2, "lumens": 0},
+    {"at": [21.0, 24.0, 0.1], "size": 2.6, "lumens": 90000, "reach": 22, "shadow": false}, {"at": [4.0, 25.0, 0.1], "size": 2.0, "lumens": 60000, "reach": 18, "shadow": false}
+   ],
+   "smoke": [
+    {"at": [21, 24, 2.0], "drift": [5, -16], "tall": 38, "size": 3.2, "amount": 0.42, "speed": 0.018, "shade": 0.24, "fire": 0.5}, {"at": [2, -14, 5.0], "drift": [3, -12], "tall": 26, "size": 2.0, "amount": 0.30, "speed": 0.022, "shade": 0.5}, {"at": [27, -19, 5.0], "drift": [4, -13], "tall": 24, "size": 2.0, "amount": 0.26, "speed": 0.021, "shade": 0.5}
+   ],
+   "mist": [
+    {"at": [-40, -34, 2.5], "drift": [5, 60], "tall": 3, "size": 20, "amount": 0.11, "speed": 0.008}, {"at": [7, -30, 3.5], "drift": [2, 52], "tall": 3, "size": 13, "amount": 0.10, "speed": 0.009}, {"at": [29, -26, 4.0], "drift": [2, 46], "tall": 3, "size": 14, "amount": 0.12, "speed": 0.008}, {"at": [96, -30, 6.0], "drift": [4, 70], "tall": 5, "size": 30, "amount": 0.13, "speed": 0.006}
+   ]
+  },
+  "castle": {
+   "note": "A spur of white stone cut into three steps, and on their edges whitewashed walls that turn with the rock: below the gate and a turret at each end, on the second step two more, on the summit the tower of four storeys. Finished, dark timber, no scaffold: it must not be taken for the fort of chapter 1. The road climbs to the gate from the right, and the smoke of the lime kilns stands at its foot on the right. The front of the lowest step is at x = -13.",
+   "mats": {"MI_RoomMudFresh": "MI_RoomPlasterWhite", "MI_RoomLogFresh": "MI_WoodDark", "MI_WoodPale": "MI_WoodGrey", "MI_Stone": "MI_LimeRock"},
+   "fine": {"area": [[-60, -84], [100, 84]], "cell": 1.7},
+   "height": [
+    {"path": [[96, -4], [150, -28], [236, -16]], "width": 44, "soft": 62, "to": [24, 50]},
+    {"at": [44, 0], "r": 46, "soft": 50, "to": 7},
+    {"area": [[-4, -60], [-10, -43], [-3, -27], [-13, -16], [-13.5, 12], [-4, 21], [-9, 38], [3, 58], [60, 68], [100, 46], [100, -50], [50, -68]], "soft": 5.0, "to": 12.5},
+    {"path": [[-92, 40], [-60, 34], [-36, 22], [-24, 8], [-12, -1]], "width": 3.8, "soft": 5.0, "to": [-0.6, 12.5]},
+    {"area": [[13, -46], [8, -27], [18, -13], [17, 9], [9, 23], [17, 46], [58, 52], [86, 34], [86, -40], [50, -52]], "soft": 4.0, "to": 21.5},
+    {"area": [[35, -17], [31, -4], [34, 17], [46, 28], [72, 28], [80, 8], [70, -17], [50, -23]], "soft": 4.5, "to": 31.0}
+   ],
+   "clear": [{"area": [[-30, -64], [-34, -34], [-42, -12], [-42, 16], [-30, 40], [-12, 66], [60, 78], [102, 48], [102, -52], [50, -78]], "soft": 12, "ragged": 7}, {"path": [[-92, 40], [-60, 34], [-36, 22]], "width": 4.5, "soft": 2.5, "ragged": 1.5}],
+   "paint": [
+    {"area": [[-46, -80], [-52, 0], [-40, 80], [106, 88], [106, -88]], "soft": 6, "ragged": 5, "layer": ["grass"]}, {"path": [[-92, 40], [-60, 34], [-36, 22], [-24, 8]], "width": 7, "soft": 2, "layer": ["lime", "earth", "gravel"]},
+    {"path": [[-9, -60], [-15, -43], [-8, -27], [-18, -16], [-18, 12], [-9, 21], [-14, 38], [-2, 58]], "width": 9, "soft": 4, "ragged": 5, "layer": ["limestone", "stone", "lime"], "seed": 5}, {"path": [[9, -46], [4, -27], [14, -13], [13, 9], [5, 23], [13, 46]], "width": 6, "soft": 3, "ragged": 4, "layer": ["limestone", "stone", "lime"], "seed": 8},
+    {"path": [[31, -17], [27, -4], [30, 17]], "width": 6, "soft": 3, "ragged": 4, "layer": ["limestone", "stone", "lime"], "seed": 9}
+   ],
+   "things": [
+    {"m": "GateTower", "at": [-11.6, -1.0], "face": 180, "s": 1.2}, {"m": "Turret_A", "at": [-1.6, -40.0], "face": 196, "s": 1.35}, {"m": "Turret_A", "at": [-1.0, 36.0], "face": 166, "s": 1.25},
+    {"m": "Turret_A", "at": [15.0, -25.0], "face": 188, "s": 1.3}, {"m": "Turret_A", "at": [16.4, 22.0], "face": 172, "s": [1.5, 1.4, 1.2]}, {"m": "Barrack", "at": [27.0, -6.0], "face": 180, "s": 1.2}, {"m": "Barrack", "at": [25.0, 11.0], "face": 184, "s": 1.1},
+    {"m": "Barrack", "at": [2.5, -14.0], "face": 184, "s": 1.1}, {"m": "Barrack", "at": [3.5, 14.0], "face": 176, "s": 1.1}, {"m": "Turret_A", "at": [47.0, 2.0], "face": 180, "s": [2.5, 2.4, 1.55]}, {"m": "Turret_A", "at": [47.4, 2.0, 10.4], "face": 180, "s": [1.75, 1.7, 1.5]},
+    {"m": "Turret_A", "at": [41.0, 21.0], "face": 170, "s": 1.25}, {"m": "BannerPole", "at": [-10.2, -11.0], "yaw": 90, "s": 2.0}, {"m": "BannerPole", "at": [-10.2, 9.0], "yaw": 90, "s": 2.0},
+    {"m": "CedarMid_B", "at": [22, 38], "yaw": 40, "s": 0.8}, {"m": "CedarMid_C", "at": [24, 34], "yaw": 140, "s": 1.0}, {"m": "CedarMid_A", "at": [60, -12], "yaw": 250, "s": 0.8}, {"m": "CedarMid_C", "at": [58, 18], "yaw": 10, "s": 1.1}, {"m": "CedarMid_A", "at": [24, -38], "yaw": 80, "s": 0.75}
+   ],
+   "rows": [
+    {"m": "EarthWall", "pts": [[-12.0, -7.8], [-11.8, -15.6], [-2.6, -26.6], [-7.4, -36.0]], "step": 4.0, "s": 1.3, "post": false}, {"m": "EarthWall", "pts": [[-12.0, 5.8], [-12.2, 11.4], [-3.2, 20.6], [-6.6, 31.0]], "step": 4.0, "s": 1.3, "post": false}, {"m": "EarthWall", "pts": [[-0.6, 42.0], [4.6, 57.0], [30.0, 62.0]], "step": 4.0, "s": 1.3, "post": false},
+    {"m": "EarthWall", "pts": [[14.4, -45.0], [10.4, -31.0]], "step": 4.0, "s": 1.3, "post": false}, {"m": "EarthWall", "pts": [[12.0, -21.0], [18.8, -12.4], [18.0, 8.6], [13.0, 17.0]], "step": 4.0, "s": 1.3, "post": false}, {"m": "EarthWall", "pts": [[13.0, 28.0], [18.0, 45.0], [40.0, 48.6]], "step": 4.0, "s": 1.3, "post": false},
+    {"m": "EarthWall", "pts": [[50.0, -21.6], [36.2, -16.4], [32.4, -4.0], [34.8, 15.6]], "step": 4.0, "s": 1.25, "post": false}
+   ],
+   "plants": [
+    {"m": ["Bush", "Bush", "GrassSusuki"], "area": [[-52, -48], [-30, -70], [-10, -62], [-20, -24], [-26, 14], [-15, 42], [4, 64], [-20, 74], [-44, 34], [-56, 2]], "every": 3.0, "s": [0.9, 1.9], "clump": 0.6, "steep": 9, "seed": 4}, {"m": "Bush", "area": [[0, -44], [0, -26], [8, -12], [8, 10], [0, 24], [8, 44], [14, 44], [6, 24], [15, 8], [15, -12], [6, -26], [10, -46]], "every": 2.8, "s": [0.7, 1.5], "clump": 0.6, "steep": 9, "seed": 6},
+    {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[-74, -104], [70, -104], [96, -58], [48, -84], [0, -78], [-40, -72], [-70, -62]], "every": 5.4, "s": [0.7, 1.15], "clump": 0.35, "steep": 3, "seed": 7}, {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[-66, 70], [-24, 72], [14, 76], [62, 86], [104, 54], [96, 108], [-60, 114]], "every": 5.4, "s": [0.7, 1.15], "clump": 0.35, "steep": 3, "seed": 8},
+    {"m": ["CedarFar_A", "CedarFar_B", "CedarFar_C"], "area": [[104, -66], [240, -76], [240, 90], [104, 56]], "every": 6.2, "s": [0.7, 1.15], "clump": 0.25, "steep": 3, "seed": 9}
+   ],
+   "smoke": [
+    {"at": [-34, 24, 1.0], "drift": [9, 12], "tall": 44, "size": 3.4, "amount": 0.46, "speed": 0.016, "shade": 1.0}, {"at": [-30, 33, 1.0], "drift": [8, 13], "tall": 36, "size": 2.8, "amount": 0.38, "speed": 0.018, "shade": 1.0}, {"at": [27, -6, 5.0], "drift": [4, 9], "tall": 20, "size": 1.6, "amount": 0.22, "speed": 0.021, "shade": 0.7}
+   ],
+   "mist": [
+    {"at": [-40, -34, 2.5], "drift": [5, 60], "tall": 3, "size": 20, "amount": 0.11, "speed": 0.008}, {"at": [3, -30, 3.5], "drift": [2, 52], "tall": 3, "size": 13, "amount": 0.10, "speed": 0.009}, {"at": [96, -30, 6.0], "drift": [4, 70], "tall": 5, "size": 30, "amount": 0.13, "speed": 0.006}
+   ]
+  },
+  "keep": {
+   "note": "The castle hill of the town, chapter 3: two terraces of piled stone with whitewashed walls and corner turrets, and the keep of four storeys on the upper one, 50 m behind the origin and 38 m above it at the tip. The front of the lower terrace is at x = -10. Nothing grows between it and the room, so that it stands against the sky: from a room it fills the picture up to the edge when the origin is nearer than 130 m. By day give it \"mats\": {\"MI_TownPaperLit\": \"MI_TownPaper\"}, or two windows are lit",
+   "fine": {"area": [[-40, -80], [100, 80]], "cell": 1.7},
+   "height": [
+    {"at": [46, 0], "r": 48, "soft": 44, "to": 3.0}, {"area": [[-1, -58], [-8, -30], [-10, -8], [-10, 14], [-5, 34], [4, 56], [60, 66], [104, 44], [104, -46], [56, -66]], "soft": 2.6, "to": 8.0},
+    {"area": [[22, -36], [17, -12], [18, 16], [25, 36], [60, 42], [94, 28], [94, -30], [56, -42]], "soft": 2.8, "to": 16.5}, {"path": [[-70, 34], [-40, 22], [-22, 8], [-9, 2]], "width": 4.5, "soft": 5.0, "to": [0.2, 8.0]}
+   ],
+   "clear": [{"area": [[-60, -84], [-60, 60], [60, 84], [112, 50], [112, -52], [50, -84]], "soft": 14, "ragged": 7}],
+   "paint": [
+    {"area": [[-46, -80], [-52, 0], [-40, 80], [106, 88], [106, -88]], "soft": 6, "ragged": 5, "layer": ["grass", "leaves", "earth"]},
+    {"path": [[-70, 34], [-40, 22], [-22, 8], [-9, 2]], "width": 4.5, "soft": 1.6, "ragged": 0.4, "layer": ["swept", "sand", "street", "gravel", "earth"], "amount": 0.45}
+   ],
+   "things": [
+    {"m": "TownTower_A", "at": [-9.4, 2.0], "face": 180, "s": 1.15}, {"m": "TownTower_A", "at": [-5.4, -29.0, -3.8], "face": 192, "s": 1.05}, {"m": "TownTower_A", "at": [-2.8, 34.0, -3.8], "face": 166, "s": 1.05},
+    {"m": "TownStore_A", "at": [4.0, -16.0], "face": 184, "s": 1.25}, {"m": "TownStore_A", "at": [3.0, 16.0], "face": 176, "s": 1.2}, {"m": "TownStore_A", "at": [7.0, 24.0], "face": 172, "s": [0.8, 1.0, 1.1]},
+    {"m": "TownTower_A", "at": [20.4, -13.0, -3.8], "face": 186}, {"m": "TownTower_A", "at": [27.0, 35.0, -3.8], "face": 160}, {"m": "TownStore_A", "at": [28.0, 17.0], "face": 180, "s": [1.6, 1.2, 1.2]},
+    {"m": "TownStore_A", "at": [30.0, -24.0], "face": 176, "s": 1.25}, {"m": "TownKeep_A", "at": [50.0, 0.0], "face": 180}
+   ],
+   "rows": [
+    {"m": "KeepStoneWall_A", "pts": [[-3.4, -58], [-10.6, -30], [-12.6, -8], [-12.6, -2.6]], "step": 6.4, "dz": -0.8, "s": 1.18, "tilt": false},
+    {"m": "KeepStoneWall_A", "pts": [[-12.6, 6.6], [-12.6, 14], [-7.6, 34], [1.6, 56]], "step": 6.4, "dz": -0.8, "s": 1.18, "tilt": false}, {"m": ["TownWall_A", "TownWall_F"], "pts": [[-0.6, -58], [-7.4, -30], [-9.2, -8], [-9.2, -3.2]], "step": 4, "s": 1.1},
+    {"m": ["TownWall_A", "TownWall_F"], "pts": [[-9.2, 7.2], [-9.2, 14], [-4.4, 34], [4.4, 56]], "step": 4, "s": 1.1}, {"m": "KeepStoneWall_A", "pts": [[19.4, -36], [14.4, -12], [15.4, 16], [22.4, 36]], "step": 6.4, "dz": -0.4, "s": 1.75, "tilt": false},
+    {"m": ["TownWall_A", "TownWall_F"], "pts": [[22.6, -36], [17.8, -12], [18.8, 16], [25.6, 36]], "step": 4, "s": 1.1}
+   ],
+   "plants": [
+    {"m": "Bush", "path": [[-10, -62], [-17, -30], [-19, 0], [-18, 16], [-12, 40], [-4, 62]], "width": 7, "every": 3.2, "s": [0.7, 1.4], "clump": 0.5, "seed": 6},
+    {"m": "CedarMid_C", "area": [[8, -34], [15, -34], [13, -20], [8, -20]], "every": 6.0, "s": [0.8, 1.1], "seed": 3}, {"m": "CedarMid_C", "area": [[10, 26], [17, 26], [18, 38], [12, 38]], "every": 5.0, "s": [0.8, 1.15], "seed": 5},
+    {"m": ["CedarMid_A", "CedarMid_C"], "area": [[36, -62], [104, -62], [150, -40], [150, 50], [100, 62], [70, 60], [98, 26], [98, -28]], "every": 7.0, "s": [0.6, 0.95], "clump": 0.35, "steep": 3, "seed": 9}
+   ],
+   "mist": [{"at": [-26, -30, 1.5], "drift": [5, 60], "tall": 3, "size": 20, "amount": 0.1, "speed": 0.008}]
+  },
+  "town": {
+   "note": "A quarter of the town to stand behind the walls of a room: five rows of houses and storehouses on ground that rises by 8 m, 62 m wide and 55 m deep, the fronts to the room and the first row 4 m behind the origin. Turn it so that X leads away from the room. Used twice in one room it shows the same houses, so not side by side",
+   "height": [
+    {"area": [[16, -34], [60, -34], [60, 34], [16, 34]], "soft": 26, "by": 4.0}, {"area": [[40, -34], [70, -34], [70, 34], [40, 34]], "soft": 22, "by": 4.0}
+   ],
+   "clear": [{"area": [[0, -34], [0, 34], [58, 34], [58, -34]], "soft": 10, "ragged": 5}],
+   "paint": [{"area": [[0, -34], [0, 34], [58, 34], [58, -34]], "soft": 6, "ragged": 4, "layer": ["street", "earth", "soil"], "amount": 0.9}],
+   "cells": [
+    {"cell": "B", "at": [3.5, -28.0], "face": 182}, {"cell": "C", "at": [3.6, -14.2], "face": 181}, {"cell": "B", "at": [4.2, -6.8], "face": 178}, {"cell": "B", "at": [3.3, -0.6], "face": 182}, {"cell": "B", "at": [4.4, 5.6], "face": 182},
+    {"cell": "A", "at": [4.6, 10.8], "face": 179}, {"cell": "A", "at": [4.1, 16.1], "face": 183}, {"cell": "C", "at": [3.5, 20.3], "face": 178}, {"cell": "C", "at": [3.9, 32.3], "face": 178}, {"cell": "B", "at": [14.8, -12.1], "face": 178},
+    {"cell": "C", "at": [13.9, -4.7], "face": 182}, {"cell": "A", "at": [13.9, 0.6], "face": 182}, {"cell": "C", "at": [14.4, 4.7], "face": 178}, {"cell": "B", "at": [14.3, 12.1], "face": 181}, {"cell": "C", "at": [15.2, 19.5], "face": 179},
+    {"cell": "A", "at": [13.8, 23.6], "face": 178}, {"cell": "C", "at": [14.0, 28.9], "face": 177}, {"cell": "C", "at": [25.0, -29.0], "face": 182}, {"cell": "A", "at": [25.3, -23.7], "face": 182}, {"cell": "A", "at": [26.1, -17.3], "face": 180},
+    {"cell": "B", "at": [25.3, -6.5], "face": 182}, {"cell": "C", "at": [25.7, 0.9], "face": 181}, {"cell": "C", "at": [25.3, 10.6], "face": 181}, {"cell": "A", "at": [26.1, 15.9], "face": 177}, {"cell": "C", "at": [25.2, 20.1], "face": 181},
+    {"cell": "C", "at": [25.9, 24.3], "face": 182}, {"cell": "C", "at": [24.9, 28.5], "face": 182}, {"cell": "B", "at": [37.2, -21.0], "face": 181}, {"cell": "A", "at": [37.6, -15.9], "face": 181}, {"cell": "A", "at": [37.6, -11.7], "face": 177},
+    {"cell": "B", "at": [36.6, -6.5], "face": 178}, {"cell": "B", "at": [37.5, 1.9], "face": 180}, {"cell": "C", "at": [37.2, 7.1], "face": 182}, {"cell": "B", "at": [36.7, 18.5], "face": 179}, {"cell": "C", "at": [36.9, 24.8], "face": 183},
+    {"cell": "B", "at": [37.6, 30.0], "face": 182}, {"cell": "A", "at": [49.7, -29.0], "face": 181}, {"cell": "B", "at": [48.6, -17.5], "face": 177}, {"cell": "C", "at": [48.6, -10.1], "face": 177}, {"cell": "B", "at": [49.6, -2.7], "face": 180},
+    {"cell": "A", "at": [48.5, 2.4], "face": 179}, {"cell": "B", "at": [48.4, 7.5], "face": 182}, {"cell": "C", "at": [49.7, 12.6], "face": 180}, {"cell": "C", "at": [48.5, 16.7], "face": 182}, {"cell": "B", "at": [48.7, 21.8], "face": 182},
+    {"cell": "A", "at": [49.1, 27.0], "face": 179}, {"cell": "B", "at": [49.0, 32.2], "face": 180}
+   ],
+   "things": [
+    {"m": "TownStore_A", "at": [4.1, -20.6], "face": 182}, {"m": "TownStore_A", "at": [3.9, 25.8], "face": 182, "s": [0.68, 0.85, 0.82]}, {"m": "TownStore_A", "at": [13.8, -26.4], "face": 179, "s": [0.68, 0.85, 0.82]},
+    {"m": "TownStore_A", "at": [14.8, -19.7], "face": 179, "s": [0.68, 0.85, 0.82]}, {"m": "TownStore_A", "at": [25.1, -11.8], "face": 179, "s": [0.68, 0.85, 0.82]}, {"m": "TownStore_A", "at": [36.7, -26.4], "face": 178, "s": [0.68, 0.85, 0.82]},
+    {"m": "TownStore_A", "at": [49.4, -23.8], "face": 181}
+   ],
+   "plants": [
+    {"m": ["Bush", "Bush", "CedarMid_C"], "area": [[9.6, -32], [9.6, 32], [58, 32], [58, -32]], "every": 6.5, "s": [0.5, 1.0], "clump": 0.45, "seed": 4}
+   ],
+   "smoke": [{"at": [29, 14, 3.6], "drift": [4, 6], "tall": 15, "size": 1.0, "amount": 0.07, "speed": 0.02, "shade": 1.8}]
+  }
+ }
+}

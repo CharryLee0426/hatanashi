@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "story": {
+    "chapter": "ch3",
+    "goalFlag": "flag_ch3_goal",
+    "goal": "去城下，找到阿铃",
+    "setOut": "带上刀，去城下",
+    "setOutAgain": "把城下那几天再讲一遍",
+    "clues": {"clue_ch3_blank_stakes": {"look": "看看那根白茬的木桩", "found": "一坡木桩，只有一根是新削的"}, "clue_ch3_red_thread": {"look": "看看石头上的红线", "found": "红线系在石头上，结法和甲绳一样"}, "clue_ch3_marching_count": {"found": "老兵数到三十七，就要脱笠"}},
+    "walkUp": ["严景", "柊木"],
+    "bossSpeakers": {"朔": 0, "望": 1}
+  },
+  "lines": [
+    {"id": "line_ch3_test_intro_01", "speaker": "左吉", "text": "名字要写回正本，才算数。", "scene": "intro", "chapter": "ch3", "setsFlags": ["flag_ch3_goal"], "priority": 100, "note": "占位，等剧情包的正文。"},
+    {"id": "line_ch3_test_enter_road_01", "speaker": "门吏", "text": "葛叶？……册上没有这个村。拿活的！", "scene": "room_enter", "chapter": "ch3", "roomIds": ["room_ch3_castle_road"], "blocksFlags": ["flag_ch3_hunted"], "priority": 90},
+    {"id": "line_ch3_test_road_01", "speaker": "城下的孩子", "text": "……他杀人了！", "scene": "room", "chapter": "ch3", "roomIds": ["room_ch3_castle_road"], "afterFight": true, "blocksFlags": ["flag_ch3_cleared"], "setsFlags": ["flag_ch3_hunted"], "priority": 90, "note": "占位。"},
+    {"id": "line_ch3_test_alin_01", "speaker": "阿铃", "text": "别站着，过来。……你识字了吗？", "scene": "room", "chapter": "ch3", "roomIds": ["room_ch3_ledger_house"], "blocksFlags": ["flag_ch3_true_ledger"], "setsFlags": ["flag_ch3_met_alin"], "priority": 90, "note": "占位。", "next": "line_ch3_test_alin_02"},
+    {"id": "line_ch3_test_alin_02", "speaker": "阿铃", "text": "你坐下。我写一个，你写一个。", "scene": "room", "write": "write_ch3_kuzunoha_sakichi", "next": "line_ch3_test_alin_03"},
+    {"id": "line_ch3_test_alin_03", "speaker": "阿铃", "text": "正本在天守。写回那一本，才算数。", "scene": "room", "setsFlags": ["flag_ch3_true_ledger"], "next": "line_ch3_test_alin_04"},
+    {"id": "line_ch3_test_alin_04", "speaker": "左吉", "text": "……外头在敲钟。", "scene": "room", "setsFlags": ["flag_ch3_found_out"]},
+    {"id": "line_ch3_test_mound_01", "speaker": "左吉", "text": "我不认得这两个字。照着描下来。", "scene": "room", "chapter": "ch3", "roomIds": ["room_ch3_nameless_mound"], "afterFight": true, "setsFlags": ["flag_ch3_mound_son"], "priority": 90, "note": "占位。"},
+    {"id": "line_ch3_test_twins_01", "speaker": "望", "text": "喘匀了再来。我们不急。", "scene": "boss_intro", "chapter": "ch3", "priority": 100, "note": "占位。"},
+    {"id": "line_ch3_test_twins_phase_1", "speaker": "望", "text": "他说完了一半，后一半我替他说。", "scene": "boss_phase", "chapter": "ch3", "phase": 1, "priority": 90, "note": "占位。"},
+    {"id": "line_ch3_test_twins_phase_2", "speaker": "望", "text": "……我有名字。我先走了。", "scene": "boss_phase", "chapter": "ch3", "phase": 2, "priority": 90, "note": "占位。"},
+    {"id": "line_ch3_test_defeat_01", "speaker": "朔", "text": "……你会写字。写我。", "scene": "boss_defeat", "chapter": "ch3", "priority": 100, "note": "占位。", "next": "line_ch3_test_defeat_02"},
+    {"id": "line_ch3_test_defeat_02", "speaker": "左吉", "text": "我只会四个。你把着我的手。", "scene": "boss_defeat", "write": "write_ch3_saku", "next": "line_ch3_test_defeat_03"},
+    {"id": "line_ch3_test_defeat_03", "speaker": "严景", "text": "把灯拿近些。我要看看是谁。", "scene": "boss_defeat", "next": "line_ch3_test_defeat_04"},
+    {"id": "line_ch3_test_defeat_04", "speaker": "柊木", "text": "国主直属，葛叶左吉。", "scene": "boss_defeat"},
+    {"id": "line_ch3_test_count_01", "speaker": "与市", "text": "三十五，三十六，三十七。……到这儿就忘了。", "scene": "hub", "chapter": "ch3", "blocksFlags": ["clue_ch3_marching_count"], "setsFlags": ["clue_ch3_marching_count"], "priority": 90, "note": "占位。"},
+    {"id": "line_ch3_test_veteran_01", "speaker": "城下剑客", "text": "又是你。上回那一刀，我还记得。", "scene": "veteran", "chapter": "ch3", "killedBy": "enemy_duelist", "repeatable": true, "priority": 80}
+  ]
+}

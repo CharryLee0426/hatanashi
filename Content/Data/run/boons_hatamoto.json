@@ -1,0 +1,21 @@
+{
+  "boons": [
+    {"id": "boon_wide_cloth", "name": "宽旗", "school": "旗印", "rarity": 0, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_wide",
+      "description": "旗护住的圈从 4.5 米放宽到 6 米。附近只剩 1 个敌人时，圈里的好处也还在。"},
+    {"id": "boon_deep_pole", "name": "深桩", "school": "旗印", "rarity": 0, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_deep",
+      "description": "插旗、拔旗都快一倍。旗挨满 5 刀才倒，原来是 3 刀；重击和冲锋只抵 2 刀，不再一下就倒。"},
+    {"id": "boon_no_banner", "name": "不举旗", "school": "旗印", "rarity": 0, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_none",
+      "excludes": ["boon_wide_cloth", "boon_deep_pole", "boon_bait_cloth", "boon_fallen_fire", "boon_banner_hedge"],
+      "description": "在一间房里没有立过旗时，移动速度提高 8%，气力恢复加快 20%，架势伤害提高 30%。"},
+    {"id": "boon_bait_cloth", "name": "饵旗", "school": "旗印", "rarity": 1, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_bait",
+      "description": "丢下的旗能引住敌人 4 秒，原来是 2 秒。这段时间里对旗动过手的人，你砍他伤害提高 100%，首领不算。"},
+    {"id": "boon_name_thread", "name": "绣名", "school": "旗印", "rarity": 1, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_names",
+      "description": "每倒下一个敌人，旗上绣一个名字，至多 4 个。这间房里，每个名字让你的攻击伤害提高 8%，旗护着你时提高 16%，对首领减半。旗被打倒，就从头绣起。"},
+    {"id": "boon_carried_banner", "name": "背旗", "school": "旗印", "rarity": 1, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_carried",
+      "description": "旗背在身上，圈里的好处就有两成跟着你走；刚拔旗的 10 秒内，全都跟着。这样不会多引一个敌人出手。"},
+    {"id": "boon_fallen_fire", "name": "倒旗火", "school": "怨火", "rarity": 1, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_fire",
+      "description": "你的旗被打倒时，3 米内的敌人受到 30 点伤害、40 点架势伤害。丢下的旗也算。"},
+    {"id": "boon_banner_hedge", "name": "旗下枪列", "school": "竹枪", "rarity": 2, "minRank": "hatamoto", "fromChapterId": "ch4", "behaviour": "banner_hedge",
+      "description": "在旗的圈里架枪，也能迎击普通攻击和重击，伤害和架势伤害是迎击冲锋时的 75%，首领 10 秒里至多算一次。旗附近要有 2 个敌人，圈才管用；带着宽旗，1 个就够。"}
+  ]
+}

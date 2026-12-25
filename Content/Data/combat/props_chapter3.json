@@ -1,0 +1,5 @@
+{
+  "props": [
+    {"tag": "shelf", "kind": "cover", "radius": 0.95, "hits": 3, "posture": 90}
+  ]
+}

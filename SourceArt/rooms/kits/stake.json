@@ -1,0 +1,727 @@
+{
+ "SM_RoomStakeBank_A": {
+  "pivot": "centre on the ground, open to -Y",
+  "posts": [],
+  "triangles": [
+   11076
+  ],
+  "size_m": [
+   2.315,
+   2.2,
+   1.11
+  ],
+  "min_m": [
+   -1.157,
+   -1.1,
+   -0.25
+  ],
+  "materials": [
+   "MI_KeepSand",
+   "MI_StakeOld",
+   "MI_StrawWet",
+   "MI_Rope"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomStakeBoard_A": {
+  "pivot": "centre on the ground, writing to -Y",
+  "posts": [
+   [
+    -0.7,
+    0.0,
+    0.05
+   ],
+   [
+    0.7,
+    0.0,
+    0.05
+   ]
+  ],
+  "triangles": [
+   26154
+  ],
+  "size_m": [
+   1.96,
+   0.726,
+   2.635
+  ],
+  "min_m": [
+   -0.98,
+   -0.363,
+   -0.35
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_WoodPale",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomStakeBowl_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    -0.017,
+    -0.004,
+    0.155
+   ]
+  ],
+  "triangles": [
+   11606
+  ],
+  "size_m": [
+   0.345,
+   0.286,
+   2.228
+  ],
+  "min_m": [
+   -0.205,
+   -0.188,
+   -0.407
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakeBare",
+   "MI_IronRust",
+   "MI_ClayPot",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeBowls_A": {
+  "pivot": "between the two on the board they stand on",
+  "posts": [],
+  "triangles": [
+   856
+  ],
+  "size_m": [
+   0.256,
+   0.133,
+   0.058
+  ],
+  "min_m": [
+   -0.129,
+   -0.064,
+   0.002
+  ],
+  "materials": [
+   "MI_LacquerBlack"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStakeCoin_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    0.018,
+    0.005,
+    0.146
+   ]
+  ],
+  "triangles": [
+   13547
+  ],
+  "size_m": [
+   0.321,
+   0.272,
+   2.308
+  ],
+  "min_m": [
+   -0.127,
+   -0.165,
+   -0.406
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakeBare",
+   "MI_IronRust",
+   "MI_Copper",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeComb_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    0.002,
+    -0.004,
+    0.098
+   ]
+  ],
+  "triangles": [
+   9042
+  ],
+  "size_m": [
+   0.191,
+   0.213,
+   2.44
+  ],
+  "min_m": [
+   -0.096,
+   -0.118,
+   -0.403
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakeBare",
+   "MI_IronRust",
+   "MI_WoodHandle",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeFlute_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    -0.001,
+    0.0,
+    0.103
+   ]
+  ],
+  "triangles": [
+   11649
+  ],
+  "size_m": [
+   0.225,
+   0.218,
+   2.583
+  ],
+  "min_m": [
+   -0.12,
+   -0.138,
+   -0.403
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakePlane",
+   "MI_IronRust",
+   "MI_BambooPale",
+   "MI_Powder",
+   "MI_CordIndigo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeNamed_A": {
+  "pivot": "centre on the ground, the writing to -Y",
+  "posts": [
+   [
+    0.017,
+    -0.008,
+    0.092
+   ]
+  ],
+  "triangles": [
+   6875
+  ],
+  "size_m": [
+   0.193,
+   0.167,
+   2.141
+  ],
+  "min_m": [
+   -0.084,
+   -0.091,
+   -0.402
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_RoomWorksInk"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeOld_A": {
+  "pivot": "centre on the ground, the planed side to -Y",
+  "posts": [
+   [
+    0.019,
+    -0.013,
+    0.08
+   ]
+  ],
+  "triangles": [
+   4669
+  ],
+  "size_m": [
+   0.173,
+   0.16,
+   1.747
+  ],
+  "min_m": [
+   -0.074,
+   -0.09,
+   -0.403
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakePlane"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeOld_B": {
+  "pivot": "as A, shorter",
+  "posts": [
+   [
+    -0.042,
+    -0.026,
+    0.11
+   ]
+  ],
+  "triangles": [
+   4031
+  ],
+  "size_m": [
+   0.252,
+   0.208,
+   1.47
+  ],
+  "min_m": [
+   -0.152,
+   -0.121,
+   -0.407
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakePlane"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeOld_C": {
+  "pivot": "as A, taller",
+  "posts": [
+   [
+    0.046,
+    0.038,
+    0.099
+   ]
+  ],
+  "triangles": [
+   5308
+  ],
+  "size_m": [
+   0.225,
+   0.204,
+   1.972
+  ],
+  "min_m": [
+   -0.079,
+   -0.073,
+   -0.404
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakePlane"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakePost_A": {
+  "pivot": "centre on the floor, 3.6 m high, hit on its -Y and -X side",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.12
+   ]
+  ],
+  "triangles": [
+   1886
+  ],
+  "size_m": [
+   0.271,
+   0.273,
+   3.64
+  ],
+  "min_m": [
+   -0.149,
+   -0.15,
+   -0.04
+  ],
+  "materials": [
+   "MI_KeepWood",
+   "MI_StakeWhite",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeRust_A": {
+  "pivot": "spearhead on the ground, the clog 0.4 m to -Y",
+  "posts": [],
+  "triangles": [
+   888
+  ],
+  "size_m": [
+   0.745,
+   0.564,
+   0.106
+  ],
+  "min_m": [
+   -0.502,
+   -0.531,
+   -0.035
+  ],
+  "materials": [
+   "MI_IronRust",
+   "MI_StakeOld",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStakeSand_A": {
+  "pivot": "centre on the ground, 4 x 4 m, raked along X, no collision",
+  "posts": [],
+  "triangles": [
+   19200
+  ],
+  "size_m": [
+   4.0,
+   4.0,
+   0.017
+  ],
+  "min_m": [
+   -2.0,
+   -2.0,
+   0.004
+  ],
+  "materials": [
+   "MI_KeepSand"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStakeSandal_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    -0.014,
+    0.003,
+    0.159
+   ]
+  ],
+  "triangles": [
+   13626
+  ],
+  "size_m": [
+   0.354,
+   0.27,
+   2.378
+  ],
+  "min_m": [
+   -0.208,
+   -0.166,
+   -0.406
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakeBare",
+   "MI_IronRust",
+   "MI_StrawWet",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeShavings_A": {
+  "pivot": "foot of the stake, thickest to -Y",
+  "posts": [],
+  "triangles": [
+   5800
+  ],
+  "size_m": [
+   1.692,
+   1.483,
+   0.088
+  ],
+  "min_m": [
+   -1.004,
+   -0.835,
+   0.006
+  ],
+  "materials": [
+   "MI_StakeWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStakeShelf_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [
+   [
+    -0.78,
+    0.0,
+    0.06
+   ],
+   [
+    0.78,
+    0.0,
+    0.06
+   ]
+  ],
+  "triangles": [
+   1716
+  ],
+  "size_m": [
+   2.04,
+   0.305,
+   1.81
+  ],
+  "min_m": [
+   -1.02,
+   -0.153,
+   -0.35
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_IronRust",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomStakeSickle_A": {
+  "pivot": "centre on the ground, the thing hangs on its -Y side",
+  "posts": [
+   [
+    0.004,
+    0.003,
+    0.113
+   ]
+  ],
+  "triangles": [
+   10027
+  ],
+  "size_m": [
+   0.246,
+   0.407,
+   2.504
+  ],
+  "min_m": [
+   -0.11,
+   -0.288,
+   -0.404
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_StakeBare",
+   "MI_IronRust",
+   "MI_WoodGrey",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeSode_A": {
+  "pivot": "centre on the ground, its upper edge to +Y",
+  "posts": [],
+  "triangles": [
+   9588
+  ],
+  "size_m": [
+   0.468,
+   0.485,
+   0.105
+  ],
+  "min_m": [
+   -0.158,
+   -0.249,
+   -0.006
+  ],
+  "materials": [
+   "MI_LacquerRed",
+   "MI_IronRust",
+   "MI_LaceMadder"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStakeTags_A": {
+  "pivot": "middle of the row on the ground, along X in the order of their numbers, writing to -Y",
+  "posts": [
+   [
+    -1.3,
+    -0.023,
+    0.06
+   ]
+  ],
+  "triangles": [
+   9272
+  ],
+  "size_m": [
+   7.974,
+   0.162,
+   1.357
+  ],
+  "min_m": [
+   -3.981,
+   -0.09,
+   -0.301
+  ],
+  "materials": [
+   "MI_StakeOld",
+   "MI_WoodPale",
+   "MI_RoomWorksInk",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomStakeTags_B": {
+  "pivot": "centre on the ground, writing to -Y",
+  "posts": [],
+  "triangles": [
+   1512
+  ],
+  "size_m": [
+   0.138,
+   0.064,
+   1.337
+  ],
+  "min_m": [
+   -0.067,
+   0.002,
+   -0.3
+  ],
+  "materials": [
+   "MI_StakeWhite",
+   "MI_RoomWorksInk",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeThread_A": {
+  "pivot": "centre on the ground, the knot to -Y",
+  "posts": [],
+  "triangles": [
+   14976
+  ],
+  "size_m": [
+   0.773,
+   0.568,
+   1.001
+  ],
+  "min_m": [
+   -0.278,
+   -0.316,
+   -0.207
+  ],
+  "materials": [
+   "MI_StoneMossy",
+   "MI_StakeThread"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeTree_A": {
+  "pivot": "trunk centre on the ground, 21 m",
+  "posts": [],
+  "triangles": [
+   51640
+  ],
+  "size_m": [
+   11.844,
+   12.186,
+   21.727
+  ],
+  "min_m": [
+   -6.058,
+   -6.27,
+   -0.193
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeWhite_A": {
+  "pivot": "centre on the ground, the planed side to -Y, the notch points to +X",
+  "posts": [
+   [
+    0.014,
+    0.022,
+    0.078
+   ]
+  ],
+  "triangles": [
+   5102
+  ],
+  "size_m": [
+   0.156,
+   0.173,
+   1.883
+  ],
+  "min_m": [
+   -0.068,
+   -0.073,
+   -0.403
+  ],
+  "materials": [
+   "MI_StakeWhite",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeWindow_A": {
+  "pivot": "middle of the left post on the floor, 2 m along +X, the paper to -Y, the lattice to +Y, into the room",
+  "posts": [],
+  "triangles": [
+   23364
+  ],
+  "size_m": [
+   1.8,
+   0.151,
+   2.48
+  ],
+  "min_m": [
+   0.1,
+   -0.076,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood",
+   "MI_KeepBox",
+   "MI_StakePaper"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeWindow_B": {
+  "pivot": "as A, with the hole at the lower corner on the right",
+  "posts": [],
+  "triangles": [
+   23306
+  ],
+  "size_m": [
+   1.8,
+   0.151,
+   2.48
+  ],
+  "min_m": [
+   0.1,
+   -0.076,
+   -0.061
+  ],
+  "materials": [
+   "MI_KeepBoard",
+   "MI_KeepWood",
+   "MI_KeepBox",
+   "MI_StakePaper"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStakeYarai_A": {
+  "pivot": "left end on the ground, 4 m along +X",
+  "posts": [],
+  "triangles": [
+   38666
+  ],
+  "size_m": [
+   4.12,
+   0.175,
+   2.468
+  ],
+  "min_m": [
+   -0.06,
+   -0.093,
+   -0.127
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ }
+}

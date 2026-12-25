@@ -1,0 +1,5608 @@
+{
+ "parent": "M_HataSurface",
+ "dirt_colour": [
+  0.062,
+  0.047,
+  0.034
+ ],
+ "moss_colour": [
+  0.05,
+  0.06,
+  0.022
+ ],
+ "normal_format": "DirectX",
+ "mask": "vertex colour: R dirt, G moss, B tone (0.5 neutral); on characters also UV 1 (R, G) and UV 2 (B)",
+ "materials": {
+  "MI_WoodGrey": {
+   "textures": {
+    "D": "T_WoodGrey_D",
+    "N": "T_WoodGrey_N",
+    "ORM": "T_WoodGrey_ORM"
+   },
+   "tint": [
+    0.92,
+    0.84,
+    0.74
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.32
+  },
+  "MI_WoodDark": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    0.8,
+    0.74,
+    0.68
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3
+  },
+  "MI_WoodPale": {
+   "textures": {
+    "D": "T_WoodGrey_D",
+    "N": "T_WoodGrey_N",
+    "ORM": "T_WoodGrey_ORM"
+   },
+   "tint": [
+    1.75,
+    1.4,
+    1.02
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.22
+  },
+  "MI_WoodHandle": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    1.45,
+    1.12,
+    0.8
+   ],
+   "roughness_scale": 0.8,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_WoodCharred": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    0.115,
+    0.108,
+    0.105
+   ],
+   "roughness_scale": 1.15,
+   "normal_strength": 1.6,
+   "tone_variation": 0.5
+  },
+  "MI_ThatchWeathered": {
+   "textures": {
+    "D": "T_ThatchWeathered_D",
+    "N": "T_ThatchWeathered_N",
+    "ORM": "T_ThatchWeathered_ORM"
+   },
+   "tint": [
+    1.12,
+    0.98,
+    0.78
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.3,
+   "tone_variation": 0.3,
+   "two_sided": true
+  },
+  "MI_ThatchCut": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    1.05,
+    0.92,
+    0.72
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_ThatchSooty": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    0.22,
+    0.18,
+    0.14
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true
+  },
+  "MI_StrawGold": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    2.05,
+    1.72,
+    0.98
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "translucent": 0.35,
+   "two_sided": true,
+   "vary": 0.22
+  },
+  "MI_StrawWet": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    0.66,
+    0.49,
+    0.27
+   ],
+   "roughness_scale": 0.45,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_MudWall": {
+   "textures": {
+    "D": "T_MudWall_D",
+    "N": "T_MudWall_N",
+    "ORM": "T_MudWall_ORM"
+   },
+   "tint": [
+    0.66,
+    0.7,
+    0.74
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.12
+  },
+  "MI_PlasterAged": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.86,
+    0.8,
+    0.7
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_Stone": {
+   "textures": {
+    "D": "T_Stone_D",
+    "N": "T_Stone_N",
+    "ORM": "T_Stone_ORM"
+   },
+   "tint": [
+    0.52,
+    0.5,
+    0.47
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_StoneMossy": {
+   "textures": {
+    "D": "T_Stone_D",
+    "N": "T_Stone_N",
+    "ORM": "T_Stone_ORM"
+   },
+   "tint": [
+    0.4,
+    0.4,
+    0.36
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_BarkZelkova": {
+   "textures": {
+    "D": "T_BarkZelkova_D",
+    "N": "T_BarkZelkova_N",
+    "ORM": "T_BarkZelkova_ORM"
+   },
+   "tint": [
+    0.28,
+    0.31,
+    0.32
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.5,
+   "tone_variation": 0.1
+  },
+  "MI_BarkCedar": {
+   "textures": {
+    "D": "T_BarkZelkova_D",
+    "N": "T_BarkZelkova_N",
+    "ORM": "T_BarkZelkova_ORM"
+   },
+   "tint": [
+    0.23,
+    0.175,
+    0.14
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.5,
+   "tone_variation": 0.25
+  },
+  "MI_IronForged": {
+   "textures": {
+    "D": "T_IronForged_D",
+    "N": "T_IronForged_N",
+    "ORM": "T_IronForged_ORM"
+   },
+   "tint": [
+    0.3,
+    0.29,
+    0.28
+   ],
+   "roughness_scale": 1.35,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_IronRust": {
+   "textures": {
+    "D": "T_IronRust_D",
+    "N": "T_IronRust_N",
+    "ORM": "T_IronRust_ORM"
+   },
+   "tint": [
+    0.55,
+    0.48,
+    0.44
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_SteelBlade": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "roughness_scale": 0.7,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35
+  },
+  "MI_Copper": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.62,
+    0.36,
+    0.19
+   ],
+   "roughness_scale": 0.9,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0
+  },
+  "MI_LacquerBlack": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.055,
+    0.045,
+    0.04
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15,
+   "metallic": 0.0,
+   "worn": [
+    0.2,
+    0.13,
+    0.08
+   ]
+  },
+  "MI_Rope": {
+   "textures": {
+    "D": "T_Rope_D",
+    "N": "T_Rope_N",
+    "ORM": "T_Rope_ORM"
+   },
+   "tint": [
+    0.62,
+    0.53,
+    0.4
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_Bamboo": {
+   "textures": {
+    "D": "T_Bamboo_D",
+    "N": "T_Bamboo_N",
+    "ORM": "T_Bamboo_ORM"
+   },
+   "tint": [
+    0.92,
+    0.9,
+    0.74
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.5,
+   "tone_variation": 0.35
+  },
+  "MI_BambooPale": {
+   "textures": {
+    "D": "T_Bamboo_D",
+    "N": "T_Bamboo_N",
+    "ORM": "T_Bamboo_ORM"
+   },
+   "tint": [
+    2.1,
+    2.0,
+    1.45
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.5,
+   "tone_variation": 0.2
+  },
+  "MI_Hemp": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.42,
+    0.4,
+    0.36
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.12,
+   "translucent": 0.15
+  },
+  "MI_HempDyed": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.135,
+    0.15,
+    0.17
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_HempPale": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    1.05,
+    1.02,
+    0.95
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.12,
+   "translucent": 0.15,
+   "two_sided": true
+  },
+  "MI_Linen": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.5,
+    1.38,
+    1.12
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "translucent": 0.2,
+   "two_sided": true
+  },
+  "MI_ClothRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.05,
+    0.13,
+    0.075
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_CordIndigo": {
+   "textures": {
+    "D": "T_LinenIndigo_D",
+    "N": "T_LinenIndigo_N",
+    "ORM": "T_LinenIndigo_ORM"
+   },
+   "tint": [
+    0.085,
+    0.076,
+    0.074
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.7,
+   "tone_variation": 0.35
+  },
+  "MI_LinenIndigo": {
+   "textures": {
+    "D": "T_LinenIndigo_D",
+    "N": "T_LinenIndigo_N",
+    "ORM": "T_LinenIndigo_ORM"
+   },
+   "tint": [
+    0.122,
+    0.116,
+    0.118
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.7,
+   "tone_variation": 0.42,
+   "two_sided": true
+  },
+  "MI_Leather": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.13,
+    0.075,
+    0.045
+   ],
+   "roughness_scale": 0.75,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_RayskinWhite": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.6,
+    1.5,
+    1.25
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0
+  },
+  "MI_LeafAutumn": {
+   "textures": {
+    "D": "T_GrassWithered_D",
+    "N": "T_GrassWithered_N",
+    "ORM": "T_GrassWithered_ORM"
+   },
+   "tint": [
+    0.62,
+    0.33,
+    0.12
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "translucent": 0.4,
+   "two_sided": true,
+   "vary": 0.22
+  },
+  "MI_LeafCedar": {
+   "textures": {
+    "D": "T_CedarSpray_D",
+    "N": "T_CedarSpray_N",
+    "ORM": "T_CedarSpray_ORM"
+   },
+   "tint": [
+    1.15,
+    1.12,
+    0.92
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.55,
+   "translucent": 0.25,
+   "alpha": true,
+   "two_sided": true,
+   "vary": 0.22
+  },
+  "MI_GrassWithered": {
+   "textures": {
+    "D": "T_GrassWithered_D",
+    "N": "T_GrassWithered_N",
+    "ORM": "T_GrassWithered_ORM"
+   },
+   "tint": [
+    0.75,
+    0.74,
+    0.45
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "translucent": 0.5,
+   "two_sided": true,
+   "vary": 0.22
+  },
+  "MI_PlumeSusuki": {
+   "textures": {
+    "D": "T_GrassWithered_D",
+    "N": "T_GrassWithered_N",
+    "ORM": "T_GrassWithered_ORM"
+   },
+   "tint": [
+    1.55,
+    1.42,
+    1.15
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "translucent": 0.5,
+   "two_sided": true
+  },
+  "MI_MudWet": {
+   "textures": {
+    "D": "T_MudWet_D",
+    "N": "T_MudWet_N",
+    "ORM": "T_MudWet_ORM"
+   },
+   "tint": [
+    1.0,
+    0.92,
+    0.82
+   ],
+   "roughness_scale": 0.85,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_PaddySoil": {
+   "textures": {
+    "D": "T_PaddySoil_D",
+    "N": "T_PaddySoil_N",
+    "ORM": "T_PaddySoil_ORM"
+   },
+   "tint": [
+    0.95,
+    0.88,
+    0.78
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_GroundBurnt": {
+   "textures": {
+    "D": "T_GroundBurnt_D",
+    "N": "T_GroundBurnt_N",
+    "ORM": "T_GroundBurnt_ORM"
+   },
+   "tint": [
+    0.75,
+    0.72,
+    0.7
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1
+  },
+  "MI_SakichiSkin": {
+   "textures": {
+    "D": "T_SakichiSkin_D",
+    "N": "T_SakichiSkin_N",
+    "ORM": "T_SakichiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SakichiHead": {
+   "textures": {
+    "D": "T_SakichiHead_D",
+    "N": "T_SakichiHead_N",
+    "ORM": "T_SakichiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SakichiEye": {
+   "textures": {
+    "D": "T_SakichiEye_D"
+   },
+   "tint": [
+    0.86,
+    0.86,
+    0.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "kind": "eye"
+  },
+  "MI_SakichiLash": {
+   "textures": {
+    "D": "T_SakichiLash_D"
+   },
+   "tint": [
+    0.05,
+    0.04,
+    0.04
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "alpha": true,
+   "two_sided": true,
+   "kind": "lash"
+  },
+  "MI_SakichiHair": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.024,
+    0.018,
+    0.014
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair"
+  },
+  "MI_SakichiBrow": {
+   "textures": {},
+   "tint": [
+    0.03,
+    0.021,
+    0.016
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "two_sided": true,
+   "kind": "hair"
+  },
+  "MI_LacquerRed": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.3,
+    0.034,
+    0.022
+   ],
+   "roughness_scale": 1.45,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "metallic": 0.0,
+   "worn": [
+    0.085,
+    0.06,
+    0.048
+   ]
+  },
+  "MI_LacquerBrown": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.115,
+    0.06,
+    0.034
+   ],
+   "roughness_scale": 1.55,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "metallic": 0.0,
+   "worn": [
+    0.23,
+    0.16,
+    0.1
+   ]
+  },
+  "MI_BambooGreen": {
+   "textures": {
+    "D": "T_Bamboo_D",
+    "N": "T_Bamboo_N",
+    "ORM": "T_Bamboo_ORM"
+   },
+   "tint": [
+    0.36,
+    0.5,
+    0.145
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.5,
+   "tone_variation": 0.45,
+   "vary": 0.18
+  },
+  "MI_LeafBamboo": {
+   "textures": {
+    "D": "T_GrassWithered_D",
+    "N": "T_GrassWithered_N",
+    "ORM": "T_GrassWithered_ORM"
+   },
+   "tint": [
+    0.3,
+    0.4,
+    0.105
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "translucent": 0.35,
+   "two_sided": true,
+   "vary": 0.2
+  },
+  "MI_PlumeReed": {
+   "textures": {
+    "D": "T_GrassWithered_D",
+    "N": "T_GrassWithered_N",
+    "ORM": "T_GrassWithered_ORM"
+   },
+   "tint": [
+    0.62,
+    0.46,
+    0.34
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "translucent": 0.4,
+   "two_sided": true
+  },
+  "MI_Paper": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    2.3,
+    2.08,
+    1.62
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.35,
+   "tone_variation": 0.15,
+   "translucent": 0.2,
+   "two_sided": true
+  },
+  "MI_Feather": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.25,
+    1.08,
+    0.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.4,
+   "tone_variation": 0.85,
+   "two_sided": true
+  },
+  "MI_Bone": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    1.15,
+    0.9,
+    0.55
+   ],
+   "roughness_scale": 0.55,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_FruitPersimmon": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    1.05,
+    0.27,
+    0.045
+   ],
+   "roughness_scale": 0.55,
+   "normal_strength": 0.4,
+   "tone_variation": 0.2
+  },
+  "MI_ClayBaked": {
+   "textures": {
+    "D": "T_MudWall_D",
+    "N": "T_MudWall_N",
+    "ORM": "T_MudWall_ORM"
+   },
+   "tint": [
+    0.46,
+    0.46,
+    0.46
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35
+  },
+  "MI_StoneFresh": {
+   "textures": {
+    "D": "T_Stone_D",
+    "N": "T_Stone_N",
+    "ORM": "T_Stone_ORM"
+   },
+   "tint": [
+    0.98,
+    0.94,
+    0.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4
+  },
+  "MI_HairBlack": {
+   "textures": {},
+   "tint": [
+    0.022,
+    0.018,
+    0.016
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "two_sided": true
+  },
+  "MI_HairWhite": {
+   "textures": {},
+   "tint": [
+    0.42,
+    0.39,
+    0.34
+   ],
+   "roughness_scale": 0.65,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_ClothOchre": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.72,
+    0.44,
+    0.17
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothRust": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.42,
+    0.155,
+    0.085
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothGrey": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothBlack": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.085,
+    0.085,
+    0.095
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothPale": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.45,
+    1.36,
+    1.18
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_ClothMoss": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.175,
+    0.185,
+    0.11
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35
+  },
+  "MI_ClothBrown": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.255,
+    0.165,
+    0.105
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35
+  },
+  "MI_ClothFadedRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.86,
+    0.255,
+    0.185
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothPlum": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.36,
+    0.17,
+    0.24
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_HempBlack": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.07,
+    0.07,
+    0.076
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3
+  },
+  "MI_LaceMadder": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.52,
+    0.085,
+    0.05
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_FurBrown": {
+   "textures": {},
+   "tint": [
+    0.06,
+    0.036,
+    0.022
+   ],
+   "roughness_scale": 0.75,
+   "normal_strength": 1.0,
+   "tone_variation": 0.75,
+   "two_sided": true
+  },
+  "MI_HairGrey": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.36,
+    0.335,
+    0.31
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.55,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.35
+  },
+  "MI_BrowGrey": {
+   "textures": {},
+   "tint": [
+    0.13,
+    0.115,
+    0.1
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.7,
+   "two_sided": true
+  },
+  "MI_ClothAsh": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.4,
+    0.385,
+    0.35
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothUmber": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.155,
+    0.125,
+    0.1
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_ClothSlate": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.105,
+    0.128,
+    0.14
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_ClothLeaf": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.13,
+    0.165,
+    0.115
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothMustard": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.46,
+    0.33,
+    0.135
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothSoot": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.105,
+    0.095,
+    0.085
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_Sedge": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    1.1,
+    0.9,
+    0.58
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_HairPepper": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.026,
+    0.03,
+    0.036
+   ],
+   "roughness_scale": 1.3,
+   "normal_strength": 1.0,
+   "tone_variation": 0.85,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.0
+  },
+  "MI_HairIron": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.19,
+    0.193,
+    0.198
+   ],
+   "roughness_scale": 1.1,
+   "normal_strength": 1.0,
+   "tone_variation": 0.75,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.1
+  },
+  "MI_HairStreak": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.29,
+    0.31,
+    0.345
+   ],
+   "roughness_scale": 1.1,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.0
+  },
+  "MI_HairOld": {
+   "textures": {
+    "D": "T_SakichiHair_D"
+   },
+   "tint": [
+    0.68,
+    0.655,
+    0.61
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "alpha": true,
+   "anisotropic": 0.45,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.55
+  },
+  "MI_BrowOld": {
+   "textures": {},
+   "tint": [
+    0.36,
+    0.335,
+    0.3
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.6,
+   "two_sided": true
+  },
+  "MI_Brass": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.5,
+    0.325,
+    0.135
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_LeatherSmoked": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.335,
+    0.205,
+    0.105
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 0.4,
+   "tone_variation": 0.35
+  },
+  "MI_LeatherWork": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.105,
+    0.045,
+    0.021
+   ],
+   "roughness_scale": 5.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "metallic": 0.0
+  },
+  "MI_LacquerHat": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.052,
+    0.045,
+    0.041
+   ],
+   "roughness_scale": 4.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "metallic": 0.0,
+   "worn": [
+    0.2,
+    0.13,
+    0.08
+   ]
+  },
+  "MI_WoodOak": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    0.98,
+    0.66,
+    0.4
+   ],
+   "roughness_scale": 0.75,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_WoodOakDark": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    0.56,
+    0.35,
+    0.22
+   ],
+   "roughness_scale": 0.7,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25
+  },
+  "MI_ClayPot": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.36,
+    0.2,
+    0.125
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45
+  },
+  "MI_PaperGlued": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.86,
+    0.73,
+    0.5
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_MatchCord": {
+   "textures": {
+    "D": "T_Rope_D",
+    "N": "T_Rope_N",
+    "ORM": "T_Rope_ORM"
+   },
+   "tint": [
+    0.86,
+    0.8,
+    0.68
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2
+  },
+  "MI_MatchGlow": {
+   "textures": {
+    "D": "T_IronRust_D",
+    "N": "T_IronRust_N",
+    "ORM": "T_IronRust_ORM"
+   },
+   "tint": [
+    0.5,
+    0.22,
+    0.12
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "emission": [
+    1.0,
+    0.11,
+    0.01,
+    60.0
+   ]
+  },
+  "MI_Ash": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.75,
+    0.74,
+    0.72
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4
+  },
+  "MI_Powder": {
+   "textures": {
+    "D": "T_MudWall_D",
+    "N": "T_MudWall_N",
+    "ORM": "T_MudWall_ORM"
+   },
+   "tint": [
+    0.045,
+    0.043,
+    0.042
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5
+  },
+  "MI_Embers": {
+   "textures": {
+    "D": "T_IronRust_D",
+    "N": "T_IronRust_N",
+    "ORM": "T_IronRust_ORM"
+   },
+   "tint": [
+    0.4,
+    0.25,
+    0.2
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "emission": [
+    1.0,
+    0.25,
+    0.04,
+    14.0
+   ]
+  },
+  "MI_LacquerRedOld": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.8,
+    0.15,
+    0.1
+   ],
+   "roughness_scale": 3.9,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "metallic": 0.0,
+   "worn": [
+    0.125,
+    0.078,
+    0.055
+   ]
+  },
+  "MI_LacquerRedPale": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.98,
+    0.345,
+    0.24
+   ],
+   "roughness_scale": 4.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "metallic": 0.0,
+   "worn": [
+    0.17,
+    0.12,
+    0.09
+   ]
+  },
+  "MI_LacquerBare": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.62,
+    0.52,
+    0.43
+   ],
+   "roughness_scale": 5.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.42,
+   "metallic": 0.0,
+   "worn": [
+    0.165,
+    0.145,
+    0.12
+   ]
+  },
+  "MI_IronBare": {
+   "textures": {
+    "D": "T_IronForged_D",
+    "N": "T_IronForged_N",
+    "ORM": "T_IronForged_ORM"
+   },
+   "tint": [
+    1.3,
+    1.1,
+    0.92
+   ],
+   "roughness_scale": 0.92,
+   "normal_strength": 1.0,
+   "tone_variation": 0.62,
+   "metallic": 0.72,
+   "worn": [
+    0.12,
+    0.052,
+    0.024
+   ]
+  },
+  "MI_HempWhite": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.63,
+    1.0,
+    1.96
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.38,
+   "two_sided": true
+  },
+  "MI_DrumHide": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.66,
+    0.53,
+    0.36
+   ],
+   "roughness_scale": 0.85,
+   "normal_strength": 0.35,
+   "tone_variation": 0.4
+  },
+  "MI_ClothBanner": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.92,
+    2.16,
+    2.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "translucent": 0.22,
+   "two_sided": true,
+   "kind": "flag"
+  },
+  "MI_ClothBannerDown": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.92,
+    2.16,
+    2.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "translucent": 0.22,
+   "two_sided": true
+  },
+  "MI_PaperStrips": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    2.3,
+    2.32,
+    2.45
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.3,
+   "tone_variation": 0.3,
+   "translucent": 0.2,
+   "two_sided": true
+  },
+  "MI_ThreadRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.62,
+    0.055,
+    0.04
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true
+  },
+  "MI_ClothMist": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.3,
+    0.335,
+    0.385
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true
+  },
+  "MI_SleevePale": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.05,
+    1.02,
+    0.96
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15,
+   "two_sided": true
+  },
+  "MI_SleeveDark": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "two_sided": true
+  },
+  "MI_HempBleached": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    1.27,
+    2.03,
+    3.92
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.8,
+   "tone_variation": 0.42,
+   "two_sided": true
+  },
+  "MI_ThreadHemp": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.92,
+    1.22,
+    1.72
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true
+  },
+  "MI_ClothBannerBlack": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.05,
+    0.054
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "translucent": 0.04,
+   "two_sided": true,
+   "kind": "flag"
+  },
+  "MI_ClothBannerBlackDown": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.05,
+    0.054
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true
+  },
+  "MI_InkBanner": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.012,
+    0.012,
+    0.014
+   ],
+   "roughness_scale": 0.42,
+   "normal_strength": 0.4,
+   "tone_variation": 0.1,
+   "two_sided": true,
+   "kind": "flag"
+  },
+  "MI_InkBannerDown": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.012,
+    0.012,
+    0.014
+   ],
+   "roughness_scale": 0.42,
+   "normal_strength": 0.4,
+   "tone_variation": 0.1,
+   "two_sided": true
+  },
+  "MI_RiceBoiled": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    1.05,
+    1.0,
+    0.84
+   ],
+   "roughness_scale": 0.85,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15
+  },
+  "MI_ClothNight": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.078,
+    0.165
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_ClothLead": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.2,
+    0.226,
+    0.262
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true
+  },
+  "MI_Gourd": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.66,
+    0.36,
+    0.135
+   ],
+   "roughness_scale": 0.62,
+   "normal_strength": 0.25,
+   "tone_variation": 0.35
+  },
+  "MI_SwarmerSkin": {
+   "textures": {
+    "D": "T_SwarmerSkin_D",
+    "N": "T_SwarmerSkin_N",
+    "ORM": "T_SwarmerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SwarmerHead": {
+   "textures": {
+    "D": "T_SwarmerHead_D",
+    "N": "T_SwarmerHead_N",
+    "ORM": "T_SwarmerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SpearWallSkin": {
+   "textures": {
+    "D": "T_SpearWallSkin_D",
+    "N": "T_SpearWallSkin_N",
+    "ORM": "T_SpearWallSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SpearWallHead": {
+   "textures": {
+    "D": "T_SpearWallHead_D",
+    "N": "T_SpearWallHead_N",
+    "ORM": "T_SpearWallHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_ArcherSkin": {
+   "textures": {
+    "D": "T_ArcherSkin_D",
+    "N": "T_ArcherSkin_N",
+    "ORM": "T_ArcherSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_ArcherHead": {
+   "textures": {
+    "D": "T_ArcherHead_D",
+    "N": "T_ArcherHead_N",
+    "ORM": "T_ArcherHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_ChargerSkin": {
+   "textures": {
+    "D": "T_ChargerSkin_D",
+    "N": "T_ChargerSkin_N",
+    "ORM": "T_ChargerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_ChargerHead": {
+   "textures": {
+    "D": "T_ChargerHead_D",
+    "N": "T_ChargerHead_N",
+    "ORM": "T_ChargerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GonzoSkin": {
+   "textures": {
+    "D": "T_GonzoSkin_D",
+    "N": "T_GonzoSkin_N",
+    "ORM": "T_GonzoSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_GonzoHead": {
+   "textures": {
+    "D": "T_GonzoHead_D",
+    "N": "T_GonzoHead_N",
+    "ORM": "T_GonzoHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_NunSkin": {
+   "textures": {
+    "D": "T_NunSkin_D",
+    "N": "T_NunSkin_N",
+    "ORM": "T_NunSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_NunHead": {
+   "textures": {
+    "D": "T_NunHead_D",
+    "N": "T_NunHead_N",
+    "ORM": "T_NunHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_YoichiSkin": {
+   "textures": {
+    "D": "T_YoichiSkin_D",
+    "N": "T_YoichiSkin_N",
+    "ORM": "T_YoichiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_YoichiHead": {
+   "textures": {
+    "D": "T_YoichiHead_D",
+    "N": "T_YoichiHead_N",
+    "ORM": "T_YoichiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_KaheiSkin": {
+   "textures": {
+    "D": "T_KaheiSkin_D",
+    "N": "T_KaheiSkin_N",
+    "ORM": "T_KaheiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_KaheiHead": {
+   "textures": {
+    "D": "T_KaheiHead_D",
+    "N": "T_KaheiHead_N",
+    "ORM": "T_KaheiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_ChildSkin": {
+   "textures": {
+    "D": "T_ChildSkin_D",
+    "N": "T_ChildSkin_N",
+    "ORM": "T_ChildSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_ChildHead": {
+   "textures": {
+    "D": "T_ChildHead_D",
+    "N": "T_ChildHead_N",
+    "ORM": "T_ChildHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_AlinSkin": {
+   "textures": {
+    "D": "T_AlinSkin_D",
+    "N": "T_AlinSkin_N",
+    "ORM": "T_AlinSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_AlinHead": {
+   "textures": {
+    "D": "T_AlinHead_D",
+    "N": "T_AlinHead_N",
+    "ORM": "T_AlinHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_HiiragiSkin": {
+   "textures": {
+    "D": "T_HiiragiSkin_D",
+    "N": "T_HiiragiSkin_N",
+    "ORM": "T_HiiragiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_HiiragiHead": {
+   "textures": {
+    "D": "T_HiiragiHead_D",
+    "N": "T_HiiragiHead_N",
+    "ORM": "T_HiiragiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_OtsuneSkin": {
+   "textures": {
+    "D": "T_OtsuneSkin_D",
+    "N": "T_OtsuneSkin_N",
+    "ORM": "T_OtsuneSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_OtsuneHead": {
+   "textures": {
+    "D": "T_OtsuneHead_D",
+    "N": "T_OtsuneHead_N",
+    "ORM": "T_OtsuneHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_PeddlerSkin": {
+   "textures": {
+    "D": "T_PeddlerSkin_D",
+    "N": "T_PeddlerSkin_N",
+    "ORM": "T_PeddlerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_PeddlerHead": {
+   "textures": {
+    "D": "T_PeddlerHead_D",
+    "N": "T_PeddlerHead_N",
+    "ORM": "T_PeddlerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_PorterSkin": {
+   "textures": {
+    "D": "T_PorterSkin_D",
+    "N": "T_PorterSkin_N",
+    "ORM": "T_PorterSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_PorterHead": {
+   "textures": {
+    "D": "T_PorterHead_D",
+    "N": "T_PorterHead_N",
+    "ORM": "T_PorterHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SakubeSkin": {
+   "textures": {
+    "D": "T_SakubeSkin_D",
+    "N": "T_SakubeSkin_N",
+    "ORM": "T_SakubeSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SakubeHead": {
+   "textures": {
+    "D": "T_SakubeHead_D",
+    "N": "T_SakubeHead_N",
+    "ORM": "T_SakubeHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_CharcoalSkin": {
+   "textures": {
+    "D": "T_CharcoalSkin_D",
+    "N": "T_CharcoalSkin_N",
+    "ORM": "T_CharcoalSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_CharcoalHead": {
+   "textures": {
+    "D": "T_CharcoalHead_D",
+    "N": "T_CharcoalHead_N",
+    "ORM": "T_CharcoalHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_ShieldBearerSkin": {
+   "textures": {
+    "D": "T_ShieldBearerSkin_D",
+    "N": "T_ShieldBearerSkin_N",
+    "ORM": "T_ShieldBearerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_ShieldBearerHead": {
+   "textures": {
+    "D": "T_ShieldBearerHead_D",
+    "N": "T_ShieldBearerHead_N",
+    "ORM": "T_ShieldBearerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_MusketeerSkin": {
+   "textures": {
+    "D": "T_MusketeerSkin_D",
+    "N": "T_MusketeerSkin_N",
+    "ORM": "T_MusketeerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_MusketeerHead": {
+   "textures": {
+    "D": "T_MusketeerHead_D",
+    "N": "T_MusketeerHead_N",
+    "ORM": "T_MusketeerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_BomberSkin": {
+   "textures": {
+    "D": "T_BomberSkin_D",
+    "N": "T_BomberSkin_N",
+    "ORM": "T_BomberSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_BomberHead": {
+   "textures": {
+    "D": "T_BomberHead_D",
+    "N": "T_BomberHead_N",
+    "ORM": "T_BomberHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GensaiSkin": {
+   "textures": {
+    "D": "T_GensaiSkin_D",
+    "N": "T_GensaiSkin_N",
+    "ORM": "T_GensaiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_GensaiHead": {
+   "textures": {
+    "D": "T_GensaiHead_D",
+    "N": "T_GensaiHead_N",
+    "ORM": "T_GensaiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_ToothlessSkin": {
+   "textures": {
+    "D": "T_ToothlessSkin_D",
+    "N": "T_ToothlessSkin_N",
+    "ORM": "T_ToothlessSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_ToothlessHead": {
+   "textures": {
+    "D": "T_ToothlessHead_D",
+    "N": "T_ToothlessHead_N",
+    "ORM": "T_ToothlessHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_LeanSoldierSkin": {
+   "textures": {
+    "D": "T_LeanSoldierSkin_D",
+    "N": "T_LeanSoldierSkin_N",
+    "ORM": "T_LeanSoldierSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_LeanSoldierHead": {
+   "textures": {
+    "D": "T_LeanSoldierHead_D",
+    "N": "T_LeanSoldierHead_N",
+    "ORM": "T_LeanSoldierHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_MessengerSkin": {
+   "textures": {
+    "D": "T_MessengerSkin_D",
+    "N": "T_MessengerSkin_N",
+    "ORM": "T_MessengerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_MessengerHead": {
+   "textures": {
+    "D": "T_MessengerHead_D",
+    "N": "T_MessengerHead_N",
+    "ORM": "T_MessengerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SaltpeterMakerSkin": {
+   "textures": {
+    "D": "T_SaltpeterMakerSkin_D",
+    "N": "T_SaltpeterMakerSkin_N",
+    "ORM": "T_SaltpeterMakerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SaltpeterMakerHead": {
+   "textures": {
+    "D": "T_SaltpeterMakerHead_D",
+    "N": "T_SaltpeterMakerHead_N",
+    "ORM": "T_SaltpeterMakerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SuginoHeadmanSkin": {
+   "textures": {
+    "D": "T_SuginoHeadmanSkin_D",
+    "N": "T_SuginoHeadmanSkin_N",
+    "ORM": "T_SuginoHeadmanSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SuginoHeadmanHead": {
+   "textures": {
+    "D": "T_SuginoHeadmanHead_D",
+    "N": "T_SuginoHeadmanHead_N",
+    "ORM": "T_SuginoHeadmanHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SuginoVillagerSkin": {
+   "textures": {
+    "D": "T_SuginoVillagerSkin_D",
+    "N": "T_SuginoVillagerSkin_N",
+    "ORM": "T_SuginoVillagerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SuginoVillagerHead": {
+   "textures": {
+    "D": "T_SuginoVillagerHead_D",
+    "N": "T_SuginoVillagerHead_N",
+    "ORM": "T_SuginoVillagerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_KneelerSkin": {
+   "textures": {
+    "D": "T_KneelerSkin_D",
+    "N": "T_KneelerSkin_N",
+    "ORM": "T_KneelerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_KneelerHead": {
+   "textures": {
+    "D": "T_KneelerHead_D",
+    "N": "T_KneelerHead_N",
+    "ORM": "T_KneelerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_KneelerBSkin": {
+   "textures": {
+    "D": "T_KneelerBSkin_D",
+    "N": "T_KneelerBSkin_N",
+    "ORM": "T_KneelerBSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_KneelerBHead": {
+   "textures": {
+    "D": "T_KneelerBHead_D",
+    "N": "T_KneelerBHead_N",
+    "ORM": "T_KneelerBHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SentrySkin": {
+   "textures": {
+    "D": "T_SentrySkin_D",
+    "N": "T_SentrySkin_N",
+    "ORM": "T_SentrySkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SentryHead": {
+   "textures": {
+    "D": "T_SentryHead_D",
+    "N": "T_SentryHead_N",
+    "ORM": "T_SentryHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SentryBSkin": {
+   "textures": {
+    "D": "T_SentryBSkin_D",
+    "N": "T_SentryBSkin_N",
+    "ORM": "T_SentryBSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SentryBHead": {
+   "textures": {
+    "D": "T_SentryBHead_D",
+    "N": "T_SentryBHead_N",
+    "ORM": "T_SentryBHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_CaptiveSkin": {
+   "textures": {
+    "D": "T_CaptiveSkin_D",
+    "N": "T_CaptiveSkin_N",
+    "ORM": "T_CaptiveSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_CaptiveHead": {
+   "textures": {
+    "D": "T_CaptiveHead_D",
+    "N": "T_CaptiveHead_N",
+    "ORM": "T_CaptiveHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_CaptiveBSkin": {
+   "textures": {
+    "D": "T_CaptiveBSkin_D",
+    "N": "T_CaptiveBSkin_N",
+    "ORM": "T_CaptiveBSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_CaptiveBHead": {
+   "textures": {
+    "D": "T_CaptiveBHead_D",
+    "N": "T_CaptiveBHead_N",
+    "ORM": "T_CaptiveBHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_DuelistSkin": {
+   "textures": {
+    "D": "T_DuelistSkin_D",
+    "N": "T_DuelistSkin_N",
+    "ORM": "T_DuelistSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_DuelistHead": {
+   "textures": {
+    "D": "T_DuelistHead_D",
+    "N": "T_DuelistHead_N",
+    "ORM": "T_DuelistHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_AmbusherSkin": {
+   "textures": {
+    "D": "T_AmbusherSkin_D",
+    "N": "T_AmbusherSkin_N",
+    "ORM": "T_AmbusherSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_AmbusherHead": {
+   "textures": {
+    "D": "T_AmbusherHead_D",
+    "N": "T_AmbusherHead_N",
+    "ORM": "T_AmbusherHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GrapplerSkin": {
+   "textures": {
+    "D": "T_GrapplerSkin_D",
+    "N": "T_GrapplerSkin_N",
+    "ORM": "T_GrapplerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_GrapplerHead": {
+   "textures": {
+    "D": "T_GrapplerHead_D",
+    "N": "T_GrapplerHead_N",
+    "ORM": "T_GrapplerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_TwinSkin": {
+   "textures": {
+    "D": "T_TwinSkin_D",
+    "N": "T_TwinSkin_N",
+    "ORM": "T_TwinSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_TwinHead": {
+   "textures": {
+    "D": "T_TwinHead_D",
+    "N": "T_TwinHead_N",
+    "ORM": "T_TwinHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_AlinInkSkin": {
+   "textures": {
+    "D": "T_AlinInkSkin_D",
+    "N": "T_AlinInkSkin_N",
+    "ORM": "T_AlinInkSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_AlinInkHead": {
+   "textures": {
+    "D": "T_AlinInkHead_D",
+    "N": "T_AlinInkHead_N",
+    "ORM": "T_AlinInkHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GenkeiSkin": {
+   "textures": {
+    "D": "T_GenkeiSkin_D",
+    "N": "T_GenkeiSkin_N",
+    "ORM": "T_GenkeiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_GenkeiHead": {
+   "textures": {
+    "D": "T_GenkeiHead_D",
+    "N": "T_GenkeiHead_N",
+    "ORM": "T_GenkeiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GateClerkSkin": {
+   "textures": {
+    "D": "T_GateClerkSkin_D",
+    "N": "T_GateClerkSkin_N",
+    "ORM": "T_GateClerkSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_GateClerkHead": {
+   "textures": {
+    "D": "T_GateClerkHead_D",
+    "N": "T_GateClerkHead_N",
+    "ORM": "T_GateClerkHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_TownChildSkin": {
+   "textures": {
+    "D": "T_TownChildSkin_D",
+    "N": "T_TownChildSkin_N",
+    "ORM": "T_TownChildSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_TownChildHead": {
+   "textures": {
+    "D": "T_TownChildHead_D",
+    "N": "T_TownChildHead_N",
+    "ORM": "T_TownChildHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_LanternSellerSkin": {
+   "textures": {
+    "D": "T_LanternSellerSkin_D",
+    "N": "T_LanternSellerSkin_N",
+    "ORM": "T_LanternSellerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_LanternSellerHead": {
+   "textures": {
+    "D": "T_LanternSellerHead_D",
+    "N": "T_LanternSellerHead_N",
+    "ORM": "T_LanternSellerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_MonkSkin": {
+   "textures": {
+    "D": "T_MonkSkin_D",
+    "N": "T_MonkSkin_N",
+    "ORM": "T_MonkSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_MonkHead": {
+   "textures": {
+    "D": "T_MonkHead_D",
+    "N": "T_MonkHead_N",
+    "ORM": "T_MonkHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_DrummerSkin": {
+   "textures": {
+    "D": "T_DrummerSkin_D",
+    "N": "T_DrummerSkin_N",
+    "ORM": "T_DrummerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_DrummerHead": {
+   "textures": {
+    "D": "T_DrummerHead_D",
+    "N": "T_DrummerHead_N",
+    "ORM": "T_DrummerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_HigakiSkin": {
+   "textures": {
+    "D": "T_HigakiSkin_D",
+    "N": "T_HigakiSkin_N",
+    "ORM": "T_HigakiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_HigakiHead": {
+   "textures": {
+    "D": "T_HigakiHead_D",
+    "N": "T_HigakiHead_N",
+    "ORM": "T_HigakiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_RedWallSkin": {
+   "textures": {
+    "D": "T_RedWallSkin_D",
+    "N": "T_RedWallSkin_N",
+    "ORM": "T_RedWallSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_RedWallHead": {
+   "textures": {
+    "D": "T_RedWallHead_D",
+    "N": "T_RedWallHead_N",
+    "ORM": "T_RedWallHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_RedSwarmerSkin": {
+   "textures": {
+    "D": "T_RedSwarmerSkin_D",
+    "N": "T_RedSwarmerSkin_N",
+    "ORM": "T_RedSwarmerSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_RedSwarmerHead": {
+   "textures": {
+    "D": "T_RedSwarmerHead_D",
+    "N": "T_RedSwarmerHead_N",
+    "ORM": "T_RedSwarmerHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_RedLadleSkin": {
+   "textures": {
+    "D": "T_RedLadleSkin_D",
+    "N": "T_RedLadleSkin_N",
+    "ORM": "T_RedLadleSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_RedLadleHead": {
+   "textures": {
+    "D": "T_RedLadleHead_D",
+    "N": "T_RedLadleHead_N",
+    "ORM": "T_RedLadleHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SaburotaSkin": {
+   "textures": {
+    "D": "T_SaburotaSkin_D",
+    "N": "T_SaburotaSkin_N",
+    "ORM": "T_SaburotaSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SaburotaHead": {
+   "textures": {
+    "D": "T_SaburotaHead_D",
+    "N": "T_SaburotaHead_N",
+    "ORM": "T_SaburotaHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_EmbroidererSkin": {
+   "textures": {
+    "D": "T_EmbroidererSkin_D",
+    "N": "T_EmbroidererSkin_N",
+    "ORM": "T_EmbroidererSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_EmbroidererHead": {
+   "textures": {
+    "D": "T_EmbroidererHead_D",
+    "N": "T_EmbroidererHead_N",
+    "ORM": "T_EmbroidererHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_EmbroidererBSkin": {
+   "textures": {
+    "D": "T_EmbroidererBSkin_D",
+    "N": "T_EmbroidererBSkin_N",
+    "ORM": "T_EmbroidererBSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_EmbroidererBHead": {
+   "textures": {
+    "D": "T_EmbroidererBHead_D",
+    "N": "T_EmbroidererBHead_N",
+    "ORM": "T_EmbroidererBHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_EmbroidererOldSkin": {
+   "textures": {
+    "D": "T_EmbroidererOldSkin_D",
+    "N": "T_EmbroidererOldSkin_N",
+    "ORM": "T_EmbroidererOldSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_EmbroidererOldHead": {
+   "textures": {
+    "D": "T_EmbroidererOldHead_D",
+    "N": "T_EmbroidererOldHead_N",
+    "ORM": "T_EmbroidererOldHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_FerryFolkBSkin": {
+   "textures": {
+    "D": "T_FerryFolkBSkin_D",
+    "N": "T_FerryFolkBSkin_N",
+    "ORM": "T_FerryFolkBSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_FerryFolkBHead": {
+   "textures": {
+    "D": "T_FerryFolkBHead_D",
+    "N": "T_FerryFolkBHead_N",
+    "ORM": "T_FerryFolkBHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_FerryFolkCSkin": {
+   "textures": {
+    "D": "T_FerryFolkCSkin_D",
+    "N": "T_FerryFolkCSkin_N",
+    "ORM": "T_FerryFolkCSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_FerryFolkCHead": {
+   "textures": {
+    "D": "T_FerryFolkCHead_D",
+    "N": "T_FerryFolkCHead_N",
+    "ORM": "T_FerryFolkCHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_MatsukichiSkin": {
+   "textures": {
+    "D": "T_MatsukichiSkin_D",
+    "N": "T_MatsukichiSkin_N",
+    "ORM": "T_MatsukichiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_MatsukichiHead": {
+   "textures": {
+    "D": "T_MatsukichiHead_D",
+    "N": "T_MatsukichiHead_N",
+    "ORM": "T_MatsukichiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SaheiSkin": {
+   "textures": {
+    "D": "T_SaheiSkin_D",
+    "N": "T_SaheiSkin_N",
+    "ORM": "T_SaheiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_SaheiHead": {
+   "textures": {
+    "D": "T_SaheiHead_D",
+    "N": "T_SaheiHead_N",
+    "ORM": "T_SaheiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_TomekichiSkin": {
+   "textures": {
+    "D": "T_TomekichiSkin_D",
+    "N": "T_TomekichiSkin_N",
+    "ORM": "T_TomekichiSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_TomekichiHead": {
+   "textures": {
+    "D": "T_TomekichiHead_D",
+    "N": "T_TomekichiHead_N",
+    "ORM": "T_TomekichiHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_JinsukeSkin": {
+   "textures": {
+    "D": "T_JinsukeSkin_D",
+    "N": "T_JinsukeSkin_N",
+    "ORM": "T_JinsukeSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_JinsukeHead": {
+   "textures": {
+    "D": "T_JinsukeHead_D",
+    "N": "T_JinsukeHead_N",
+    "ORM": "T_JinsukeHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_MatashiroSkin": {
+   "textures": {
+    "D": "T_MatashiroSkin_D",
+    "N": "T_MatashiroSkin_N",
+    "ORM": "T_MatashiroSkin_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 80.0
+  },
+  "MI_MatashiroHead": {
+   "textures": {
+    "D": "T_MatashiroHead_D",
+    "N": "T_MatashiroHead_N",
+    "ORM": "T_MatashiroHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_SakichiNearHead": {
+   "textures": {
+    "D": "T_SakichiNearHead_D",
+    "N": "T_SakichiNearHead_N",
+    "ORM": "T_SakichiNearHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 0.88,
+   "normal_strength": 1.3,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_GenkeiNearHead": {
+   "textures": {
+    "D": "T_GenkeiNearHead_D",
+    "N": "T_GenkeiNearHead_N",
+    "ORM": "T_GenkeiNearHead_ORM"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 0.88,
+   "normal_strength": 1.3,
+   "tone_variation": 0.0,
+   "subsurface": 0.0026,
+   "kind": "skin",
+   "detail": "SkinPore",
+   "detail_tiling": 26.0
+  },
+  "MI_NearBrowGrey": {
+   "textures": {},
+   "tint": [
+    0.25,
+    0.235,
+    0.215
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.5,
+   "two_sided": true,
+   "kind": "hair",
+   "scatter": 0.32
+  },
+  "MI_NearEye": {
+   "textures": {
+    "D": "T_NearEye_D"
+   },
+   "tint": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "kind": "eye"
+  },
+  "MI_WearHemp": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.42,
+    0.4,
+    0.36
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.12,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearHempDyed": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.135,
+    0.15,
+    0.17
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearHempPale": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    1.02,
+    1.43,
+    2.2
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.22,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearLinen": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.5,
+    1.38,
+    1.12
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.05,
+    0.13,
+    0.075
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearCordIndigo": {
+   "textures": {
+    "D": "T_LinenIndigo_D",
+    "N": "T_LinenIndigo_N",
+    "ORM": "T_LinenIndigo_ORM"
+   },
+   "tint": [
+    0.085,
+    0.076,
+    0.074
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.7,
+   "tone_variation": 0.35,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearLinenIndigo": {
+   "textures": {
+    "D": "T_LinenIndigo_D",
+    "N": "T_LinenIndigo_N",
+    "ORM": "T_LinenIndigo_ORM"
+   },
+   "tint": [
+    0.122,
+    0.116,
+    0.118
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.7,
+   "tone_variation": 0.42,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothOchre": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.72,
+    0.44,
+    0.17
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothRust": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.42,
+    0.155,
+    0.085
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothGrey": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.33,
+    0.33,
+    0.33
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothBlack": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.085,
+    0.085,
+    0.095
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothPale": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.45,
+    1.44,
+    1.55
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothMoss": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.175,
+    0.185,
+    0.11
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothBrown": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.255,
+    0.165,
+    0.105
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothFadedRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.86,
+    0.255,
+    0.185
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothPlum": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.36,
+    0.17,
+    0.24
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearHempBlack": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.07,
+    0.07,
+    0.076
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearLaceMadder": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.52,
+    0.085,
+    0.05
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothAsh": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.4,
+    0.385,
+    0.35
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothUmber": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.155,
+    0.125,
+    0.1
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothSlate": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.105,
+    0.128,
+    0.14
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothLeaf": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.13,
+    0.165,
+    0.115
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothMustard": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.46,
+    0.33,
+    0.135
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothSoot": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.105,
+    0.095,
+    0.085
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearHempWhite": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.63,
+    1.0,
+    1.96
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.38,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothBanner": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.92,
+    2.16,
+    2.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothBannerDown": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.92,
+    2.16,
+    2.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearPaperStrips": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    2.3,
+    2.32,
+    2.45
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.3,
+   "tone_variation": 0.3,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearThreadRed": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.62,
+    0.055,
+    0.04
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothMist": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.3,
+    0.335,
+    0.385
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearSleevePale": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.05,
+    1.02,
+    0.96
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15,
+   "two_sided": true,
+   "kind": "edge",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearSleeveDark": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.07,
+    0.07,
+    0.08
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "two_sided": true,
+   "kind": "edge",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearHempBleached": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    1.27,
+    2.03,
+    3.92
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.8,
+   "tone_variation": 0.42,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearThreadHemp": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.92,
+    1.22,
+    1.72
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.6
+  },
+  "MI_WearClothBannerBlack": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.05,
+    0.054
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothBannerBlackDown": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.05,
+    0.054
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothNight": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.052,
+    0.078,
+    0.165
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearClothLead": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    0.2,
+    0.226,
+    0.262
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "cloth",
+   "detail": "ClothCrease",
+   "detail_tiling": 0.778
+  },
+  "MI_WearBamboo": {
+   "textures": {
+    "D": "T_Bamboo_D",
+    "N": "T_Bamboo_N",
+    "ORM": "T_Bamboo_ORM"
+   },
+   "tint": [
+    0.92,
+    0.9,
+    0.74
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.5,
+   "tone_variation": 0.35,
+   "kind": "gear"
+  },
+  "MI_WearBambooPale": {
+   "textures": {
+    "D": "T_Bamboo_D",
+    "N": "T_Bamboo_N",
+    "ORM": "T_Bamboo_ORM"
+   },
+   "tint": [
+    2.1,
+    2.0,
+    1.45
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.5,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_WearBone": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    1.15,
+    0.9,
+    0.55
+   ],
+   "roughness_scale": 0.55,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_WearBrass": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.5,
+    0.325,
+    0.135
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "kind": "gear"
+  },
+  "MI_WearClayPot": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.36,
+    0.2,
+    0.125
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "kind": "gear"
+  },
+  "MI_WearCopper": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.62,
+    0.36,
+    0.19
+   ],
+   "roughness_scale": 0.9,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "kind": "gear"
+  },
+  "MI_WearFeather": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.25,
+    1.08,
+    0.86
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.4,
+   "tone_variation": 0.85,
+   "two_sided": true,
+   "kind": "gear"
+  },
+  "MI_WearFurBrown": {
+   "textures": {},
+   "tint": [
+    0.06,
+    0.036,
+    0.022
+   ],
+   "roughness_scale": 0.75,
+   "normal_strength": 1.0,
+   "tone_variation": 0.75,
+   "two_sided": true,
+   "kind": "gear"
+  },
+  "MI_WearIronForged": {
+   "textures": {
+    "D": "T_IronForged_D",
+    "N": "T_IronForged_N",
+    "ORM": "T_IronForged_ORM"
+   },
+   "tint": [
+    0.3,
+    0.29,
+    0.28
+   ],
+   "roughness_scale": 1.35,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "kind": "gear"
+  },
+  "MI_WearLacquerBlack": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.055,
+    0.045,
+    0.04
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15,
+   "metallic": 0.0,
+   "worn": [
+    0.2,
+    0.13,
+    0.08
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLacquerBrown": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.115,
+    0.06,
+    0.034
+   ],
+   "roughness_scale": 1.55,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "metallic": 0.0,
+   "worn": [
+    0.23,
+    0.16,
+    0.1
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLacquerHat": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.052,
+    0.045,
+    0.041
+   ],
+   "roughness_scale": 4.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "metallic": 0.0,
+   "worn": [
+    0.2,
+    0.13,
+    0.08
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLacquerRed": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.3,
+    0.034,
+    0.022
+   ],
+   "roughness_scale": 1.45,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "metallic": 0.0,
+   "worn": [
+    0.085,
+    0.06,
+    0.048
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLeather": {
+   "textures": {
+    "D": "T_Hemp_D",
+    "N": "T_Hemp_N",
+    "ORM": "T_Hemp_ORM"
+   },
+   "tint": [
+    0.13,
+    0.075,
+    0.045
+   ],
+   "roughness_scale": 0.75,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "kind": "gear"
+  },
+  "MI_WearLeatherSmoked": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.335,
+    0.205,
+    0.105
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 0.4,
+   "tone_variation": 0.35,
+   "kind": "gear"
+  },
+  "MI_WearLeatherWork": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.105,
+    0.045,
+    0.021
+   ],
+   "roughness_scale": 5.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "metallic": 0.0,
+   "kind": "gear"
+  },
+  "MI_WearMatchCord": {
+   "textures": {
+    "D": "T_Rope_D",
+    "N": "T_Rope_N",
+    "ORM": "T_Rope_ORM"
+   },
+   "tint": [
+    0.86,
+    0.8,
+    0.68
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_WearPaper": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    2.3,
+    2.08,
+    1.62
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 0.35,
+   "tone_variation": 0.15,
+   "two_sided": true,
+   "kind": "gear"
+  },
+  "MI_WearPaperGlued": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.86,
+    0.73,
+    0.5
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_WearRayskinWhite": {
+   "textures": {
+    "D": "T_Linen_D",
+    "N": "T_Linen_N",
+    "ORM": "T_Linen_ORM"
+   },
+   "tint": [
+    1.6,
+    1.5,
+    1.25
+   ],
+   "roughness_scale": 0.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.0,
+   "kind": "gear"
+  },
+  "MI_WearRope": {
+   "textures": {
+    "D": "T_Rope_D",
+    "N": "T_Rope_N",
+    "ORM": "T_Rope_ORM"
+   },
+   "tint": [
+    0.62,
+    0.53,
+    0.4
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.25,
+   "kind": "gear"
+  },
+  "MI_WearSedge": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    1.1,
+    0.9,
+    0.58
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "kind": "gear"
+  },
+  "MI_WearSteelBlade": {
+   "textures": {
+    "D": "T_SteelBlade_D",
+    "N": "T_SteelBlade_N",
+    "ORM": "T_SteelBlade_ORM"
+   },
+   "tint": [
+    0.72,
+    0.73,
+    0.75
+   ],
+   "roughness_scale": 0.7,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "kind": "gear"
+  },
+  "MI_WearStrawGold": {
+   "textures": {
+    "D": "T_ThatchCut_D",
+    "N": "T_ThatchCut_N",
+    "ORM": "T_ThatchCut_ORM"
+   },
+   "tint": [
+    2.05,
+    1.72,
+    0.98
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.35,
+   "two_sided": true,
+   "vary": 0.22,
+   "kind": "gear"
+  },
+  "MI_WearWoodDark": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    0.8,
+    0.74,
+    0.68
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "kind": "gear"
+  },
+  "MI_WearWoodHandle": {
+   "textures": {
+    "D": "T_WoodDark_D",
+    "N": "T_WoodDark_N",
+    "ORM": "T_WoodDark_ORM"
+   },
+   "tint": [
+    1.45,
+    1.12,
+    0.8
+   ],
+   "roughness_scale": 0.8,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_WearWoodPale": {
+   "textures": {
+    "D": "T_WoodGrey_D",
+    "N": "T_WoodGrey_N",
+    "ORM": "T_WoodGrey_ORM"
+   },
+   "tint": [
+    1.75,
+    1.4,
+    1.02
+   ],
+   "roughness_scale": 1.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.22,
+   "kind": "gear"
+  },
+  "MI_WearLacquerRedOld": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.8,
+    0.15,
+    0.1
+   ],
+   "roughness_scale": 3.9,
+   "normal_strength": 1.0,
+   "tone_variation": 0.45,
+   "metallic": 0.0,
+   "worn": [
+    0.125,
+    0.078,
+    0.055
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLacquerRedPale": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.98,
+    0.345,
+    0.24
+   ],
+   "roughness_scale": 4.6,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "metallic": 0.0,
+   "worn": [
+    0.17,
+    0.12,
+    0.09
+   ],
+   "kind": "gear"
+  },
+  "MI_WearLacquerBare": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.62,
+    0.52,
+    0.43
+   ],
+   "roughness_scale": 5.0,
+   "normal_strength": 1.0,
+   "tone_variation": 0.42,
+   "metallic": 0.0,
+   "worn": [
+    0.165,
+    0.145,
+    0.12
+   ],
+   "kind": "gear"
+  },
+  "MI_WearIronBare": {
+   "textures": {
+    "D": "T_IronForged_D",
+    "N": "T_IronForged_N",
+    "ORM": "T_IronForged_ORM"
+   },
+   "tint": [
+    1.3,
+    1.1,
+    0.92
+   ],
+   "roughness_scale": 0.92,
+   "normal_strength": 1.0,
+   "tone_variation": 0.62,
+   "metallic": 0.72,
+   "worn": [
+    0.12,
+    0.052,
+    0.024
+   ],
+   "kind": "gear"
+  },
+  "MI_WearGourd": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    0.66,
+    0.36,
+    0.135
+   ],
+   "roughness_scale": 0.62,
+   "normal_strength": 0.25,
+   "tone_variation": 0.35,
+   "kind": "gear"
+  },
+  "MI_MaskLacquerRed": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.3,
+    0.034,
+    0.022
+   ],
+   "roughness_scale": 1.45,
+   "normal_strength": 1.0,
+   "tone_variation": 0.3,
+   "metallic": 0.0,
+   "worn": [
+    0.085,
+    0.06,
+    0.048
+   ],
+   "kind": "gear"
+  },
+  "MI_MaskLacquerBlack": {
+   "textures": {
+    "D": "T_Lacquer_D",
+    "N": "T_Lacquer_N",
+    "ORM": "T_Lacquer_ORM"
+   },
+   "tint": [
+    0.055,
+    0.045,
+    0.04
+   ],
+   "roughness_scale": 1.5,
+   "normal_strength": 1.0,
+   "tone_variation": 0.15,
+   "metallic": 0.0,
+   "worn": [
+    0.2,
+    0.13,
+    0.08
+   ],
+   "kind": "gear"
+  },
+  "MI_MaskIronForged": {
+   "textures": {
+    "D": "T_IronForged_D",
+    "N": "T_IronForged_N",
+    "ORM": "T_IronForged_ORM"
+   },
+   "tint": [
+    0.3,
+    0.29,
+    0.28
+   ],
+   "roughness_scale": 1.35,
+   "normal_strength": 1.0,
+   "tone_variation": 0.1,
+   "kind": "gear"
+  },
+  "MI_MaskBone": {
+   "textures": {
+    "D": "T_PlasterAged_D",
+    "N": "T_PlasterAged_N",
+    "ORM": "T_PlasterAged_ORM"
+   },
+   "tint": [
+    1.15,
+    0.9,
+    0.55
+   ],
+   "roughness_scale": 0.55,
+   "normal_strength": 1.0,
+   "tone_variation": 0.2,
+   "kind": "gear"
+  },
+  "MI_MaskHairWhite": {
+   "textures": {},
+   "tint": [
+    0.42,
+    0.39,
+    0.34
+   ],
+   "roughness_scale": 0.65,
+   "normal_strength": 1.0,
+   "tone_variation": 0.4,
+   "two_sided": true,
+   "kind": "gear"
+  }
+ }
+}

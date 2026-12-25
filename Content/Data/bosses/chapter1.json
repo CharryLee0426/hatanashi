@@ -1,0 +1,31 @@
+{
+  "bosses": [
+    {
+      "id": "boss_gonzo", "displayName": "鬼面", "title": "无旗军组头",
+      "counterHint": "冲锋收不住脚。引他撞上柱子，枪扎进去拔不出来，那时再近身。",
+      "maxHealth": 680, "maxPosture": 240, "maxStamina": 100, "moveSpeed": 3.4, "radius": 0.5, "turnDegreesPerSecond": 170,
+      "postureRegenPerSecond": 6, "staminaRegenPerSecond": 25, "parryWindow": 0, "staggerTicks": 20, "brokenTicks": 130,
+      "dodgeTicks": 28, "dodgeIFrameStart": 0, "dodgeIFrames": 22, "dodgeDistance": 4.4, "dodgeCost": 20,
+      "summon": {"enemyId": "enemy_ashigaru_swarmer", "count": 2},
+      "phases": [
+        {"healthBelow": 1.0, "mechanic": "spear_stuck", "tempo": 1.0,
+          "moves": ["move_gonzo_thrust", "move_gonzo_smash", "move_gonzo_sweep", "move_gonzo_charge"]},
+        {"healthBelow": 0.66, "mechanic": "charge_feint", "tempo": 1.2,
+          "moves": ["move_gonzo_thrust", "move_gonzo_thrust_again", "move_gonzo_smash", "move_gonzo_sweep", "move_gonzo_charge", "move_gonzo_quick_charge", "move_gonzo_feint"]},
+        {"healthBelow": 0.33, "mechanic": "call_ashigaru", "tempo": 1.35,
+          "moves": ["move_gonzo_thrust", "move_gonzo_thrust_again", "move_gonzo_smash", "move_gonzo_sweep", "move_gonzo_charge", "move_gonzo_quick_charge", "move_gonzo_feint", "move_gonzo_call"]}
+      ],
+      "moves": [
+        {"id": "move_gonzo_thrust", "role": "strike", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "cancelFrom": 8, "range": 3.4, "arcDegrees": 18, "lunge": 0.6, "damage": 11, "postureDamage": 16, "hitstop": 5, "telegraph": "normal", "next": "move_gonzo_thrust_again"},
+        {"id": "move_gonzo_thrust_again", "role": "follow_up", "startup": 26, "tracking": 14, "active": 4, "recovery": 40, "range": 3.4, "arcDegrees": 18, "lunge": 0.8, "damage": 11, "postureDamage": 16, "hitstop": 5, "telegraph": "normal"},
+        {"id": "move_gonzo_smash", "role": "strike", "startup": 46, "tracking": 28, "active": 4, "recovery": 54, "range": 3.0, "arcDegrees": 30, "lunge": 0.4, "damage": 22, "postureDamage": 40, "hitstop": 9, "telegraph": "unparryable"},
+        {"id": "move_gonzo_sweep", "role": "strike", "startup": 42, "active": 6, "recovery": 46, "range": 3.0, "arcDegrees": 220, "damage": 16, "postureDamage": 24, "hitstop": 8, "telegraph": "undodgeable"},
+        {"id": "move_gonzo_charge", "role": "charge", "startup": 52, "tracking": 40, "active": 30, "recovery": 44, "range": 2.2, "arcDegrees": 20, "lunge": 9.0, "damage": 25, "postureDamage": 50, "hitstop": 10, "telegraph": "charge"},
+        {"id": "move_gonzo_quick_charge", "role": "feinted_charge", "startup": 42, "tracking": 30, "active": 30, "recovery": 44, "range": 2.2, "arcDegrees": 20, "lunge": 9.0, "damage": 25, "postureDamage": 50, "hitstop": 10, "telegraph": "charge"},
+        {"id": "move_gonzo_feint", "role": "feint", "startup": 30, "tracking": 30, "active": 1, "recovery": 9, "range": 0.1, "arcDegrees": 1, "damage": 0, "postureDamage": 0, "hitstop": 0, "telegraph": "charge"},
+        {"id": "move_gonzo_stuck", "role": "stuck", "startup": 1, "active": 1, "recovery": 165, "range": 0.1, "arcDegrees": 1, "damage": 0, "postureDamage": 0, "hitstop": 0, "telegraph": "none"},
+        {"id": "move_gonzo_call", "role": "call", "startup": 42, "active": 6, "recovery": 24, "range": 0.1, "arcDegrees": 1, "damage": 0, "postureDamage": 0, "hitstop": 0, "telegraph": "none"}
+      ]
+    }
+  ]
+}

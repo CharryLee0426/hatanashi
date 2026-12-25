@@ -1,0 +1,26 @@
+{
+  "boons": [
+    {"id": "boon_clean_edge", "name": "净刃", "school": "月刃", "rarity": 0, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_window",
+      "description": "弹刀的时机放宽 0.05 秒，带着借刃时放宽不了。弹刀成功时，对方再受 10 点架势伤害，首领除外。"},
+    {"id": "boon_answering_cut", "name": "还刃", "school": "月刃", "rarity": 0, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_answer",
+      "description": "弹刀成功后 0.75 秒内，你出的第一刀伤害提高 50%。这一刀打空了也算用掉。"},
+    {"id": "boon_sheath_breath", "name": "纳息", "school": "月刃", "rarity": 0, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_stamina",
+      "description": "每次弹刀成功，恢复 12 点气力，弹开箭也算。气力回满还有余的，再恢复 2 点生命，每间房至多 8 点。"},
+    {"id": "boon_moon_pair", "name": "分月", "school": "月刃", "rarity": 1, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_two_men",
+      "description": "1.5 秒内先后弹开两个不同的人，两人各再受 40 点架势伤害。弹开箭不算。两人若共用一条架势，只加一次。"},
+    {"id": "boon_arrow_turn", "name": "回矢", "school": "月刃", "rarity": 1, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_turns_arrow",
+      "description": "弹开的箭飞回射手身上，伤害和架势伤害都是原来的 4 倍，对首领不加倍。铁炮的弹丸弹不开，绳子弹开了只会落地。"},
+    {"id": "boon_still_water", "name": "止水", "school": "月刃", "rarity": 1, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_after_stillness",
+      "description": "连续 0.75 秒不攻击也不闪避，下一次举刀时，弹刀的时机放宽到 0.25 秒，带着借刃时放宽不了；这一次弹开的人，再受 35 点架势伤害，首领除外。走动不要紧。"},
+    {"id": "boon_moon_debt", "name": "借刃", "school": "月刃", "rarity": 2, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_debt",
+      "description": "弹刀的时机缩短到 0.13 秒，别的恩赐也放宽不了。弹刀成功时，对方再受架势上限 75% 的架势伤害，首领是 8%。"},
+    {"id": "boon_half_moon", "name": "半月", "school": "月刃", "rarity": 2, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_break_sweep",
+      "description": "敌人被你弹到破势后，对他的重击变成 180 度的横扫，伤害翻倍，对首领不加倍。"},
+    {"id": "boon_red_edge", "name": "赤刃", "school": "怨火", "rarity": 2, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "parry_low_health",
+      "description": "生命不高于上限的 35% 时，弹刀造成的架势伤害提高 80%。"},
+    {"id": "boon_thirty_seven", "name": "三十七步", "school": "地藏", "rarity": 3, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "steps_ward",
+      "description": "打斗中每走满 37 米，下一次受到的攻击完全无效，随后重新数起，每间房至多 2 次。格挡住的攻击也会用掉它，弹开和闪开的不会。走过的路带进下一间房，闪避和被撞开的路不算。"},
+    {"id": "boon_unplaned_stake", "name": "未刨之桩", "school": "地藏", "rarity": 3, "minRank": "samurai", "fromChapterId": "ch3", "behaviour": "first_break_stamina",
+      "description": "每间房第一次要被打到破势时，你不会破势，架势清空，改为失去 40 点气力。对首领，你正在出招时不算。"}
+  ]
+}

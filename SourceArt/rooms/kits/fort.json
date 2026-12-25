@@ -1,0 +1,1047 @@
+{
+ "SM_RoomBambooMid_A": {
+  "pivot": "culm on the ground",
+  "posts": [],
+  "triangles": [
+   2826
+  ],
+  "size_m": [
+   3.878,
+   4.115,
+   11.927
+  ],
+  "min_m": [
+   -2.16,
+   -1.272,
+   -0.345
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomBambooMid_B": {
+  "pivot": "culm on the ground",
+  "posts": [],
+  "triangles": [
+   2436
+  ],
+  "size_m": [
+   4.46,
+   4.293,
+   9.431
+  ],
+  "min_m": [
+   -1.265,
+   -2.467,
+   -0.27
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomBambooMid_C": {
+  "pivot": "culm on the ground",
+  "posts": [],
+  "triangles": [
+   2910
+  ],
+  "size_m": [
+   4.189,
+   4.401,
+   13.532
+  ],
+  "min_m": [
+   -1.616,
+   -1.897,
+   -0.39
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomBambooStump_A": {
+  "pivot": "first culm on the ground",
+  "posts": [],
+  "triangles": [
+   1332
+  ],
+  "size_m": [
+   0.596,
+   0.371,
+   0.903
+  ],
+  "min_m": [
+   -0.228,
+   -0.06,
+   -0.102
+  ],
+  "materials": [
+   "MI_RoomBambooGreen"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomBamboo_A": {
+  "pivot": "culm on the ground",
+  "posts": [
+   [
+    -0.02,
+    0.057,
+    0.116
+   ]
+  ],
+  "triangles": [
+   7244
+  ],
+  "size_m": [
+   3.878,
+   4.115,
+   11.927
+  ],
+  "min_m": [
+   -2.16,
+   -1.272,
+   -0.345
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomBamboo_B": {
+  "pivot": "culm on the ground",
+  "posts": [
+   [
+    0.065,
+    -0.04,
+    0.113
+   ]
+  ],
+  "triangles": [
+   6020
+  ],
+  "size_m": [
+   4.46,
+   4.293,
+   9.431
+  ],
+  "min_m": [
+   -1.265,
+   -2.467,
+   -0.27
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomBamboo_C": {
+  "pivot": "culm on the ground",
+  "posts": [
+   [
+    0.029,
+    0.03,
+    0.128
+   ]
+  ],
+  "triangles": [
+   7820
+  ],
+  "size_m": [
+   4.189,
+   4.401,
+   13.532
+  ],
+  "min_m": [
+   -1.616,
+   -1.897,
+   -0.39
+  ],
+  "materials": [
+   "MI_RoomBambooGreen",
+   "MI_RoomBambooLeaf"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomBridge_A": {
+  "pivot": "middle of the deck surface, along X",
+  "posts": [],
+  "triangles": [
+   11432
+  ],
+  "size_m": [
+   6.414,
+   2.395,
+   0.545
+  ],
+  "min_m": [
+   -3.205,
+   -1.197,
+   -0.39
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodGrey",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomBush_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   750
+  ],
+  "size_m": [
+   2.166,
+   2.194,
+   1.404
+  ],
+  "min_m": [
+   -1.112,
+   -1.131,
+   -0.513
+  ],
+  "materials": [
+   "MI_RoomBushLeaf",
+   "MI_BarkCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarFar_A": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   2752
+  ],
+  "size_m": [
+   7.227,
+   7.324,
+   17.678
+  ],
+  "min_m": [
+   -3.453,
+   -3.781,
+   -0.161
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarFar_B": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   2632
+  ],
+  "size_m": [
+   7.92,
+   7.902,
+   21.703
+  ],
+  "min_m": [
+   -3.968,
+   -4.209,
+   -0.165
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarFar_C": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   2200
+  ],
+  "size_m": [
+   6.326,
+   6.283,
+   11.232
+  ],
+  "min_m": [
+   -2.975,
+   -3.276,
+   -0.156
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarMid_A": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   7252
+  ],
+  "size_m": [
+   6.874,
+   7.082,
+   17.594
+  ],
+  "min_m": [
+   -3.389,
+   -3.585,
+   -0.162
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarMid_B": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   6832
+  ],
+  "size_m": [
+   7.404,
+   7.514,
+   21.621
+  ],
+  "min_m": [
+   -3.686,
+   -4.001,
+   -0.166
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCedarMid_C": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   5820
+  ],
+  "size_m": [
+   5.967,
+   6.135,
+   11.124
+  ],
+  "min_m": [
+   -2.864,
+   -3.241,
+   -0.158
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_LeafCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCurtain_A": {
+  "pivot": "left pole on the ground, along +X",
+  "posts": [],
+  "triangles": [
+   16492
+  ],
+  "size_m": [
+   4.115,
+   0.177,
+   2.434
+  ],
+  "min_m": [
+   -0.049,
+   -0.057,
+   -0.353
+  ],
+  "materials": [
+   "MI_Linen",
+   "MI_WoodDark",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomDrum_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   18236
+  ],
+  "size_m": [
+   1.8,
+   1.0,
+   2.062
+  ],
+  "min_m": [
+   -0.9,
+   -0.499,
+   -0.004
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_RoomHide",
+   "MI_RoomHideBeaten",
+   "MI_IronForged"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomEarthWall_A": {
+  "pivot": "left end on the ground, along +X",
+  "posts": [],
+  "triangles": [
+   20840
+  ],
+  "size_m": [
+   4.678,
+   1.023,
+   3.012
+  ],
+  "min_m": [
+   -0.337,
+   -0.517,
+   -0.2
+  ],
+  "materials": [
+   "MI_RoomMudFresh",
+   "MI_Stone",
+   "MI_RoomLogFresh",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomFern_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   336
+  ],
+  "size_m": [
+   0.991,
+   0.981,
+   0.356
+  ],
+  "min_m": [
+   -0.485,
+   -0.506,
+   -0.083
+  ],
+  "materials": [
+   "MI_RoomBushLeaf",
+   "MI_BarkCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomFortGate_A": {
+  "pivot": "threshold centre on the ground, outside to -Y",
+  "posts": [
+   [
+    -2.05,
+    0.0,
+    0.35
+   ],
+   [
+    -2.05,
+    1.825,
+    0.225
+   ],
+   [
+    2.05,
+    0.0,
+    0.35
+   ],
+   [
+    2.05,
+    1.825,
+    0.225
+   ]
+  ],
+  "triangles": [
+   43375
+  ],
+  "size_m": [
+   7.003,
+   3.396,
+   6.222
+  ],
+  "min_m": [
+   -3.502,
+   -1.076,
+   -0.501
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Stone",
+   "MI_WoodPale",
+   "MI_WoodGrey",
+   "MI_WoodDark",
+   "MI_IronForged",
+   "MI_Rope",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 7
+ },
+ "SM_RoomKiln_A": {
+  "pivot": "centre on the ground, mouth to -Y",
+  "posts": [],
+  "triangles": [
+   21870
+  ],
+  "size_m": [
+   3.47,
+   3.63,
+   2.158
+  ],
+  "min_m": [
+   -1.722,
+   -1.905,
+   -0.103
+  ],
+  "materials": [
+   "MI_MudWall",
+   "MI_WoodCharred",
+   "MI_RoomMudFresh",
+   "MI_Stone",
+   "MI_Embers"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomLadder_A": {
+  "pivot": "foot, leaning to +Y",
+  "posts": [
+   [
+    0.0,
+    0.275,
+    0.325
+   ]
+  ],
+  "triangles": [
+   13084
+  ],
+  "size_m": [
+   0.541,
+   0.601,
+   3.209
+  ],
+  "min_m": [
+   -0.271,
+   -0.027,
+   -0.006
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomLeafLitter_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   760
+  ],
+  "size_m": [
+   1.815,
+   1.73,
+   0.079
+  ],
+  "min_m": [
+   -0.868,
+   -0.858,
+   -0.024
+  ],
+  "materials": [
+   "MI_LeafAutumn",
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomLeanTo_A": {
+  "pivot": "centre on the ground, open to -Y",
+  "posts": [
+   [
+    -2.0,
+    -1.3,
+    0.09
+   ],
+   [
+    0.0,
+    -1.3,
+    0.09
+   ],
+   [
+    2.0,
+    -1.3,
+    0.09
+   ]
+  ],
+  "triangles": [
+   22888
+  ],
+  "size_m": [
+   5.101,
+   4.344,
+   3.122
+  ],
+  "min_m": [
+   -2.535,
+   -2.21,
+   -0.305
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_Rope",
+   "MI_ThatchWeathered",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 8
+ },
+ "SM_RoomLogPile_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [],
+  "triangles": [
+   7232
+  ],
+  "size_m": [
+   4.381,
+   2.323,
+   1.422
+  ],
+  "min_m": [
+   -2.191,
+   -1.161,
+   -0.303
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_RoomLogFresh",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPalisade_A": {
+  "pivot": "left end on the ground, along +X, rails to +Y",
+  "posts": [],
+  "triangles": [
+   7519
+  ],
+  "size_m": [
+   2.066,
+   0.397,
+   3.5
+  ],
+  "min_m": [
+   -0.024,
+   -0.131,
+   -0.452
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPalisade_B": {
+  "pivot": "as A, two logs broken off",
+  "posts": [],
+  "triangles": [
+   7149
+  ],
+  "size_m": [
+   2.081,
+   0.403,
+   3.621
+  ],
+  "min_m": [
+   -0.037,
+   -0.137,
+   -0.454
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPersimmon_A": {
+  "pivot": "trunk on the ground",
+  "posts": [
+   [
+    -0.089,
+    -0.13,
+    0.301
+   ]
+  ],
+  "triangles": [
+   16717
+  ],
+  "size_m": [
+   3.314,
+   4.277,
+   4.176
+  ],
+  "min_m": [
+   -2.287,
+   -2.461,
+   -0.181
+  ],
+  "materials": [
+   "MI_BarkZelkova",
+   "MI_RoomPersimmon",
+   "MI_LeafAutumn"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPitFrame_A": {
+  "pivot": "centre of the floor, spans X",
+  "posts": [
+   [
+    -1.18,
+    0.0,
+    0.15
+   ],
+   [
+    1.18,
+    0.0,
+    0.15
+   ]
+  ],
+  "triangles": [
+   2528
+  ],
+  "size_m": [
+   2.907,
+   1.24,
+   2.576
+  ],
+  "min_m": [
+   -1.456,
+   -0.62,
+   -0.253
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomPitFrame_B": {
+  "pivot": "as A, without the boards",
+  "posts": [
+   [
+    -1.18,
+    0.0,
+    0.15
+   ],
+   [
+    1.18,
+    0.0,
+    0.15
+   ]
+  ],
+  "triangles": [
+   1044
+  ],
+  "size_m": [
+   2.904,
+   0.228,
+   2.547
+  ],
+  "min_m": [
+   -1.451,
+   -0.116,
+   -0.257
+  ],
+  "materials": [
+   "MI_WoodDark"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomPost_A": {
+  "pivot": "centre on the ground",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.26
+   ]
+  ],
+  "triangles": [
+   8712
+  ],
+  "size_m": [
+   1.048,
+   1.048,
+   5.703
+  ],
+  "min_m": [
+   -0.521,
+   -0.523,
+   -0.503
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Rope",
+   "MI_WoodPale",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPost_B": {
+  "pivot": "centre on the ground",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.333
+   ]
+  ],
+  "triangles": [
+   9232
+  ],
+  "size_m": [
+   1.175,
+   1.177,
+   7.104
+  ],
+  "min_m": [
+   -0.586,
+   -0.59,
+   -0.502
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Rope",
+   "MI_WoodPale",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomPost_C": {
+  "pivot": "centre on the ground",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.208
+   ]
+  ],
+  "triangles": [
+   4496
+  ],
+  "size_m": [
+   0.461,
+   0.46,
+   2.603
+  ],
+  "min_m": [
+   -0.231,
+   -0.229,
+   -0.501
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Rope",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomSasa_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   456
+  ],
+  "size_m": [
+   1.274,
+   1.283,
+   0.51
+  ],
+  "min_m": [
+   -0.569,
+   -0.569,
+   -0.127
+  ],
+  "materials": [
+   "MI_RoomBambooLeaf",
+   "MI_BarkCedar"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomShield_A": {
+  "pivot": "centre on the ground, front to -Y",
+  "posts": [],
+  "triangles": [
+   1860
+  ],
+  "size_m": [
+   0.934,
+   0.817,
+   1.474
+  ],
+  "min_m": [
+   -0.466,
+   -0.016,
+   -0.012
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodDark"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomSpearRack_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   4264
+  ],
+  "size_m": [
+   2.505,
+   0.832,
+   3.445
+  ],
+  "min_m": [
+   -1.252,
+   -0.437,
+   -0.012
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_WoodHandle",
+   "MI_SteelBlade",
+   "MI_LacquerBlack"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomSpikes_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [],
+  "triangles": [
+   6180
+  ],
+  "size_m": [
+   2.41,
+   1.11,
+   1.267
+  ],
+  "min_m": [
+   -1.205,
+   -0.555,
+   -0.03
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomStrawMan_A": {
+  "pivot": "post on the ground",
+  "posts": [
+   [
+    0.0,
+    0.0,
+    0.19
+   ]
+  ],
+  "triangles": [
+   5892
+  ],
+  "size_m": [
+   1.043,
+   0.711,
+   2.201
+  ],
+  "min_m": [
+   -0.522,
+   -0.395,
+   -0.401
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_StrawGold",
+   "MI_WoodCharred",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomTower_A": {
+  "pivot": "centre on the ground, ladder to -Y",
+  "posts": [
+   [
+    -1.3,
+    -1.3,
+    0.379
+   ],
+   [
+    -1.3,
+    1.3,
+    0.379
+   ],
+   [
+    1.3,
+    -1.3,
+    0.379
+   ],
+   [
+    1.3,
+    1.3,
+    0.379
+   ]
+  ],
+  "triangles": [
+   28844
+  ],
+  "size_m": [
+   3.696,
+   4.228,
+   7.7
+  ],
+  "min_m": [
+   -1.847,
+   -2.391,
+   -0.414
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Stone",
+   "MI_WoodPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 6
+ },
+ "SM_RoomTrunk_A": {
+  "pivot": "middle of its axis, along X",
+  "posts": [],
+  "triangles": [
+   6476
+  ],
+  "size_m": [
+   13.558,
+   2.819,
+   1.852
+  ],
+  "min_m": [
+   -7.046,
+   -1.175,
+   -0.37
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 2
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "boons": [
+    {"id": "boon_long_drum", "name": "长鼓", "school": "军配", "rarity": 0, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_long",
+      "description": "下令突击时，上来的人缠住敌人 13 秒，原来是 7 秒。"},
+    {"id": "boon_double_shield", "name": "叠盾", "school": "军配", "rarity": 1, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_shields",
+      "description": "下令护卫时，每面竹束能替你挡 4 下，原来是 2 下，还多立 2.5 秒；只要有一面立到最后，这次令就还给你。首领在场时只多挡，不多立，令也不还。"},
+    {"id": "boon_second_rank", "name": "二列", "school": "军配", "rarity": 1, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_second",
+      "description": "下令齐射时，头一轮响过 0.67 秒再放一轮，伤害和架势伤害减半。首领会闪开第二轮。"},
+    {"id": "boon_called_name", "name": "应名", "school": "军配", "rarity": 1, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_answer",
+      "description": "生命不高于上限的 40% 时下令，恢复 15 点生命，首领在场时是 8 点，每间房只有一次。"},
+    {"id": "boon_spare_men", "name": "惜兵", "school": "军配", "rarity": 0, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_spare",
+      "description": "听你令的人撑不住时自己退下，不会死。突击和护卫的人在场时，你受到的伤害降低 25%，首领在场时是 10%。"},
+    {"id": "boon_walk_alone", "name": "独行", "school": "军配", "rarity": 1, "minRank": "taisho", "fromChapterId": "ch5", "behaviour": "order_alone",
+      "description": "没有下过令就打完一间房，能下的令多 1 次，至多攒到 6 次。令攒满了 6 次，在这间房里又没有下过时，你命中敌人的伤害提高 35%，受到的伤害降低 15%。首领在场时不必攒满，只提高伤害，提高 10%。"}
+  ]
+}

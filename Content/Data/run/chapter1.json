@@ -1,0 +1,41 @@
+{
+  "chapters": [
+    {
+      "id": "ch1",
+      "name": "无名之村",
+      "bossId": "boss_gonzo",
+      "startRank": "peasant",
+      "promotesTo": "ashigaru",
+      "roomsBeforeBoss": 8,
+      "firstRoom": "room_ch1_burnt_paddy",
+      "hubClues": ["clue_ch1_nun_hint"],
+      "rooms": [
+        {"id": "room_ch1_burnt_paddy", "name": "焦田", "kind": "combat", "depthMin": 1, "depthMax": 2, "threatBudget": 3, "enemies": ["enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_village_gate", "name": "倒塌的村门", "kind": "combat", "depthMin": 1, "depthMax": 2, "threatBudget": 4, "enemies": ["enemy_ashigaru_swarmer", "enemy_spear_wall"]},
+        {"id": "room_ch1_threshing_floor", "name": "打谷场", "kind": "combat", "depthMin": 1, "depthMax": 2, "threatBudget": 4, "enemies": ["enemy_ashigaru_swarmer", "enemy_archer"]},
+        {"id": "room_ch1_burning_lane", "name": "火巷", "kind": "combat", "depthMin": 2, "depthMax": 2, "threatBudget": 4, "enemies": ["enemy_spear_wall", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_headman_yard", "name": "名主宅院", "kind": "combat", "depthMin": 2, "depthMax": 2, "threatBudget": 4, "enemies": ["enemy_ashigaru_swarmer", "enemy_spear_wall"]},
+        {"id": "room_ch1_sister_house", "name": "阿铃的屋子", "kind": "story", "depthMin": 1, "depthMax": 2, "threatBudget": 3, "enemies": ["enemy_ashigaru_swarmer"], "clueFlags": ["clue_ch1_well_rope"]},
+
+        {"id": "room_ch1_supply_road", "name": "山间辎重道", "kind": "combat", "depthMin": 3, "depthMax": 5, "threatBudget": 6, "enemies": ["enemy_spear_wall", "enemy_archer"]},
+        {"id": "room_ch1_bamboo_path", "name": "竹林小径", "kind": "combat", "depthMin": 3, "depthMax": 5, "threatBudget": 6, "enemies": ["enemy_archer", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_river_ford", "name": "山溪浅滩", "kind": "combat", "depthMin": 4, "depthMax": 5, "threatBudget": 5, "enemies": ["enemy_charger", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_temple_ruin", "name": "烧毁的菩提寺", "kind": "story", "depthMin": 3, "depthMax": 5, "threatBudget": 5, "enemies": ["enemy_archer", "enemy_ashigaru_swarmer"], "clueFlags": ["clue_ch1_jizo_facing"]},
+        {"id": "room_ch1_captive_cart", "name": "押送村民的囚车", "kind": "elite", "depthMin": 4, "depthMax": 5, "threatBudget": 6, "enemies": ["enemy_spear_wall", "enemy_charger", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_roadside_shrine", "name": "路边小祠", "kind": "rest", "depthMin": 3, "depthMax": 5, "threatBudget": 0},
+
+        {"id": "room_ch1_palisade", "name": "新筑的木栅", "kind": "combat", "depthMin": 6, "depthMax": 7, "threatBudget": 8, "enemies": ["enemy_spear_wall", "enemy_archer", "enemy_charger"]},
+        {"id": "room_ch1_quarry", "name": "采石场", "kind": "combat", "depthMin": 6, "depthMax": 7, "threatBudget": 7, "enemies": ["enemy_charger", "enemy_spear_wall"]},
+        {"id": "room_ch1_drill_ground", "name": "校场", "kind": "elite", "depthMin": 6, "depthMax": 7, "threatBudget": 8, "enemies": ["enemy_charger", "enemy_archer", "enemy_spear_wall"]},
+        {"id": "room_ch1_peddler", "name": "逃难的行商", "kind": "shop", "depthMin": 6, "depthMax": 7, "threatBudget": 0},
+
+        {"id": "room_ch1_fort_gate", "name": "鬼砦砦门", "kind": "combat", "depthMin": 8, "depthMax": 8, "threatBudget": 8, "enemies": ["enemy_spear_wall", "enemy_archer", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_fort_ditch", "name": "砦门前的壕沟", "kind": "combat", "depthMin": 8, "depthMax": 8, "threatBudget": 7, "enemies": ["enemy_charger", "enemy_ashigaru_swarmer"]},
+        {"id": "room_ch1_charcoal_hut", "name": "砦门外的炭棚", "kind": "rest", "depthMin": 8, "depthMax": 8, "threatBudget": 0},
+
+        {"id": "room_ch1_dry_well", "name": "枯井下的地藏", "kind": "hidden", "depthMin": 2, "depthMax": 8, "threatBudget": 6, "enemies": ["enemy_spear_wall", "enemy_archer", "enemy_ashigaru_swarmer"], "clueFlags": ["clue_ch1_jizo_facing", "clue_ch1_well_rope", "clue_ch1_nun_hint"], "requiresFlag": "flag_ch1_well_open"},
+        {"id": "room_ch1_gonzo_camp", "name": "鬼面本阵", "kind": "boss", "depthMin": 9, "depthMax": 9, "threatBudget": 0, "posts": 10}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+ "SM_RoomRoadBales_A": {
+  "pivot": "centre on the ground, the row along X, the ends of the bales to -Y and +Y",
+  "posts": [],
+  "triangles": [
+   114564
+  ],
+  "size_m": [
+   2.248,
+   1.649,
+   1.234
+  ],
+  "min_m": [
+   -1.134,
+   -0.82,
+   -0.029
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_StrawGold",
+   "MI_Rope",
+   "MI_ThatchCut"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadBales_B": {
+  "pivot": "centre on the ground, the row along X, the ends of the bales to -Y and +Y",
+  "posts": [],
+  "triangles": [
+   90104
+  ],
+  "size_m": [
+   1.843,
+   1.67,
+   1.244
+  ],
+  "min_m": [
+   -0.932,
+   -0.836,
+   -0.018
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_StrawGold",
+   "MI_Rope",
+   "MI_ThatchCut",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadGateLeaf_A": {
+  "pivot": "pivot on the ground, along +X, outside to -Y",
+  "posts": [],
+  "triangles": [
+   5196
+  ],
+  "size_m": [
+   1.687,
+   0.527,
+   2.724
+  ],
+  "min_m": [
+   -0.217,
+   -0.33,
+   -0.114
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_WoodGrey",
+   "MI_IronRust",
+   "MI_Stone",
+   "MI_RoomOil"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadKeg_A": {
+  "pivot": "centre on the ground, along X, the open end to +X, the painting up on both sides",
+  "posts": [],
+  "triangles": [
+   4270
+  ],
+  "size_m": [
+   1.105,
+   0.798,
+   0.655
+  ],
+  "min_m": [
+   -0.33,
+   -0.532,
+   -0.116
+  ],
+  "materials": [
+   "MI_LimeStave",
+   "MI_LimeBamboo",
+   "MI_ClothRed",
+   "MI_LimeWhite",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadLantern_A": {
+  "pivot": "foot of the cane, the lantern hangs to +X",
+  "posts": [],
+  "triangles": [
+   4520
+  ],
+  "size_m": [
+   0.468,
+   0.23,
+   1.561
+  ],
+  "min_m": [
+   -0.128,
+   -0.115,
+   -0.18
+  ],
+  "materials": [
+   "MI_Bamboo",
+   "MI_Rope",
+   "MI_RoomLanternPaper",
+   "MI_WoodDark",
+   "MI_IronForged",
+   "MI_Stone"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRoadMat_A": {
+  "pivot": "centre on the ground, along X; nothing solid",
+  "posts": [],
+  "triangles": [
+   2920
+  ],
+  "size_m": [
+   1.801,
+   1.028,
+   0.059
+  ],
+  "min_m": [
+   -0.901,
+   -0.514,
+   -0.026
+  ],
+  "materials": [
+   "MI_ThatchCut",
+   "MI_Rope",
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRoadMatch_A": {
+  "pivot": "cleft of the tree, the cord hangs before -Y",
+  "posts": [],
+  "triangles": [
+   456
+  ],
+  "size_m": [
+   0.04,
+   0.094,
+   0.264
+  ],
+  "min_m": [
+   -0.016,
+   -0.042,
+   -0.235
+  ],
+  "materials": [
+   "MI_LimeCord",
+   "MI_LimeGlow",
+   "MI_WoodCharred"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRoadMoon_A": {
+  "pivot": "centre, face to -Y, one metre in radius",
+  "posts": [],
+  "triangles": [
+   240
+  ],
+  "size_m": [
+   2.0,
+   0.014,
+   2.0
+  ],
+  "min_m": [
+   -1.0,
+   -0.014,
+   -1.0
+  ],
+  "materials": [
+   "MI_RoomMoon",
+   "MI_RoomMoonDark"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRoadSheaves_A": {
+  "pivot": "centre on the ground, the row along X, leaning back to +Y",
+  "posts": [],
+  "triangles": [
+   30228
+  ],
+  "size_m": [
+   1.527,
+   0.976,
+   0.874
+  ],
+  "min_m": [
+   -0.75,
+   -0.612,
+   -0.016
+  ],
+  "materials": [
+   "MI_StrawGold"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomRoadStove_A": {
+  "pivot": "centre on the ground, along X, the mouths to -Y",
+  "posts": [],
+  "triangles": [
+   24320
+  ],
+  "size_m": [
+   3.681,
+   1.603,
+   1.298
+  ],
+  "min_m": [
+   -1.839,
+   -1.053,
+   -0.131
+  ],
+  "materials": [
+   "MI_LimeRockWarm",
+   "MI_LimeRockBurnt",
+   "MI_WoodCharred",
+   "MI_RoomClay",
+   "MI_RoomIronPot",
+   "MI_StrawGold",
+   "MI_WoodPale",
+   "MI_WoodDark",
+   "MI_LimeGlow",
+   "MI_BarkCedar"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadTorch_A": {
+  "pivot": "pole on the ground",
+  "posts": [
+   [
+    0.015,
+    0.005,
+    0.065
+   ]
+  ],
+  "triangles": [
+   5132
+  ],
+  "size_m": [
+   0.325,
+   0.32,
+   2.075
+  ],
+  "min_m": [
+   -0.141,
+   -0.16,
+   -0.351
+  ],
+  "materials": [
+   "MI_WoodDark",
+   "MI_WoodPale",
+   "MI_WoodCharred",
+   "MI_Rope",
+   "MI_LimeGlow",
+   "MI_Stone"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomRoadTree_A": {
+  "pivot": "trunk centre on the ground",
+  "posts": [],
+  "triangles": [
+   215859
+  ],
+  "size_m": [
+   10.682,
+   8.026,
+   10.589
+  ],
+  "min_m": [
+   -4.58,
+   -3.963,
+   -0.143
+  ],
+  "materials": [
+   "MI_BarkZelkova",
+   "MI_LeafAutumn"
+  ],
+  "collision_hulls": 2
+ }
+}

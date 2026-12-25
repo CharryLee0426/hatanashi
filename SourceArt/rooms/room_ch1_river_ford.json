@@ -1,0 +1,48 @@
+{
+ "id": "room_ch1_river_ford", "map": "/Game/Hata/Maps/Ch1/L_ch1_river_ford", "kind": "combat", "name": "山溪浅滩",
+ "design": {
+  "silhouette": "A bright band of running water across the view, black boulders in it, a dead trunk lying from bank to bank upstream.",
+  "landmark": "The fallen cedar that bridges the stream above the ford.",
+  "fight": "A charge needs a straight run, and the boulders break every line through the water. Fight in the stream behind a rock, or on the open gravel bar where the charge can be seen coming.",
+  "story": "The only crossing below the fort. A kudzu knot is tied on the near bank where the water reaches in flood."
+ },
+ "light": {"preset": "overcast"},
+ "ground": {"layers": ["pebbles", "grass", "leaves", "stone"], "noise": 0.07, "seed": 95, "forest": [0.040, 0.050, 0.028]},
+ "hills": {"start": 27, "rise": 58, "open": [[90, 16], [-90, 16]], "horizon": 0.8},
+ "height": [
+  {"area": [[-40, -40], [-7.4, -40], [-6.2, -20], [-8.2, -9], [-7.0, 0], [-8.6, 9], [-6.6, 20], [-8, 40], [-40, 40]], "soft": 3.0, "by": 0.55}, {"area": [[40, -40], [8.6, -40], [7.6, -20], [9.4, -9], [8.4, 0], [9.8, 9], [8.0, 20], [9, 40], [40, 40]], "soft": 3.0, "by": 0.65},
+  {"path": [[1.0, -44], [0.4, -24], [2.0, -12], [0.2, 0], [1.6, 12], [0, 24], [1, 44]], "width": 6.4, "soft": 3.2, "to": -0.52}, {"path": [[2.6, -44], [2.2, -24], [3.4, -14], [1.6, -9.6]], "width": 2.4, "soft": 2.0, "to": -0.95}, {"path": [[2.6, 9.6], [3.4, 14], [1.4, 24], [2.6, 44]], "width": 2.4, "soft": 2.0, "to": -0.95},
+  {"path": [[-3, -0.5], [4, 0.6]], "width": 5.0, "soft": 2.5, "to": -0.42}, {"at": [2.6, 6.2], "r": 1.6, "soft": 2.0, "to": -0.10},
+  {"path": [[-40, 0.6], [-16, 0], [-8, 0], [-4.6, 0]], "width": 3.4, "soft": 2.0, "to": 0.12}, {"path": [[5.6, 0], [10, 0], [18, 0.4], [40, 0]], "width": 3.4, "soft": 2.0, "to": 0.16}
+ ],
+ "paint": [
+  {"area": [[-60, -60], [-7.0, -60], [-6.4, -9], [-5.6, 0], [-6.8, 9], [-7, 60], [-60, 60]], "soft": 2.4, "ragged": 1.6, "layer": 1}, {"area": [[60, -60], [8.0, -60], [8.2, -9], [7.4, 0], [8.4, 9], [8, 60], [60, 60]], "soft": 2.4, "ragged": 1.6, "layer": 1},
+  {"path": [[-40, 0.6], [-16, 0], [-6, 0]], "width": 2.0, "soft": 1.4, "ragged": 0.9, "layer": 0, "amount": 0.9}, {"path": [[6, 0], [18, 0.4], [40, 0]], "width": 2.0, "soft": 1.4, "ragged": 0.9, "layer": 0, "amount": 0.9}, {"path": [[9, -1], [14, -5], [24, -10]], "width": 1.6, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.8}, {"path": [[9, 1], [14, 5], [24, 10]], "width": 1.6, "soft": 1.4, "ragged": 0.8, "layer": 0, "amount": 0.8},
+  {"path": [[1.0, -44], [0.4, -24], [2.0, -12], [0.2, 0], [1.6, 12], [0, 24], [1, 44]], "width": 7.4, "soft": 1.6, "ragged": 0.8, "layer": "wet", "amount": 0.42}, {"at": [-14, -8], "r": 5, "soft": 3, "ragged": 1.4, "layer": 2}, {"at": [14, 9.6], "r": 4, "soft": 3, "ragged": 1.4, "layer": 2}
+ ],
+ "water": [{"path": [[1.0, -120], [0.6, -60], [1.0, -44], [0.4, -24], [2.0, -12], [0.2, 0], [1.6, 12], [0, 24], [1, 44], [0.6, 60], [1, 120]], "width": 13.0, "z": -0.22, "look": {"Speed": 1.3, "Rough": 0.75, "Foam": 0.55}}],
+ "walk": [[-17.4, -2.4], [-12.8, -2.8], [-11.6, -8.6], [-5.4, -9.6], [2.0, -9.4], [9.6, -9.8], [13.6, -8.2], [17.4, -7.2], [17.6, 7.2], [13.8, 8.4], [9.8, 9.8], [2.4, 9.4], [-5.6, 9.8], [-11.6, 8.8], [-12.8, 3.0], [-17.4, 2.6]],
+ "fight": [0.6, 0, 10.0],
+ "things": [
+  {"m": "RockRiver_C", "at": [-1.6, -3.4, -0.35], "yaw": 40, "post": 0.8}, {"m": "RockRiver_C", "at": [3.2, 3.2, -0.30], "yaw": 160, "s": 1.1, "post": 0.8}, {"m": "RockRiver_C", "at": [2.6, -5.6, -0.4], "yaw": 250, "s": 0.95, "post": 0.8}, {"m": "RockRiver_A", "at": [-2.2, 3.0, -0.12], "yaw": 10, "s": 1.2, "post": 0.6}, {"m": "RockRiver_C", "at": [-1.4, 7.4, -0.4], "yaw": 85, "s": 1.05, "post": 0.8},
+  {"m": "StoneBlock_C", "at": [6.6, -3.6, -0.2], "yaw": 60, "s": 0.9, "post": 0.8}, {"m": "RockRiver_A", "at": [0.4, 0.9, -0.20], "yaw": 60, "s": 0.8, "solid": false}, {"m": "RockRiver_B", "at": [-3.0, -0.4, -0.05], "yaw": 0, "solid": false}, {"m": "RockRiver_B", "at": [1.8, -1.4, -0.02], "yaw": 70, "s": 1.1, "solid": false}, {"m": "RockRiver_B", "at": [3.9, -0.5, -0.05], "yaw": 130, "solid": false},
+  {"m": "RockRiver_C", "at": [3.0, -9.6, -0.5], "yaw": 20, "s": 1.6}, {"m": "RockRiver_C", "at": [-0.6, -10.4, -0.5], "yaw": 100, "s": 1.5}, {"m": "RockRiver_C", "at": [0.2, 10.8, -0.6], "yaw": 180, "s": 1.7}, {"m": "RockRiver_C", "at": [3.8, 10.2, -0.5], "yaw": 60, "s": 1.4}, {"m": "StoneBlock_C", "at": [-6.4, -9.8, -0.3], "yaw": 25}, {"m": "StoneBlock_C", "at": [8.6, 10.2, -0.3], "yaw": 110},
+  {"m": "Trunk", "at": [1.2, -11.8], "z": 0.55, "yaw": 5, "s": 1.25},
+  {"m": "Post_C", "at": [-7.6, 3.4], "yaw": 0, "s": [0.5, 0.5, 0.75], "post": 0.2}, {"m": "KudzuKnot", "at": [-7.72, 3.3, 1.0], "face": 200, "solid": false}, {"m": "Post_C", "at": [9.1, -3.2], "yaw": 40, "s": [0.5, 0.5, 0.75], "post": 0.2}, {"m": "KudzuKnot", "at": [8.98, -3.3, 1.12], "face": 200, "solid": false, "note": "two knots, one above the other: north"}, {"m": "KudzuKnot", "at": [8.98, -3.3, 0.76], "face": 214, "solid": false}, {"m": "TreeCedar_B", "at": [-10.6, 10.6], "yaw": 30}, {"m": "TreeCedar_A", "at": [12.6, -11.4], "yaw": 80}, {"m": "TreeZelkova", "at": [11.6, 12.6], "yaw": 200}, {"m": "TreeCedar_A", "at": [-14.6, -6.6], "yaw": 10}
+ ],
+ "plants": [
+  {"use": "stones", "path": [[1, -28], [2, -12.4]], "width": 11, "every": 1.8, "clump": 0.3}, {"use": "stones", "path": [[1.6, 12.4], [0, 28]], "width": 11, "every": 1.8, "clump": 0.3}, {"m": ["RockRiver_B", "RockRiver_A"], "path": [[-5.4, -9], [-5, 9]], "width": 2.0, "every": 0.9, "s": [0.2, 0.5], "clump": 0.6, "dz": -0.05}, {"m": ["RockRiver_B", "RockRiver_A"], "path": [[7.0, -9], [6.6, 9]], "width": 2.0, "every": 0.9, "s": [0.2, 0.5], "clump": 0.6, "dz": -0.05},
+  {"use": "tufts", "on": 1, "area": [[-26, -26], [26, -26], [26, 26], [-26, 26]]}, {"use": "susuki", "path": [[-8.4, -28], [-8.8, -8], [-8.6, -3.4]], "width": 2.4, "clump": 0.4}, {"use": "susuki", "path": [[-8.8, 4.4], [-8.8, 10], [-8, 28]], "width": 2.4, "clump": 0.4}, {"use": "susuki", "path": [[10.4, -28], [10.6, -8]], "width": 2.4, "clump": 0.4}, {"use": "susuki", "path": [[10.8, 8], [10, 28]], "width": 2.4, "clump": 0.4},
+  {"use": "ferns", "on": 1, "area": [[-20, -20], [-9, -20], [-9, 20], [-20, 20]]}, {"use": "ferns", "on": 1, "area": [[10.6, -20], [22, -20], [22, 20], [10.6, 20]]}, {"use": "bushes", "path": [[-14, -26], [-14, -9]], "width": 5}, {"use": "bushes", "path": [[-14, 9.4], [-14, 26]], "width": 5}, {"use": "bushes", "path": [[15, -26], [16, -9.6]], "width": 5}, {"use": "bushes", "path": [[16, 9.6], [15, 26]], "width": 5},
+  {"use": "scrub"}, {"use": "cedars", "ring": [20, 185], "every": 5.0, "open": [[90, 13], [-90, 13]], "s": [0.8, 1.25]}
+ ],
+ "mist": [{"at": [0.6, -34, -0.1], "size": 9, "amount": 0.20, "drift": [1, 24], "tall": 1.0, "speed": 0.014}],
+ "markers": {
+  "start": [-15.6, 0, 0],
+  "enemies": [[7.4, 0.6, 180], [7.6, 5.4, 200], [10.8, -4.6, 170], [0.2, -7.4, 130], [5.4, 7.4, 220], [-5.2, -6.4, 90], [-5.8, 6.6, -90], [12.0, 1.4, 180]],
+  "doors": [[15.6, -4.8, 180], [16.0, 0, 180], [15.6, 5.0, 180]],
+  "look": [{"id": "line_ch1_room_ford_01", "at": [0.8, 13.0, 0.6]}, {"id": "line_ch1_room_knot_01", "at": [-7.72, 3.3, 1.0]}, {"id": "line_ch1_room_two_knots_01", "at": [8.98, -3.3, 0.95]}],
+  "reward": [5.6, 0.2, 180], "listen": [0.6, -2, 18]
+ },
+ "shots": {"game": [-12.4, 0, 0], "fight": [-4.4, 1.0, -6], "wide": {"eye": [-10.5, 9.6, 5.2], "look": [2, -3, 0], "fov": 74}}
+}

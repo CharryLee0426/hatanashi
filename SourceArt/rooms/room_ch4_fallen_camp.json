@@ -1,0 +1,113 @@
+{
+ "id": "room_ch4_fallen_camp", "map": "/Game/Hata/Maps/Ch4/L_ch4_fallen_camp", "kind": "combat", "name": "弃营",
+ "design": {
+  "silhouette": "After sunset. Ranks of empty sleeping places climb both slopes like a graveyard, each with a thin stick and a tag at its head; between them pale curtains hang across the way like the wings of a stage.",
+  "landmark": "A tall pole with an arm and nothing on it: this army never had a flag.",
+  "fight": "The way through the middle is open, but whoever beats the drum withdraws behind one of two short curtains. One hears him and sees his head over the cloth, and has to choose round which end to go.",
+  "story": "Four hundred men slept here and nobody has a name: the tags carry numbers. They left in a hurry, blankets thrown back, one pot still smoking. Under the pillow of number four hundred and nine lies a straw rope with seven knots."
+ },
+ "light": {"preset": "dusk", "sky": {"nits": 150, "turn": 0.82, "horizon": [1.28, 0.88, 0.98], "zenith": [0.56, 0.64, 1.12], "glow": [210, 92, 74], "cap": 620}, "sky_scale": 1.7, "sun": {"yaw": -158, "pitch": -5, "lux": 620, "temperature": 2900, "angle": 3, "shafts": 0.2}, "fog": {"density": 0.009, "falloff": 0.1, "luminance": [52, 42, 58], "glow": [26, 11, 8], "start": 6, "max": 0.92, "low": {"density": 0.8, "falloff": 3, "z": -7}}, "ev": 7.35, "warmth": 6300},
+ "ground": {"layers": ["grass", "earth", "mud", "stone"], "noise": 0.06, "seed": 443, "forest": [0.026, 0.026, 0.022], "loose": 1},
+ "hills": {"start": 64, "rise": 34, "open": [[0, 30], [180, 40]], "horizon": 0.42},
+ "height": [
+  {"area": [[-60, -12.6], [-12, -12.8], [4, -13.2], [8, -16], [30, -40], [-60, -60]], "soft": 8, "by": 2.4}, {"area": [[-60, -24], [-10, -24], [14, -30], [20, -70], [-70, -70]], "soft": 16, "by": 3.6},
+  {"area": [[-60, 11.4], [-12, 11.2], [4, 11.6], [12, 15.5], [30, 26], [60, 42], [-60, 60]], "soft": 8, "by": 2.4}, {"area": [[-60, 24], [-10, 23], [16, 30], [40, 48], [30, 90], [-70, 90]], "soft": 16, "by": 3.6},
+  {"path": [[14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 6, "soft": 9, "to": [0, -5]}, {"path": [[-14, 0], [-24, 1], [-44, 5]], "width": 5, "soft": 8, "to": [0, -2.4]}, {"at": [21, -3.6], "r": 2, "soft": 6, "by": 0.8},
+  {"path": [[-13.2, 7.1], [-10.9, 6.6]], "width": 1, "soft": 1.5, "to": 0.58}, {"at": [0.9, -8], "r": 0.85, "soft": 1.3, "to": 0.66}, {"at": [-5.2, 5.3], "r": 0.85, "soft": 1.3, "to": 0.32},
+  {"at": [-8.4, -7], "r": 0.55, "soft": 1.1, "to": 0.34}, {"at": [-9.6, -8.2], "r": 0.5, "soft": 1, "to": 0.86}
+ ],
+ "paint": [
+  {"area": [[-12, -3], [-6, -6.4], [2, -7.6], [9, -7], [13, -3], [13, 4], [9, 7], [1, 6.4], [-7, 5.4], [-12, 2.6]], "soft": 2.8, "ragged": 2, "layer": 1, "amount": 0.8},
+  {"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.6, "soft": 1.4, "layer": 1, "ragged": 0.6}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2, "soft": 1.4, "layer": 1, "ragged": 0.6},
+  {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.6, "soft": 1.4, "layer": 1, "ragged": 0.6}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2, "soft": 1.4, "layer": 1, "ragged": 0.6},
+  {"path": [[-12, 0.2], [-3, -0.5], [4, 0.3], [13, 0.2]], "width": 0.9, "soft": 1, "ragged": 0.6, "layer": 2, "amount": 0.7}, {"at": [-1.6, 2.6], "r": 0.7, "soft": 1, "ragged": 0.92, "layer": "wet", "amount": 0.55},
+  {"at": [8.8, -2.4], "r": 0.8, "soft": 1.1, "ragged": 0.98, "layer": "wet", "amount": 0.55}, {"at": [-8, -6.9], "r": 0.8, "soft": 0.8, "ragged": 0.4, "layer": 2, "amount": 0.95}
+ ],
+ "clear": [
+  {"area": [[-60, -50], [50, -50], [50, 50], [-60, 50]], "soft": 10, "ragged": 4}
+ ],
+ "walk": [[-17.4, -2.8], [-13, -3.6], [-11, -7], [-6, -8.8], [1, -9.2], [5, -10.4], [8.6, -12], [10.6, -9.6], [12.6, -6], [15.2, -2], [15.2, 2.6], [12.8, 6.6], [11, 10.4], [8.8, 11.4], [5, 9], [1.4, 7.2], [-6, 7], [-11, 6.2], [-13, 3.8], [-17.4, 3.2]],
+ "fight": [0.6, -0.4, 9.6],
+ "things": [
+  {"m": "RedCurtainPoles_A", "at": [5.9, -3.7], "yaw": -90, "s": [1.05, 1, 0.8], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_A", "at": [5.9, -3.7, 1.49], "yaw": -90, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.05, 1, 0.8]},
+  {"m": "RedCurtainPole_A", "at": [5.9, -7.9], "yaw": -90, "mats": {"MI_RedCord": "MI_Rope"}, "s": [1, 1, 0.8]}, {"m": "RedCurtainPoles_A", "at": [5.6, 3.5], "yaw": 90, "s": [1.05, 1, 0.8], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_B", "at": [5.6, 3.5, 1.49], "yaw": 90, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.05, 1, 0.8]},
+  {"m": "RedCurtainPole_A", "at": [5.6, 7.7], "yaw": 90, "mats": {"MI_RedCord": "MI_Rope"}, "s": [1, 1, 0.8]},
+  {"m": "RedCurtainPoles_A", "at": [16.4, -3.4], "yaw": -114.775, "solid": false, "s": [1.432, 1, 1], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_B", "at": [16.4, -3.4, 1.86], "yaw": -114.775, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.432, 1, 1]},
+  {"m": "RedCurtainPole_A", "at": [14, -8.6], "yaw": -114.775, "mats": {"MI_RedCord": "MI_Rope"}, "solid": false},
+  {"m": "RedCurtainPoles_A", "at": [14.4, 8.4], "yaw": -66.501, "solid": false, "s": [1.254, 1, 1], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_C", "at": [14.4, 8.4, 1.86], "yaw": -66.501, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.254, 1, 1]},
+  {"m": "RedCurtainPole_A", "at": [16.4, 3.8], "yaw": -66.501, "mats": {"MI_RedCord": "MI_Rope"}, "solid": false},
+  {"m": "RedCurtainPoles_A", "at": [-14.6, -5.4], "yaw": 168.69, "solid": false, "s": [1.02, 1, 1], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_A", "at": [-14.6, -5.4, 1.86], "yaw": 168.69, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.02, 1, 1]},
+  {"m": "RedCurtainPole_A", "at": [-18.6, -4.6], "yaw": 168.69, "mats": {"MI_RedCord": "MI_Rope"}, "solid": false},
+  {"m": "RedCurtainPoles_A", "at": [-15, 5.2], "yaw": 163.301, "solid": false, "s": [1.044, 1, 1], "mats": {"MI_RedCord": "MI_Rope"}},
+  {"m": "RedCurtain_C", "at": [-15, 5.2, 1.86], "yaw": 163.301, "solid": false, "mats": {"MI_RedCloth": "MI_RedRawOld", "MI_RedOld": "MI_RedRawOld"}, "s": [1.044, 1, 1]},
+  {"m": "RedCurtainPole_A", "at": [-19, 6.4], "yaw": 163.301, "mats": {"MI_RedCord": "MI_Rope"}, "solid": false}, {"m": "WorksBarePole_A", "at": [18.6, -2.2], "yaw": 196, "s": [1.5, 1.5, 1.32], "solid": false},
+  {"m": "LogPile_A", "at": [-3.4, -6.7], "yaw": 14, "cover": 0, "r": 1.15}, {"m": "TownBales_B", "at": [-5.2, 5.3], "yaw": -12, "cover": 0, "r": 0.95}, {"m": "RoadBales_A", "at": [0.9, -8], "yaw": -24, "cover": 0, "r": 0.95},
+  {"m": "TownBales_A", "at": [10.9, 3.2], "yaw": 70, "cover": 0, "r": 1}, {"m": "RedBed_A", "at": [0.6, 8.35], "yaw": 84.4, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": "RedBed_B", "at": [1.85, 8.35], "yaw": 88.15, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": "RedBed_C", "at": [3.1, 8.35], "yaw": 91.9, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}}, {"m": "SandalsSmall_A", "at": [1.25, 7.5, 0.02], "yaw": 84, "s": 1.35, "solid": false},
+  {"m": "StakeBowls_A", "at": [3.85, 7.7], "yaw": 30, "solid": false}, {"m": "WorksCauldron_A", "at": [-8.4, -7], "yaw": 150, "s": 0.78, "post": 0.75}, {"m": "WoodBucket", "at": [-9.6, -5.9], "yaw": 10, "post": 0.2},
+  {"m": "StakeBowls_A", "at": [-7.3, -6.6], "yaw": 60, "solid": false}, {"m": "StakeBowls_A", "at": [-7, -7.4], "yaw": 100, "solid": false}, {"m": "LimeFirewood_A", "at": [-9.6, -8.2], "yaw": 30, "s": [0.8, 0.8, 0.5]},
+  {"m": "SpearRack", "at": [10.9, -6.6], "face": 200, "post": 0.9}, {"m": "Shield", "at": [12.3, -4.4], "face": 190, "post": 0.45}, {"m": "Shield", "at": [12.9, 5], "face": 165, "post": 0.45},
+  {"m": "LeanTo_A", "at": [-3.6, -13.2], "face": 92, "solid": false}, {"m": "LeanTo_A", "at": [18.5, 11.5], "face": 205, "solid": false}, {"m": "LeanTo_A", "at": [21.5, -9.6], "face": 170, "solid": false},
+  {"m": "RoadLantern_A", "at": [5.25, 3.25], "yaw": 200, "solid": false}, {"m": "ClothHeap_A", "at": [-6.6, -8.8], "yaw": 30, "lay": true, "solid": false}, {"m": "SandalLost_A", "at": [-2.2, 1.4], "yaw": 30, "solid": false},
+  {"m": "SandalLost_A", "at": [2.4, -3], "yaw": 120, "solid": false}, {"m": "RiceBale", "at": [11.6, 4.6], "yaw": 30, "post": 0.4}, {"m": "Cart_A", "at": [-12.6, 7], "yaw": -14}
+ ],
+ "rows": [
+  {"m": ["RedBed_D"], "pts": [[-13.5, -11.6], [-7.6, -12.4]], "step": 1.3, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[0.4, -12], [4.6, -12.8]], "step": 1.35, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-15, -14.7], [-7.4, -15.5]], "step": 1.35, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[0.2, -15], [8.4, -15.8]], "step": 1.4, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, -17.9], [6, -18.7]], "step": 1.74, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, -21.4], [5, -22.2]], "step": 1.86, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, -25.2], [4, -26]], "step": 1.98, "turn": -90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-12.5, 10], [-1.2, 11.2]], "step": 1.3, "turn": 90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-15, 12.5], [7.6, 13.7]], "step": 1.38, "turn": 90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, 16.4], [11, 17.6]], "step": 1.74, "turn": 90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, 20], [12, 21.2]], "step": 1.86, "turn": 90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}},
+  {"m": ["RedBed_D"], "pts": [[-17, 24], [13, 25.2]], "step": 1.98, "turn": 90, "loose": [0.16, 7], "post": false, "solid": false, "lay": true, "mats": {"MI_RedDeep": "MI_HempDyed", "MI_RedWorn": "MI_RedRawOld"}}
+ ],
+ "plants": [
+  {"use": "tufts", "on": 0, "area": [[-24, -12], [20, -14], [20, 14], [-24, 12]], "every": 0.5, "s": [0.7, 1.4], "clump": 0.35, "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "tufts", "on": 1, "area": [[-13, -8], [13, -8], [13, 8], [-13, 8]], "every": 1.5, "s": [0.4, 0.8], "clump": 0.5, "seed": 4},
+  {"use": "tufts", "area": [[-26, -32], [22, -32], [20, -12], [-26, -11]], "every": 0.9, "s": [0.8, 1.5], "clump": 0.35, "seed": 5, "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "tufts", "area": [[-26, 10], [14, 12], [26, 32], [-26, 32]], "every": 0.9, "s": [0.8, 1.5], "clump": 0.35, "seed": 6, "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "straw", "area": [[-12, -9], [14, -9], [14, 9], [-12, 9]], "every": 2.2, "mats": {"MI_LeafAutumn": "MI_StrawGold"}},
+  {"use": "susuki", "path": [[17, -6], [24, -10], [34, -14]], "width": 6, "every": 1.2, "clump": 0.5, "s": [0.8, 1.2], "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "susuki", "path": [[17, 6], [26, 9], [40, 12]], "width": 7, "every": 1.2, "clump": 0.5, "seed": 8, "s": [0.8, 1.2], "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "susuki", "ring": [30, 60], "every": 1.9, "clump": 0.5, "s": [1, 1.7], "seed": 11, "open": [[0, 24]], "not": [{"path": [[3, -7.6], [8.4, -10.6], [13, -16], [19, -27]], "width": 1.8, "soft": 0.9}, {"path": [[4, 0.2], [14, 0.4], [24, -1.4], [40, -3], [60, -9]], "width": 2.2, "soft": 0.9}, {"path": [[4, 6.6], [9.4, 9.8], [15, 15], [24, 22], [36, 28]], "width": 1.8, "soft": 0.9}, {"path": [[-10, 0], [-24, 1], [-44, 5]], "width": 2.2, "soft": 0.9}]},
+  {"use": "cedars", "ring": [42, 210], "every": 6.2, "open": [[0, 34], [180, 20]], "mats": {"MI_LeafCedar": "MI_RoomLeafCedarDark"}}
+ ],
+ "fires": [
+  {"at": [-8.5, -7.35, 0.12], "size": 0.22, "lumens": 2600, "reach": 6, "lift": 0.25, "shadow": false}
+ ],
+ "lamps": [
+  {"at": [5.07, 3.18, 1.05], "lumens": 2600, "reach": 7, "source": 0.1, "shadow": false}
+ ],
+ "smoke": [
+  {"at": [-8.4, -7, 0.9], "drift": [2, -3], "tall": 8, "size": 0.7, "amount": 0.16, "speed": 0.05, "shade": 1.4}, {"at": [17, -15, 0.6], "drift": [3, -2], "tall": 9, "size": 0.8, "amount": 0.12, "speed": 0.05, "shade": 1.4}
+ ],
+ "mist": [
+  {"at": [46, -4, -3.5], "size": 26, "amount": 0.35, "drift": [10, 14], "tall": 2.6, "speed": 0.006}
+ ],
+ "markers": {
+  "start": [-11.6, 0.3, 0],
+  "enemies": [[8.8, -5.4, 170], [3.8, -1.8, 180], [3.4, 2.2, 185], [7.8, 1.6, 180], [8.4, 5.2, 190], [1.2, -6.4, 165], [0.2, 5.4, 200], [11.4, -1.6, 180], [7.2, -9.2, 140], [-6.4, -7, 60]],
+  "doors": [[8.2, -10.6, 140], [14, 0.4, 180], [9.2, 9.6, 220]],
+  "look": [{"id": "line_ch4_room_fallen_rope_01", "at": [3.05, 8.6, 0.25]}],
+  "points": [{"id": "drum", "order": 0, "at": [8.6, -5.7], "yaw": 180}, {"id": "drum", "order": 1, "at": [8.2, 5.5], "yaw": 180}],
+  "reward": [0.4, 0.2, 180],
+  "listen": [0, 0, 14]
+ },
+ "shots": {
+  "game": [-6, 0.2, 0],
+  "fight": [-1.6, -0.8, -14],
+  "close": [0.6, 4.2, 62],
+  "wide": {"eye": [-13.5, 7, 6.4], "look": [4, -1, 0.5], "fov": 80}
+ },
+ "block": [[[5.9, -3.7], [5.9, -7.9]], [[5.6, 3.5], [5.6, 7.7]]]
+}

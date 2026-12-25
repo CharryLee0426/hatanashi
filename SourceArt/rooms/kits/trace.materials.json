@@ -1,0 +1,4 @@
+{
+ "MI_TraceWood": {"from": "MI_WoodDark", "tint": [0.38, 0.32, 0.27], "roughness_scale": 0.84, "tone_variation": 0.5, "vary": 0.03},
+ "MI_TraceWorn": {"from": "MI_WoodPale", "tint": [0.86, 0.68, 0.47], "roughness_scale": 0.55, "normal_strength": 0.5, "tone_variation": 0.35, "vary": 0.02}
+}

@@ -1,0 +1,44 @@
+{
+  "things": [
+    {"flag": "flag_ch3_persimmon_offered", "place": "hub", "mesh": "/Engine/BasicShapes/Sphere", "material": "/Game/Hata/Materials/MI_FruitPersimmon", "at": [-7.6, 7.0, 0.69], "size": [0.062, 0.058, 0.022]}
+  ],
+  "styles": [
+    {"id": "dual", "base": "katana", "strike": "twin_cut_a"},
+    {"id": "fork", "strike": "fork_shove"},
+    {"id": "shadow", "strike": "shadow_low_cut"}
+  ],
+  "bodies": [
+    {"id": "duelist", "style": "katana",
+      "clips": {"move_duelist_cut_1": "duel_cut_1", "move_duelist_cut_2": "duel_cut_2", "move_duelist_cut_3": "duel_cut_3",
+        "move_duelist_held": "duel_held", "move_duelist_riposte": "duel_riposte"}},
+    {"id": "ambusher", "style": "shadow",
+      "clips": {"move_ambusher_leap": "shadow_leap", "move_ambusher_low_cut": "shadow_low_cut", "move_ambusher_vanish": "shadow_vanish"}},
+    {"id": "grappler", "style": "fork",
+      "clips": {"move_grappler_hook": "fork_hook", "move_grappler_rope": "fork_rope", "move_grappler_shove": "fork_shove"}},
+    {"id": "saku", "names": ["朔"], "style": "dual",
+      "clips": {"move_twin_cut": "twin_cut_a", "move_twin_cut_2": "twin_cut_b"},
+      "states": {"last_words": "saku_reach", "calm": "hub_stand", "speaks": "twin_says"},
+      "sheaths": [[14.0, -4.5816, 19.5845, -0.55585, 0.39228, 0.48384, 0.55049], [17.2, -2.5714, 17.2395, -0.60483, 0.36976, 0.44322, 0.54865]]},
+    {"id": "nozomi", "names": ["望"], "style": "dual", "mirror": true,
+      "clips": {"move_twin_cut": "twin_cut_a", "move_twin_cut_2": "twin_cut_b"},
+      "states": {"calm": "hub_stand", "speaks": "twin_says"},
+      "sheaths": [[-14.0, -4.5817, 19.5845, -0.39228, 0.55585, 0.55049, 0.48384], [-17.2, -2.5715, 17.2395, -0.36976, 0.60483, 0.54865, 0.44321]]},
+
+    {"id": "alin", "names": ["阿铃"], "style": "hub", "pose": "kneel"},
+    {"id": "alin_ledger", "style": "hub", "pose": "alin_write", "insteadOf": "alin", "inRooms": ["room_ch3_ledger_house", "room_ch3_ledger_outer"]},
+    {"id": "genkei", "names": ["严景"], "style": "hub", "pose": "stand",
+      "carries": [{"mesh": "SM_BannerRolled_A", "at": [0.27, 0.02, 0.98], "turn": [50, 90, 0], "givenOn": "line_ch3_twins_defeat_42"},
+        {"mesh": "SM_RoomTownLantern_A", "at": [0.31, 0.0, 0.95], "lumens": 200, "lightAt": [0, 0, -0.32]}]},
+    {"id": "gate_clerk", "names": ["门吏"], "style": "hub", "pose": "stand"},
+    {"id": "town_child", "names": ["城下的孩子"], "style": "hub", "pose": "stand",
+      "states": {"flee": "villager_flee"}},
+    {"id": "lantern_seller", "names": ["灯贩"], "style": "hub", "pose": "squat"},
+    {"id": "kneeler_town", "style": "crowd", "pose": "crowd_kneel"},
+    {"id": "kneeler_town_b", "style": "crowd", "pose": "crowd_kneel"},
+    {"id": "kneeler_town_c", "style": "crowd", "pose": "crowd_kneel"},
+    {"id": "toothless_range", "style": "hub", "pose": "stand", "insteadOf": "toothless", "inRooms": ["room_ch2_gun_platform"]},
+    {"id": "swarmer_old", "style": "katana", "insteadOf": "ashigaru_swarmer", "inRooms": ["room_ch3_nameless_mound"]},
+    {"id": "wall_old", "style": "wall", "insteadOf": "spear_wall", "inRooms": ["room_ch3_nameless_mound"]},
+    {"id": "archer_old", "style": "bow", "insteadOf": "archer", "inRooms": ["room_ch3_nameless_mound"]}
+  ]
+}

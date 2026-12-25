@@ -1,0 +1,46 @@
+{
+ "id": "room_ch1_fort_ditch", "map": "/Game/Hata/Maps/Ch1/L_ch1_fort_ditch", "kind": "combat", "name": "砦门前的壕沟",
+ "design": {
+  "silhouette": "A raw trench from edge to edge of the view, one plank bridge over it, the palisade of the fort above the far lip.",
+  "landmark": "The plank bridge with a fire basket at its end.",
+  "fight": "The bridge is the straight way and the charger's way. Down in the ditch the stakes and the mud slow everybody, but nobody can level a spear at you from above; two ramps lead up on the far side.",
+  "story": "The ditch is dug by people from six villages. Baskets, spades and one small sandal are still down there."
+ },
+ "light": {"preset": "dusk", "ev": 6.7, "sky": {"nits": 105, "horizon": [1.5, 0.98, 0.86], "glow": [130, 56, 28], "cap": 360}, "sun": {"pitch": -5, "yaw": 62, "lux": 520, "temperature": 2900}, "fog": {"density": 0.011, "luminance": [34, 32, 38], "glow": [12, 6, 4]}},
+ "ground": {"layers": ["earth", "mud", "grass", "stone"], "noise": 0.06, "seed": 195, "forest": [0.026, 0.026, 0.018]},
+ "hills": {"start": 32, "rise": 44, "open": [], "horizon": 0.45},
+ "height": [
+  {"path": [[0.8, -44], [0.2, -14], [0.6, 0], [0.0, 14], [0.8, 44]], "width": 3.6, "soft": 2.6, "to": -1.55}, {"path": [[-3.8, -7.4], [-0.6, -7.8]], "width": 2.0, "soft": 1.8, "to": -0.8}, {"path": [[-3.8, 7.6], [-0.6, 7.8]], "width": 2.0, "soft": 1.8, "to": -0.8}, {"path": [[1.6, -5.4], [5.2, -5.0]], "width": 2.0, "soft": 1.8, "to": -0.8}, {"path": [[1.6, 5.8], [5.2, 5.4]], "width": 2.0, "soft": 1.8, "to": -0.8},
+  {"area": [[-6.0, -2.0], [-2.6, -2.0], [-2.6, 2.0], [-6.0, 2.0]], "soft": 0.8, "to": 0.02}, {"area": [[3.8, -2.0], [7.0, -2.0], [7.0, 2.0], [3.8, 2.0]], "soft": 0.8, "to": 0.02}, {"path": [[14.6, -30], [13.6, -13], [13.6, 13], [14.6, 30]], "width": 1.0, "soft": 1.6, "by": 0.0}
+ ],
+ "paint": [
+  {"area": [[-60, -60], [-7, -60], [-8, 60], [-60, 60]], "soft": 4, "ragged": 2.4, "layer": 2}, {"path": [[0.8, -44], [0.2, -14], [0.6, 0], [0.0, 14], [0.8, 44]], "width": 5.4, "soft": 1.6, "ragged": 1.0, "layer": 1}, {"path": [[-34, 0], [-6, 0], [5, 0], [34, 0]], "width": 3.4, "soft": 1.8, "ragged": 1.2, "layer": 1, "amount": 0.8},
+  {"path": [[0.4, -26], [0.4, -9]], "width": 1.6, "soft": 1.4, "ragged": 0.6, "layer": "wet", "amount": 0.80}, {"path": [[0.5, -3], [0.3, 4.4]], "width": 1.4, "soft": 1.4, "ragged": 0.6, "layer": "wet", "amount": 0.80}, {"path": [[0.2, 10], [0.6, 26]], "width": 1.6, "soft": 1.4, "ragged": 0.6, "layer": "wet", "amount": 0.80}, {"path": [[-18, -0.8], [-4, -0.7]], "width": 0.35, "soft": 0.8, "ragged": 0.4, "layer": "wet", "amount": 0.68}
+ ],
+ "walk": [[-17.6, -2.8], [-13.4, -3.2], [-11.8, -8.6], [-6, -10.4], [6, -10.4], [11.8, -9.8], [16.4, -9.4], [16.6, 9.4], [11.8, 9.8], [6, 10.4], [-6, 10.4], [-11.8, 8.6], [-13.4, 3.4], [-17.6, 3.0]],
+ "fight": [4.6, 0, 10.0],
+ "things": [
+  {"m": "Bridge", "at": [0.55, 0, 1.58], "yaw": 0, "s": [1.12, 1.0, 1.0], "post": false}, {"m": "FireBasket", "at": [5.0, -2.2], "yaw": 0, "post": 0.35}, {"m": "FireBasket", "at": [-3.9, 2.4], "yaw": 40, "post": 0.35}, {"m": "FireBasket", "at": [9.6, 6.4], "yaw": 40, "post": 0.35},
+  {"m": "Spikes", "at": [0.6, -3.6], "face": 90, "post": 0.8}, {"m": "Spikes", "at": [0.0, 3.4], "face": -90, "post": 0.8}, {"m": "Spikes", "at": [6.4, -3.6], "face": 176, "post": 0.8}, {"m": "Spikes", "at": [6.4, 3.4], "face": 184, "post": 0.8},
+  {"m": "Post_A", "at": [7.6, -7.0], "yaw": 0, "s": 0.85, "post": 0.28}, {"m": "Post_A", "at": [-5.6, -4.8], "yaw": 70, "s": 0.7, "post": 0.25}, {"m": "Post_A", "at": [10.4, 1.6], "yaw": 140, "s": 0.85, "post": 0.28}, {"m": "Cart", "at": [-7.6, 6.2], "yaw": 60, "post": 0.9}, {"m": "LogPile", "at": [9.4, -5.0], "yaw": 84, "post": 1.2}, {"m": "StoneBlock_C", "at": [-8.4, -5.8], "yaw": 30, "s": 0.8, "post": 0.8},
+  {"m": "Shield", "at": [6.9, -0.9], "face": 180, "post": 0.45}, {"m": "WoodBucket", "at": [1.2, 5.9], "yaw": 30, "roll": 86, "solid": false}, {"m": "WoodBucket", "at": [-0.4, -6.0], "yaw": 0, "solid": false}, {"m": "SandalsSmall", "at": [0.6, 6.6, 0.01], "yaw": 100, "solid": false}, {"m": "Ladder", "at": [-2.4, -9.0, -1.2], "face": 0, "pitch": 0, "solid": false}, {"m": "BannerPole", "at": [5.2, 2.4], "yaw": 180, "s": 1.3, "solid": false}, {"m": "Tower", "at": [12.0, -12.8], "face": 190, "s": 1.05}
+ ],
+ "rows": [
+  {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, -10.8], [13.0, -7.6]], "step": 2.0, "vary": 0.05, "post": false}, {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, -3.8], [13.0, -1.9]], "step": 2.0, "vary": 0.05, "post": false}, {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, 1.9], [13.0, 3.8]], "step": 2.0, "vary": 0.05, "post": false}, {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, 7.6], [13.0, 10.8]], "step": 2.0, "vary": 0.05, "post": false},
+  {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, -11], [12.0, -28]], "step": 2.0, "vary": 0.05, "post": false}, {"m": ["Palisade_A", "Palisade_B"], "pts": [[13.0, 11], [12.0, 28]], "step": 2.0, "vary": 0.05, "post": false}, {"m": "Curtain", "pts": [[17.6, -10], [17.8, 10]], "step": 4.0, "post": false}
+ ],
+ "houses": [{"layout": "Minka_B_Shut", "at": [24.5, -6], "face": 172}, {"layout": "Minka_A", "at": [26, 6.4], "face": 186}],
+ "plants": [
+  {"use": "tufts", "on": 2, "area": [[-26, -26], [-3, -26], [-3, 26], [-26, 26]]}, {"use": "susuki", "path": [[-24, -6], [-14, -10], [-5, -13]], "width": 3, "clump": 0.3}, {"use": "susuki", "path": [[-24, 6], [-14, 10], [-5, 13]], "width": 3, "clump": 0.3}, {"use": "straw", "at": [4, 0], "r": 9, "every": 2.4}, {"use": "stones", "path": [[0.8, -26], [0.2, -11]], "width": 4, "every": 1.6, "s": [0.2, 0.6]}, {"use": "stones", "path": [[0.2, 11], [0.8, 26]], "width": 4, "every": 1.6, "s": [0.2, 0.6]}, {"use": "bushes", "path": [[-24, -13], [-6, -17]], "width": 6}, {"use": "bushes", "path": [[-24, 13], [-6, 17]], "width": 6}, {"use": "scrub"}, {"use": "cedars", "ring": [31, 185], "every": 5.6}
+ ],
+ "fires": [{"at": [5.0, -2.2, 1.15], "size": 0.65, "lumens": 20000, "reach": 16}, {"at": [-3.9, 2.4, 1.15], "size": 0.6, "lumens": 14000, "reach": 14}, {"at": [9.6, 6.4, 1.15], "size": 0.6, "lumens": 14000, "reach": 12, "shadow": false}],
+ "embers": [{"at": [5.0, -2.2, 1.4], "tall": 4, "drift": [1, 1]}, {"at": [-3.9, 2.4, 1.4], "tall": 4, "drift": [1, 1]}],
+ "markers": {
+  "start": [-15.8, 0, 0],
+  "enemies": [[7.8, 0.6, 180], [5.6, -6.6, 170], [5.6, 6.8, 190], [0.4, 8.2, -90], [0.4, -8.4, 90], [-6.8, -7.6, 120], [10.6, -1.8, 180], [8.8, 3.6, 190]],
+  "doors": [[15.0, -5.8, 180], [15.2, 0, 180], [15.0, 5.8, 180]],
+  "npcs": [{"id": "民夫", "at": [-10.6, -4.8, 137]}],
+  "reward": [-6.6, 0, 0], "listen": [2, 0, 16]
+ },
+ "shots": {"game": [-12.8, 0, 0], "fight": [-3.6, 0.2, 6], "close": [-1.0, -7.4, 62], "wide": {"eye": [-12, 9.5, 6.0], "look": [3, -2, 0], "fov": 74}}
+}

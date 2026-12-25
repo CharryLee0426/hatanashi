@@ -1,0 +1,5 @@
+{
+  "props": [
+    {"tag": "keg", "kind": "keg", "radius": 0.35, "hits": 1, "damage": 30, "postureDamage": 50, "blast": {"radius": 3, "flight": 0, "fuse": 60}}
+  ]
+}

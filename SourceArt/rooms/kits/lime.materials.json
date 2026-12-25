@@ -1,0 +1,17 @@
+{
+ "MI_LimeRock": {"textures": {"D": "T_LimeRock_D", "N": "T_LimeRock_N", "ORM": "T_LimeRock_ORM"}, "tint": [0.8, 0.87, 0.97], "normal_strength": 1.15, "tone_variation": 0.55, "worn": [0.6, 0.585, 0.55], "vary": 0.08},
+ "MI_LimeRockWarm": {"from": "MI_LimeRock", "tint": [0.74, 0.72, 0.68]},
+ "MI_LimeRockBurnt": {"from": "MI_LimeRock", "tint": [0.5, 0.47, 0.49], "tone_variation": 0.8},
+ "MI_LimeWhite": {"textures": {"D": "T_LimeGravel_D", "N": "T_LimeGravel_N", "ORM": "T_LimeGravel_ORM"}, "tint": [1.34, 1.62, 2.12], "normal_strength": 1.0, "tone_variation": 0.45, "vary": 0.05},
+ "MI_LimeClay": {"from": "MI_LimeWhite", "tint": [0.52, 0.5, 0.53], "tone_variation": 0.6, "worn": [0.6, 0.585, 0.55], "vary": 0.08},
+ "MI_LimeEarth": {"from": "MI_LimeWhite", "tint": [0.2, 0.185, 0.18], "tone_variation": 0.6, "worn": [0.52, 0.52, 0.5], "vary": 0.08},
+ "MI_LimeWood": {"from": "MI_WoodGrey", "tint": [0.8, 0.73, 0.65], "tone_variation": 0.45, "worn": [0.6, 0.585, 0.55]},
+ "MI_LimeWoodDark": {"from": "MI_WoodDark", "tint": [0.74, 0.68, 0.62], "tone_variation": 0.45, "worn": [0.6, 0.585, 0.55]},
+ "MI_LimeWash": {"from": "MI_WoodGrey", "tint": [2.7, 2.72, 2.7], "roughness_scale": 1.1, "tone_variation": 0.3, "worn": [0.15, 0.115, 0.08]},
+ "MI_LimeStave": {"from": "MI_WoodDark", "tint": [0.42, 0.33, 0.27], "roughness_scale": 0.85, "tone_variation": 0.4, "worn": [0.6, 0.585, 0.55]},
+ "MI_LimeBamboo": {"from": "MI_Bamboo", "tint": [0.76, 0.71, 0.55], "roughness_scale": 1.05, "tone_variation": 0.55, "worn": [0.6, 0.585, 0.55]},
+ "MI_LimeBambooGreen": {"from": "MI_Bamboo", "tint": [0.48, 0.55, 0.33], "roughness_scale": 0.95, "tone_variation": 0.55, "worn": [0.6, 0.585, 0.55], "vary": 0.18},
+ "MI_LimeSplit": {"from": "MI_Bamboo", "tint": [1.12, 1.14, 1.35], "roughness_scale": 1.2, "tone_variation": 0.6, "two_sided": true, "vary": 0.08},
+ "MI_LimeCord": {"from": "MI_Rope", "tint": [1.0, 0.9, 0.72], "tone_variation": 0.35},
+ "MI_LimeGlow": {"from": "MI_Embers", "tint": [0.4, 0.2, 0.12], "emission": [1.0, 0.2, 0.03, 520.0]}
+}

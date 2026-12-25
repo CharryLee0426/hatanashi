@@ -1,0 +1,195 @@
+{
+ "SM_RoomBarrack_A": {
+  "pivot": "centre on the ground, doors to -Y",
+  "posts": [],
+  "triangles": [
+   16532
+  ],
+  "size_m": [
+   11.511,
+   6.42,
+   4.42
+  ],
+  "min_m": [
+   -5.756,
+   -3.21,
+   -0.1
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodGrey",
+   "MI_WoodCharred",
+   "MI_Stone"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomEarthWall_B": {
+  "pivot": "left end on the ground, along +X",
+  "posts": [],
+  "triangles": [
+   1376
+  ],
+  "size_m": [
+   4.206,
+   0.519,
+   3.058
+  ],
+  "min_m": [
+   -0.1,
+   -0.259,
+   -0.304
+  ],
+  "materials": [
+   "MI_RoomMudFresh",
+   "MI_RoomLogFresh",
+   "MI_BambooPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomGateTower_A": {
+  "pivot": "threshold centre on the ground, outside to -Y",
+  "posts": [],
+  "triangles": [
+   41092
+  ],
+  "size_m": [
+   12.909,
+   8.018,
+   10.941
+  ],
+  "min_m": [
+   -6.454,
+   -2.409,
+   -0.522
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_Stone",
+   "MI_RoomMudFresh",
+   "MI_WoodCharred",
+   "MI_WoodDark",
+   "MI_IronForged",
+   "MI_WoodPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomGreatFrame_A": {
+  "pivot": "centre on the ground, front to -Y",
+  "posts": [],
+  "triangles": [
+   9176
+  ],
+  "size_m": [
+   17.842,
+   12.017,
+   11.444
+  ],
+  "min_m": [
+   -8.223,
+   -7.417,
+   -0.517
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodPale",
+   "MI_Rope"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomScaffold_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [],
+  "triangles": [
+   1280
+  ],
+  "size_m": [
+   8.745,
+   2.763,
+   7.969
+  ],
+  "min_m": [
+   -4.362,
+   -1.399,
+   -0.404
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomStump_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   132
+  ],
+  "size_m": [
+   0.681,
+   0.679,
+   1.041
+  ],
+  "min_m": [
+   -0.345,
+   -0.325,
+   -0.528
+  ],
+  "materials": [
+   "MI_BarkCedar",
+   "MI_WoodPale"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTurret_A": {
+  "pivot": "centre on the ground, front to -Y",
+  "posts": [],
+  "triangles": [
+   23220
+  ],
+  "size_m": [
+   8.155,
+   6.955,
+   9.313
+  ],
+  "min_m": [
+   -4.077,
+   -3.477,
+   -0.1
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_RoomMudFresh",
+   "MI_WoodCharred",
+   "MI_WoodGrey",
+   "MI_Stone"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomTurret_B": {
+  "pivot": "as A, half built",
+  "posts": [],
+  "triangles": [
+   10432
+  ],
+  "size_m": [
+   10.66,
+   8.455,
+   9.524
+  ],
+  "min_m": [
+   -5.201,
+   -5.439,
+   -0.404
+  ],
+  "materials": [
+   "MI_RoomLogFresh",
+   "MI_RoomMudFresh",
+   "MI_WoodCharred",
+   "MI_BambooPale",
+   "MI_WoodPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ }
+}

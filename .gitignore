@@ -1,0 +1,21 @@
+# Unreal caches and build products
+/Binaries/
+/Intermediate/
+/Saved/
+/DerivedDataCache/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+/Dist/
+/out/
+*.xcodeproj/
+*.xcworkspace/
+*.sln
+.vs/
+.vscode/
+.idea/
+.DS_Store
+__pycache__/
+*.blend1
+/SourceArt/_cache/
+/.claude/
+/.worktrees/

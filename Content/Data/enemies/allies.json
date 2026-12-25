@@ -1,0 +1,94 @@
+{
+  "enemies": [
+    {
+      "id": "ally_toothless", "displayName": "豁牙", "archetype": "ally_hold", "counterHint": "自己人。他缠住的那一个，暂时顾不上你。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_yahei", "displayName": "弥平", "archetype": "ally_hold", "counterHint": "自己人。他缠住的那一个，暂时顾不上你。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_saburota", "displayName": "三郎太", "archetype": "ally_shield", "counterHint": "自己人。弹丸打在他的竹束上，只挡得住两下。",
+      "threatCost": 0, "preferredRange": 1.4, "aggression": 0.6, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 130, "maxStamina": 90, "moveSpeed": 4.0, "radius": 0.4, "turnDegreesPerSecond": 360, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "cover": {"radius": 0.7, "hits": 2}, "tuning": {"ahead": 1.3},
+      "moves": [
+        {"id": "move_ally_shield", "startup": 30, "tracking": 20, "active": 4, "recovery": 30, "range": 1.5, "arcDegrees": 80, "damage": 4, "postureDamage": 14, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_matsukichi", "displayName": "松吉", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_choshichi", "displayName": "长七", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_genkichi", "displayName": "源吉", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_sahei", "displayName": "佐平", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_tomekichi", "displayName": "留吉", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_kogo", "displayName": "小吾", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    },
+    {
+      "id": "ally_newcomer", "displayName": "城外来的人", "archetype": "ally_hold", "counterHint": "自己人。你叫到他，他就来；叫一回，少一回。",
+      "threatCost": 0, "preferredRange": 2.3, "aggression": 0.8, "thinkInterval": 12,
+      "maxHealth": 90, "maxPosture": 90, "maxStamina": 90, "moveSpeed": 3.2, "radius": 0.35, "turnDegreesPerSecond": 240, "postureRegenPerSecond": 12, "parryWindow": 0,
+      "staggerTicks": 20, "brokenTicks": 110, "tuning": {"leash": 6},
+      "moves": [
+        {"id": "move_ally_thrust", "startup": 34, "tracking": 22, "active": 4, "recovery": 34, "range": 2.6, "arcDegrees": 30, "damage": 8, "postureDamage": 12, "hitstop": 4, "telegraph": "normal"}
+      ]
+    }
+  ]
+}

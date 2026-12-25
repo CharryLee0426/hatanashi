@@ -1,0 +1,49 @@
+{
+ "id": "room_ch3_rice_store", "map": "/Game/Hata/Maps/Ch3/L_ch3_rice_store", "kind": "combat", "name": "米藏",
+ "design": {
+  "silhouette": "White storehouses push their corners into the yard from both sides, orange where the last sun strikes them and blue where it does not, and their tiled roofs step up against the sky.",
+  "landmark": "The open store on the right with rice from the ground to the beam.",
+  "fight": "Every white corner hides the next man, and the fork wants to push one against a wall. Three stacks and a cart stop arrows; the way between them changes from open to blind every four steps.",
+  "story": "The rice of the autumn is stacked up to the beams while the villages were told the town is starving. One bale at the foot of the wall has a hole, and nobody thought it worth a broom."
+ },
+ "light": {"preset": "dusk", "ev": 7.7, "sun": {"yaw": -38, "pitch": -9.5, "lux": 1700, "temperature": 2900, "angle": 0.8}, "sky": {"nits": 150, "turn": 0.36, "horizon": [1.45, 0.98, 0.84], "zenith": [0.62, 0.76, 1.08], "glow": [150, 70, 34], "cap": 480}, "sky_scale": 1.6, "fog": {"density": 0.007, "luminance": [54, 48, 54], "glow": [24, 11, 6]}},
+ "ground": {"layers": ["street", "swept", "grass", "stone"], "noise": 0.035, "seed": 547, "forest": [0.026, 0.026, 0.020], "loose": 1},
+ "hills": {"start": 78, "rise": 46, "open": [[-44, 34], [180, 24]], "horizon": 0.4},
+ "height": [],
+ "paint": [
+  {"path": [[-60, 0.4], [-16, 0.1], [0, 0.2], [12, -0.4], [24, -0.4], [60, 2]], "width": 3.2, "soft": 1.8, "ragged": 0.9, "layer": 1, "amount": 0.55}, {"path": [[4, -1], [9, -5.6], [18, -6.4]], "width": 1.8, "soft": 1.4, "ragged": 0.8, "layer": 1, "amount": 0.45}, {"path": [[-3, 4], [-3, 7]], "width": 5.0, "soft": 1.4, "ragged": 0.8, "layer": 1, "amount": 0.5},
+  {"path": [[-30, -0.8], [-4, -0.9], [4, -1.6], [10, -5.2]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.62}, {"path": [[-30, 0.8], [-4, 0.7], [5.4, 0.0], [11, -4.0]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.62}, {"path": [[-30, 1.6], [-6, 2.0], [-2.4, 5.6]], "width": 0.26, "soft": 0.24, "ragged": 0.06, "layer": "wet", "amount": 0.58},
+  {"at": [-8.6, -7.0], "r": 1.4, "soft": 1.8, "ragged": 0.9, "layer": "wet", "amount": 0.34}, {"at": [9.4, 1.4], "r": 1.2, "soft": 1.6, "ragged": 0.9, "layer": "wet", "amount": 0.4}
+ ],
+ "walk": [[-17.4, -2.8], [-11.6, -3.0], [-10.6, -8.8], [-2.0, -8.8], [-1.9, -4.5], [5.1, -4.5], [5.2, -8.6], [11.7, -8.6], [11.7, 5.4], [10.0, 5.4], [9.9, 4.5], [3.0, 4.5], [2.9, 7.2], [-9.4, 7.2], [-11.4, 3.2], [-17.4, 3.0]],
+ "fight": [0.6, -0.4, 9.0],
+ "cells": [{"cell": "A", "at": [-14.2, -4.1], "yaw": 0}, {"cell": "C", "at": [-18.4, -4.2], "yaw": 1}, {"cell": "A", "at": [21.0, -9.0], "face": 180, "solid": false}, {"cell": "B", "at": [21.2, -3.8], "face": 181, "solid": false}, {"cell": "C", "at": [21.0, 1.4], "face": 180, "solid": false}, {"cell": "A", "at": [21.0, 5.6], "face": 179, "solid": false}],
+ "things": [
+  {"m": "TownStore_A", "at": [-6.8, -9.8], "yaw": 0}, {"m": "TownStore_A", "at": [1.6, -5.5], "yaw": 0}, {"m": "TownStore_B", "at": [8.4, -9.7], "yaw": 0}, {"m": "TownStore_A", "at": [6.5, 5.5], "yaw": 180}, {"m": "TownStore_B", "at": [-14.0, 4.4], "yaw": 180},
+  {"m": "CastleRiceHall_A", "at": [-6.6, 8.2], "yaw": 180}, {"m": "TownRoof_B", "at": [-6.6, 8.2], "yaw": 180}, {"m": "CastleRiceHall_A", "at": [-0.2, 8.3], "yaw": 180}, {"m": "TownRoof_B", "at": [-0.2, 8.3], "yaw": 180},
+  {"m": "CastleRice_A", "at": [-2.4, 7.0], "yaw": 186, "solid": false},
+  {"m": "TownBales_B", "at": [-3.6, 2.9], "yaw": 78, "cover": 0}, {"m": "TownBales_B", "at": [2.4, -2.3], "yaw": 12, "cover": 0}, {"m": "TownBales_B", "at": [6.9, 1.7], "yaw": 100, "cover": 0}, {"m": "TownCart_A", "at": [-5.2, -4.8], "yaw": 24, "post": 0.9},
+  {"m": "TownKido_A", "at": [12.8, -6.2], "face": 180, "post": 0.14}, {"m": "TownGateLeaf_A", "at": [12.9, -7.7], "face": 258}, {"m": "TownMudGate_A", "at": [12.8, -0.6], "face": 180, "post": 0.25}, {"m": "TownMudGate_A", "at": [12.8, 3.5], "face": 180, "post": 0.25},
+  {"m": "TownTub_A", "at": [5.7, -5.6], "yaw": 80, "post": 0.45}, {"m": "TownBales_A", "at": [9.2, -7.8], "yaw": 4, "post": 0.8}, {"m": "WorksDesk_A", "at": [1.4, 6.0], "yaw": 200}, {"m": "SandalLost", "at": [-1.6, 1.4], "yaw": 110}, {"m": "TownLantern_B", "at": [2.5, 5.6], "yaw": 220, "post": 0.12, "shadow": false}, {"m": "WoodBucket", "at": [4.6, -4.4], "yaw": 40}
+ ],
+ "rows": [
+  {"m": "TownMudWall_B", "pts": [[12.8, -3.7], [12.8, -2.4]], "step": 2, "post": false}, {"m": "TownMudWall_B", "pts": [[12.8, 5.4], [12.8, 7.4]], "step": 2, "post": false}, {"m": "TownWall_B", "pts": [[-3.8, -9.9], [-1.6, -9.9]], "step": 2, "post": false}, {"m": "TownWall_B", "pts": [[4.8, -9.8], [6.4, -9.8]], "step": 2, "post": false},
+  {"m": "TownWall_B", "pts": [[12.8, -11.3], [12.8, -9.3]], "step": 2, "post": false}, {"m": "TownMudWall_B", "pts": [[-10.8, 8.4], [-9.6, 8.4]], "step": 2, "flip": true, "post": false}, {"m": ["TownMudWall_D", "TownMudWall_A"], "pts": [[-11.9, 8.2], [-11.9, 4.2]], "step": 4, "post": false}, {"m": ["TownMudWall_D", "TownMudWall_A"], "pts": [[-11.8, -3.8], [-11.0, -9.6]], "step": 4, "post": false}
+ ],
+ "sets": [{"set": "keep", "at": [98, -92], "yaw": -44}, {"set": "town", "at": [-6, 20.5], "yaw": 90}, {"set": "town", "at": [27, 14], "yaw": 0}],
+ "plants": [
+  {"use": "tufts", "path": [[-9.8, -9.0], [-3, -9.0]], "width": 0.5, "every": 0.5, "s": [0.5, 1.1], "clump": 0.5}, {"use": "tufts", "path": [[5.4, -9], [11.6, -9]], "width": 0.5, "every": 0.5, "s": [0.5, 1.1], "clump": 0.5}, {"use": "tufts", "path": [[12.3, -9], [12.3, 6]], "width": 0.4, "every": 0.5, "s": [0.5, 1.1], "clump": 0.5},
+  {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[-9, 4.6], [2.6, 4.6], [2.6, 7.2], [-9, 7.2]], "every": 0.95}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "area": [[-9, -4], [9, -4], [9, 4], [-9, 4]], "every": 2.6}, {"use": "straw", "mats": {"MI_LeafAutumn": "MI_StrawGold"}, "at": [9.4, -6.9], "r": 1.3, "every": 0.9},
+  {"use": "cedars", "m": ["TreeCedar_A", "TreeCedar_C"], "near": ["TreeCedar_A", "TreeCedar_C"], "ring": [82, 200], "shade": 115, "open": [[-44, 32]], "clear": true}
+ ],
+ "lamps": [{"at": [2.25, 5.35, 1.82], "lumens": 9000, "reach": 9, "source": 0.08, "temperature": 2100}],
+ "smoke": [{"at": [22, 4, 4], "drift": [4, -3], "tall": 14, "size": 1.0, "amount": 0.10, "speed": 0.03, "shade": 1.0}],
+ "markers": {
+  "start": [-11.4, 0.1, 0],
+  "enemies": [[1.2, 1.0, 180], [6.2, -2.6, 170], [5.4, 3.2, 190], [8.8, -0.4, 180], [7.4, -6.2, 150], [0.2, 4.4, 200], [10.4, 2.6, 185], [9.9, -4.2, 170], [3.9, -0.4, 180], [-3.0, 5.6, 210]],
+  "doors": [[11.1, -6.2, 180], [11.1, -0.6, 180], [11.1, 3.5, 180]],
+  "look": [{"id": "line_ch3_room_rice_01", "at": [1.5, 8.3, 1.45]}, {"id": "line_ch3_room_rice_again_01", "at": [-2.4, 7.0, 0.12]}],
+  "reward": [4.4, 0.6, 180], "listen": [0.6, 0, 16]
+ },
+ "shots": {"game": [-7.4, 0.2, 0], "fight": [-3.2, 0.0, 4], "close": [-3.6, 3.6, 70], "wide": {"eye": [-13.5, -6.4, 7.0], "look": [3, 1.5, 0.6], "fov": 78}}
+}

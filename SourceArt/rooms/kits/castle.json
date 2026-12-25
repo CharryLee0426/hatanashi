@@ -1,0 +1,396 @@
+{
+ "SM_RoomCastleBoatHalf_A": {
+  "pivot": "pivot and frame of SM_FerryBoat_A: put it where the boat is",
+  "posts": [],
+  "triangles": [
+   8508
+  ],
+  "size_m": [
+   5.999,
+   1.688,
+   0.935
+  ],
+  "min_m": [
+   -3.253,
+   -0.839,
+   0.067
+  ],
+  "materials": [
+   "MI_WoodPale",
+   "MI_WoodGrey"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleBolt_A": {
+  "pivot": "middle of the beam on the ground, along X",
+  "posts": [],
+  "triangles": [
+   2044
+  ],
+  "size_m": [
+   3.0,
+   0.404,
+   0.21
+  ],
+  "min_m": [
+   -1.5,
+   -0.3,
+   -0.017
+  ],
+  "materials": [
+   "MI_TownWoodNew",
+   "MI_Rope"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomCastleIrons_A": {
+  "pivot": "pivot and frame of SM_RoomTownGateLeaf_B",
+  "posts": [],
+  "triangles": [
+   832
+  ],
+  "size_m": [
+   0.786,
+   0.316,
+   0.52
+  ],
+  "min_m": [
+   0.367,
+   0.055,
+   0.95
+  ],
+  "materials": [
+   "MI_IronForged"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleIrons_B": {
+  "pivot": "pivot and frame of SM_RoomTownGateLeaf_C",
+  "posts": [],
+  "triangles": [
+   832
+  ],
+  "size_m": [
+   0.787,
+   0.317,
+   0.52
+  ],
+  "min_m": [
+   -1.153,
+   0.054,
+   0.95
+  ],
+  "materials": [
+   "MI_IronForged"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleKudzu_A": {
+  "pivot": "middle of the bar of SM_RoomTownDyePoles_A (3.386 m above its pivot), seen from -Y",
+  "posts": [],
+  "triangles": [
+   5506
+  ],
+  "size_m": [
+   2.006,
+   0.256,
+   3.109
+  ],
+  "min_m": [
+   -1.018,
+   -0.129,
+   -3.067
+  ],
+  "materials": [
+   "MI_CastleKudzu",
+   "MI_CastleRopeWhite",
+   "MI_CastleDye"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleLanternWork_A": {
+  "pivot": "centre on the ground; he sits at (0, 0.25) and looks to -Y",
+  "posts": [],
+  "triangles": [
+   4384
+  ],
+  "size_m": [
+   1.901,
+   1.668,
+   0.69
+  ],
+  "min_m": [
+   -0.95,
+   -0.817,
+   0.002
+  ],
+  "materials": [
+   "MI_StrawGold",
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_CastleLantern",
+   "MI_TownBamboo",
+   "MI_BambooPale",
+   "MI_TownPot",
+   "MI_RoomWorksPaper"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomCastleLanterns_A": {
+  "pivot": "middle of the ground below it, the pictures to -Y; lights of the room at (-1.1, -0.35, 2.2), (1.1, -0.35, 2.2) and (0, -0.35, 1.2)",
+  "posts": [
+   [
+    -1.87,
+    0.06,
+    0.1
+   ],
+   [
+    1.87,
+    0.06,
+    0.1
+   ]
+  ],
+  "triangles": [
+   44386
+  ],
+  "size_m": [
+   4.06,
+   1.008,
+   2.862
+  ],
+  "min_m": [
+   -2.02,
+   -0.181,
+   -0.081
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_Rope",
+   "MI_CastleLantern",
+   "MI_TownWoodDark"
+  ],
+  "collision_hulls": 3
+ },
+ "SM_RoomCastleMoonTub_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   7516
+  ],
+  "size_m": [
+   1.573,
+   1.003,
+   0.929
+  ],
+  "min_m": [
+   -0.794,
+   -0.46,
+   -0.005
+  ],
+  "materials": [
+   "MI_TownWood",
+   "MI_TownWoodDark",
+   "MI_TownBamboo",
+   "MI_RoomStillWater",
+   "MI_CastleMoon"
+  ],
+  "collision_hulls": 1
+ },
+ "SM_RoomCastlePuddle_A": {
+  "pivot": "centre on the ground, along X",
+  "posts": [],
+  "triangles": [
+   3936
+  ],
+  "size_m": [
+   2.733,
+   1.72,
+   0.004
+  ],
+  "min_m": [
+   -1.369,
+   -0.889,
+   -0.001
+  ],
+  "materials": [
+   "MI_CastleDye"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleRiceHall_A": {
+  "pivot": "middle of the front on the ground, the bales to -Y; under SM_RoomTownRoof_B, 6 m wide",
+  "posts": [],
+  "triangles": [
+   139448
+  ],
+  "size_m": [
+   6.214,
+   5.474,
+   3.379
+  ],
+  "min_m": [
+   -3.104,
+   -0.86,
+   -0.099
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_TownWoodDark",
+   "MI_TownWood",
+   "MI_StrawGold",
+   "MI_Rope"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomCastleRice_A": {
+  "pivot": "centre on the ground, the torn bale at +Y",
+  "posts": [],
+  "triangles": [
+   48076
+  ],
+  "size_m": [
+   2.419,
+   1.515,
+   0.26
+  ],
+  "min_m": [
+   -1.201,
+   -0.793,
+   -0.052
+  ],
+  "materials": [
+   "MI_CastleRice"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleRinse_A": {
+  "pivot": "middle of the pole on the water, the current towards +X",
+  "posts": [],
+  "triangles": [
+   8440
+  ],
+  "size_m": [
+   6.12,
+   2.662,
+   1.295
+  ],
+  "min_m": [
+   -0.059,
+   -1.321,
+   -0.953
+  ],
+  "materials": [
+   "MI_TownBamboo",
+   "MI_WoodGrey",
+   "MI_Rope",
+   "MI_TownIndigoMid",
+   "MI_CastleKudzu",
+   "MI_TownCloth",
+   "MI_TownIndigo"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleRope_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   5924
+  ],
+  "size_m": [
+   1.881,
+   0.945,
+   0.212
+  ],
+  "min_m": [
+   -0.956,
+   -0.48,
+   -0.033
+  ],
+  "materials": [
+   "MI_WoodGrey",
+   "MI_CastleRopeWhite"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleStove_A": {
+  "pivot": "centre of the tea stove: the kettle at (-0.45, 0), mouth of the fire to -Y at (-0.45, -0.45)",
+  "posts": [],
+  "triangles": [
+   5092
+  ],
+  "size_m": [
+   0.966,
+   1.59,
+   1.098
+  ],
+  "min_m": [
+   -0.935,
+   -0.996,
+   -0.1
+  ],
+  "materials": [
+   "MI_RoomWorksDaub",
+   "MI_LimeRockBurnt",
+   "MI_LimeWhite",
+   "MI_LimeGlow",
+   "MI_WoodCharred",
+   "MI_TownWood",
+   "MI_RoomIronPot"
+  ],
+  "collision_hulls": 0
+ },
+ "SM_RoomCastleTeaStove_A": {
+  "pivot": "centre on the ground, mouth of the fire to -Y at (-0.45, -0.45)",
+  "posts": [],
+  "triangles": [
+   11462
+  ],
+  "size_m": [
+   2.352,
+   1.675,
+   1.098
+  ],
+  "min_m": [
+   -1.132,
+   -0.996,
+   -0.1
+  ],
+  "materials": [
+   "MI_RoomWorksDaub",
+   "MI_LimeRockBurnt",
+   "MI_LimeWhite",
+   "MI_LimeGlow",
+   "MI_WoodCharred",
+   "MI_TownWood",
+   "MI_RoomIronPot",
+   "MI_TownCloth",
+   "MI_CastleBowl",
+   "MI_TownPot",
+   "MI_TownWoodDark",
+   "MI_TownBamboo"
+  ],
+  "collision_hulls": 2
+ },
+ "SM_RoomCastleThread_A": {
+  "pivot": "centre on the ground",
+  "posts": [],
+  "triangles": [
+   5904
+  ],
+  "size_m": [
+   1.553,
+   0.506,
+   0.225
+  ],
+  "min_m": [
+   -0.692,
+   -0.264,
+   -0.036
+  ],
+  "materials": [
+   "MI_Stone",
+   "MI_CastleThread"
+  ],
+  "collision_hulls": 0
+ }
+}

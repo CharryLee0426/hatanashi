@@ -1,0 +1,12 @@
+{
+  "boons": [
+    {"id": "boon_brace_riposte", "name": "回枪", "school": "竹枪", "rarity": 0, "minRank": "ashigaru", "behaviour": "brace_riposte",
+      "description": "架枪迎击成功后 0.6 秒内，可以直接从架枪接出一次攻击。这次攻击没有起手动作，也不消耗气力。",
+      "laterDescription": "架枪迎击成功后 0.6 秒内，可以直接从架枪接出一次攻击。这次攻击没有起手动作，也不消耗气力。每间房第一次架枪迎击成功，恢复 8 点生命。"},
+    {"id": "boon_brace_advance", "name": "进枪", "school": "竹枪", "rarity": 1, "minRank": "ashigaru", "behaviour": "brace_advance",
+      "mods": [{"stat": "brace_damage", "mul": 1.3}],
+      "description": "架枪迎击造成的伤害提高 30%。架枪时可以用平时 40% 的速度移动，架枪不会因此解除。架枪期间每走 1 米消耗 6 点气力，气力耗尽时架枪解除。"},
+    {"id": "boon_brace_shock", "name": "枪衾", "school": "竹枪", "rarity": 2, "minRank": "ashigaru", "behaviour": "brace_shockwave", "requires": ["boon_brace_riposte"],
+      "description": "架枪迎击冲锋成功时，以被迎击的敌人为中心，3 米内的其他敌人受到 15 点伤害、30 点架势伤害，并硬直 0.5 秒。"}
+  ]
+}

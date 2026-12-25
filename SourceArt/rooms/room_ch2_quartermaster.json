@@ -1,0 +1,46 @@
+{
+ "id": "room_ch2_quartermaster", "map": "/Game/Hata/Maps/Ch2/L_ch2_quartermaster", "kind": "shop", "name": "军需棚",
+ "design": {
+  "silhouette": "A store without a front wall under a long shingled roof, straw bales piled to its beams on the left of the road; on the right a low wall and the empty valley.",
+  "landmark": "The lamp in the open store, with a wall of straw sandals hanging behind it.",
+  "fight": "No enemies. A bay beside the road that is open to the front, so that the goods can be seen from the path, with three ways on.",
+  "story": "The army has everything here in hundreds: sandals, cord, salve. The pedlar has sold his cloth and sits behind his pack among goods that all look the same."
+ },
+ "light": {"preset": "overcast", "sky": {"nits": 760, "turn": 0.62}, "sun": {"yaw": -60, "pitch": -40, "lux": 700, "angle": 10.0}, "fog": {"density": 0.022, "luminance": [330, 365, 405]}, "ev": 8.45},
+ "ground": {"layers": ["earth", "gravel", "grass", "soil"], "noise": 0.04, "seed": 139, "forest": [0.036, 0.040, 0.024], "loose": 1},
+ "hills": {"start": 30, "rise": 50, "open": [[40, 60]], "horizon": 0.35},
+ "height": [
+  {"area": [[-60, 13], [40, 13], [60, 90], [-60, 90]], "soft": 12, "ragged": 0.3, "by": -7.0}, {"area": [[-60, 40], [60, 40], [90, 160], [-90, 160]], "soft": 30, "by": -14.0}, {"area": [[-50, -15], [40, -15], [44, -70], [-50, -70]], "soft": 5, "ragged": 0.3, "by": 4.5},
+  {"area": [[-30, -13], [24, -13], [24, 10], [-30, 10]], "soft": 1.6, "to": 0.0}, {"path": [[18, 0], [34, 2], [60, 10]], "width": 6, "soft": 6, "to": [0.0, 2.0]}
+ ],
+ "paint": [
+  {"area": [[-90, -90], [90, -90], [90, 90], [-90, 90]], "soft": 1, "layer": 2}, {"area": [[-30, -12], [20, -12], [22, 8.4], [-30, 8.4]], "soft": 1.8, "ragged": 1.2, "layer": 1}, {"path": [[-34, 1.8], [-10, 1.6], [6, 1.6], [18, 0.4], [34, 2], [60, 10]], "width": 4.6, "soft": 2.2, "ragged": 1.6, "layer": 0}, {"area": [[-3.4, -9.4], [8.4, -9.4], [8.4, -2.4], [-3.4, -2.4]], "soft": 1.2, "ragged": 0.8, "layer": 3},
+  {"path": [[-20, 1.0], [0, 0.9], [18, -0.3], [34, 1.2], [60, 9.2]], "width": 0.2, "soft": 0.6, "ragged": 0.4, "layer": "wet", "amount": 0.68}, {"path": [[-20, 2.6], [0, 2.5], [18, 1.2], [34, 2.8], [60, 10.8]], "width": 0.2, "soft": 0.6, "ragged": 0.4, "layer": "wet", "amount": 0.68}, {"at": [-6.0, 3.6], "r": 0.9, "soft": 1.6, "ragged": 0.7, "layer": "wet", "amount": 0.86}
+ ],
+ "walk": [[-17.0, -2.4], [-10.0, -3.6], [-4.7, -4.95], [-3.3, -5.0], [-2.6, -7.0], [7.4, -7.0], [8.6, -5.0], [13.0, -6.6], [16.6, -6.4], [16.8, 6.6], [12.0, 6.8], [-6.0, 6.8], [-12.0, 5.8], [-17.0, 4.2]],
+ "fight": [0, 0.4, 7.4],
+ "things": [
+  {"m": "LimeShed_A", "at": [-1.0, -7.0], "face": 90, "s": [1.12, 1.0, 1.05]}, {"m": "LimeShed_A", "at": [4.2, -7.0], "face": 90, "s": [1.12, 1.0, 1.05]},
+  {"m": "WorksSandalRack", "at": [0.4, -8.2], "face": 90, "s": 1.0}, {"m": "WorksSandalRack", "at": [3.0, -8.25], "face": 91, "s": 1.02}, {"m": "WorksSandalRack", "at": [5.6, -8.2], "face": 89, "s": 1.0},
+  {"m": "LowTable", "at": [2.3, -5.3], "yaw": 4, "s": 1.25}, {"m": "WaterBowl", "at": [2.1, -5.3, 0.36], "yaw": 0, "s": 0.8, "solid": false}, {"m": "WaterBowl", "at": [2.5, -5.2, 0.36], "yaw": 80, "s": 0.8, "solid": false}, {"m": "Register", "at": [4.6, -5.4, 0.02], "yaw": 80, "s": 0.6, "solid": false}, {"m": "CashChest", "at": [0.8, -5.8], "face": 80, "s": 0.85, "post": 0.35},
+  {"m": "PeddlerPack", "at": [3.5, -5.2], "yaw": 24, "post": 0.4}, {"m": "SandalBundle", "at": [1.2, -4.6], "yaw": 30, "s": 1.25, "solid": false}, {"m": "SandalBundle", "at": [1.7, -4.4], "yaw": 80, "s": 1.25, "solid": false}, {"m": "SandalBundle", "at": [1.4, -4.5, 0.15], "yaw": 55, "s": 1.25, "solid": false}, {"m": "SandalBundle", "at": [5.4, -4.6], "yaw": -20, "s": 1.25, "solid": false}, {"m": "SandalBundle", "at": [5.8, -5.0], "yaw": 30, "s": 1.25, "solid": false},
+  {"m": "LimeRope_A", "at": [6.3, -5.6], "yaw": 100, "s": 0.8}, {"m": "LimeMatchRack_A", "at": [7.6, -4.2], "face": 100, "post": 0.8}, {"m": "ClothHeap", "at": [4.2, -4.3], "yaw": 6, "s": 0.8, "solid": false}, {"m": "Lamp", "at": [2.9, -5.3, 0.36], "yaw": 0, "solid": false},
+  {"m": "SpearRack", "at": [11.2, -7.0], "face": 92, "post": 0.8}, {"m": "LimeCart_A", "at": [-6.4, 5.6], "yaw": 4, "post": 0.9}, {"m": "Cart", "at": [1.8, 5.8], "yaw": 176, "post": 1.0}, {"m": "RiceBale", "at": [1.0, 5.8, 0.78], "yaw": 86, "solid": false}, {"m": "RiceBale", "at": [1.6, 5.8, 0.78], "yaw": 92, "solid": false}, {"m": "RiceBale", "at": [2.2, 5.8, 0.78], "yaw": 88, "solid": false}, {"m": "RiceBale", "at": [1.3, 5.8, 1.16], "yaw": 90, "solid": false}, {"m": "RiceBale", "at": [1.9, 5.8, 1.16], "yaw": 86, "solid": false},
+  {"m": "WorksBarePole", "at": [-9.6, -4.2], "yaw": 90, "post": 0.12}, {"m": "WorksBarePole", "at": [9.6, -5.4], "yaw": 84, "s": 1.02, "post": 0.12}, {"m": "Lantern", "at": [10.6, 4.8], "yaw": 0, "post": 0.35}, {"m": "WorksBarePole", "at": [19.4, -3.2], "yaw": 84}, {"m": "WorksBarePole", "at": [19.8, 4.0], "yaw": 90, "s": 0.98}, {"m": "WorksBarePole", "at": [31.0, -1.6], "yaw": 80}, {"m": "WorksBarePole", "at": [31.0, 5.2], "yaw": 80, "s": 0.98}, {"m": "WoodBucket", "at": [-0.2, -4.6], "yaw": 0, "solid": false}, {"m": "Jingasa", "at": [6.6, -4.4, 0.2], "yaw": 40, "solid": false}, {"m": "Jingasa", "at": [6.5, -4.3, 0.28], "yaw": 80, "solid": false}, {"m": "Jingasa", "at": [6.55, -4.4, 0.36], "yaw": 10, "solid": false},
+  {"m": "Barrack", "at": [17.6, -13.4], "face": 96, "mats": {"MI_RoomMudFresh": "MI_RoomPlasterWhite", "MI_RoomLogFresh": "MI_WoodDark", "MI_WoodPale": "MI_WoodGrey", "MI_Stone": "MI_LimeRock"}}, {"m": "Turret_A", "at": [31.0, -10.0], "face": 190, "s": 1.1, "mats": {"MI_RoomMudFresh": "MI_RoomPlasterWhite", "MI_RoomLogFresh": "MI_WoodDark", "MI_WoodPale": "MI_WoodGrey", "MI_Stone": "MI_LimeRock"}}
+ ],
+ "rows": [
+  {"m": "RiceBale", "pts": [[-3.86, -9.15], [-3.86, -5.09]], "step": 0.58, "turn": -90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.00, "tilt": false, "post": false}, {"m": "RiceBale", "pts": [[-3.82, -8.86], [-3.82, -5.38]], "step": 0.58, "turn": 90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.42, "tilt": false, "post": false}, {"m": "RiceBale", "pts": [[-3.86, -8.57], [-3.86, -5.67]], "step": 0.58, "turn": -90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.84, "tilt": false, "post": false}, {"m": "RiceBale", "pts": [[-3.82, -8.28], [-3.82, -5.96]], "step": 0.58, "turn": 90, "loose": [0.03, 5], "vary": 0.05, "dz": 1.26, "tilt": false, "post": false},
+  {"m": "RiceBale", "pts": [[8.40, -9.00], [8.40, -6.10]], "step": 0.58, "turn": -90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.00, "tilt": false, "post": false}, {"m": "RiceBale", "pts": [[8.44, -8.71], [8.44, -6.39]], "step": 0.58, "turn": 90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.42, "tilt": false, "post": false}, {"m": "RiceBale", "pts": [[8.40, -8.42], [8.40, -6.68]], "step": 0.58, "turn": -90, "loose": [0.03, 5], "vary": 0.05, "dz": 0.84, "tilt": false, "post": false},
+  {"m": "EarthWall", "pts": [[-26.0, -9.8], [13.0, -9.8]], "step": 4.2, "s": 0.98, "post": false, "mats": {"MI_RoomMudFresh": "MI_RoomPlasterWhite", "MI_RoomLogFresh": "MI_WoodDark", "MI_WoodPale": "MI_WoodGrey", "MI_Stone": "MI_LimeRock"}},
+  {"m": "StoneWall_A", "pts": [[-16.0, 6.2], [-8.0, 7.6], [4.0, 7.9], [16.0, 7.7]], "step": 3.7, "s": 0.8, "mats": {"MI_Stone": "MI_LimeRock", "MI_StoneMossy": "MI_LimeRockWarm"}, "post": false}
+ ],
+ "sets": [{"set": "castle", "at": [122, 14], "yaw": 6}],
+ "plants": [
+  {"use": "tufts", "on": 2, "area": [[-26, -20], [26, -20], [26, 20], [-26, 20]]}, {"use": "straw", "area": [[-4, -8], [9, -8], [9, -2], [-4, -2]], "every": 1.1}, {"use": "straw", "path": [[-10, 5], [12, 5.4]], "width": 2.4, "every": 1.8}, {"use": "tufts", "path": [[-26, -8.9], [-4, -8.9]], "width": 0.6, "every": 0.5, "s": [0.5, 1.0]}, {"use": "tufts", "path": [[9.4, -8.9], [14, -8.9]], "width": 0.6, "every": 0.5, "s": [0.5, 1.0]},
+  {"use": "susuki", "path": [[-20, 9.4], [0, 9.8], [20, 9.6]], "width": 2.4}, {"use": "bushes", "path": [[-24, 13], [0, 14], [24, 13]], "width": 5}, {"use": "bushes", "path": [[-26, -13.5], [10, -13.5]], "width": 3}, {"use": "scrub", "not": [{"at": [-22, 1], "r": 9}, {"path": [[14, 0.6], [34, 2.0], [60, 10]], "width": 8.5, "soft": 1.5}]}, {"use": "cedars", "ring": [27, 185], "open": [[10, 14], [70, 34]], "clear": true}
+ ],
+ "lamps": [{"at": [2.9, -5.3, 0.82], "lumens": 5200, "reach": 8, "source": 0.12}, {"at": [2.2, -6.8, 2.2], "lumens": 4200, "reach": 7, "source": 0.12, "shadow": false}, {"at": [10.6, 4.8, 1.05], "lumens": 1100, "reach": 6, "source": 0.10, "shadow": false}],
+ "markers": {"start": [-15.0, 0.8, 0], "enemies": [], "doors": [[14.6, -4.6, 180], [15.4, 0.4, 180], [14.6, 5.0, 180]], "npcs": [{"id": "行商", "at": [3.4, -6.1, 92], "r": 2.2}], "reward": [0.4, 0.4, -60], "listen": [2, -2, 11]},
+ "shots": {"game": [-10.4, 0.8, -8], "fight": [0.6, 0.4, -52], "wide": {"eye": [-8.4, 6.2, 4.6], "look": [3.2, -4.4, 1.0], "fov": 74}}
+}

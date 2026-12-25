@@ -1,0 +1,35 @@
+{
+  "bosses": [
+    {
+      "id": "boss_gensai", "displayName": "玄斋", "title": "灰石城铁炮头",
+      "counterHint": "他往哪条道里站，枪就往哪条道里打，别跟着他。听完三声他们就要点火，趁装药的时候上前打他，火一亮就躲到石垛后面。最后他自己抱起大筒，引信一发白就迎上去打他。",
+      "maxHealth": 720, "maxPosture": 200, "maxStamina": 100, "moveSpeed": 3.0, "radius": 0.45, "turnDegreesPerSecond": 240,
+      "postureRegenPerSecond": 6, "staminaRegenPerSecond": 20, "parryWindow": 0, "staggerTicks": 20, "brokenTicks": 130, "staggerImmunity": 180,
+      "dodgeTicks": 26, "dodgeIFrameStart": 3, "dodgeIFrames": 13, "dodgeDistance": 3.6, "dodgeCost": 0, "guardPostureScale": 0.15, "guardStaminaPerPosture": 0,
+      "summon": {"enemyId": "enemy_charger", "count": 1, "state": "gensai_runner"},
+      "tuning": {
+        "ignite_ticks": 78, "thick_ticks": 18, "volley_ticks": 20, "smoke_ticks": 22, "count_ticks": 70,
+        "lane_damage": 20, "lane_posture": 34, "lane_block_scale": 3, "late_posture": 60, "late_ticks": 60,
+        "lead_ticks": 150, "sign_ticks": 24, "wary_ticks": 90, "rest_ticks": 40, "push_rest": 100, "pistol_from": 5, "pistol_to": 7,
+        "hide_metres": 3, "hide_ticks": 600, "hide_again": 240, "hide_sooner": 50, "pot_damage": 20, "pot_posture": 40,
+        "row_gap": 110, "empty_ticks": 60, "runner_first": 330, "runner_every": 900, "rack_posture": 40,
+        "white_from": 58, "white_to": 112, "misfire_posture": 40, "misfire_damage": 95, "misfire_broken_ticks": 180,
+        "powder_damage": 10, "powder_most": 30, "cannon_within": 6, "cannon_pause": 320, "cannon_waits": 300, "cannon_rest": 90, "cannon_hurry": 50, "early_ticks": 30, "early_later": 20,
+        "flash_ticks": 30, "flash_metres": 3, "flash_damage": 5, "flash_posture": 20,
+        "flash_measures": 4, "flash_wider": 1, "flash_harder": 22, "flash_sooner": 8
+      },
+      "phases": [
+        {"healthBelow": 1.0, "mechanic": "volley_count", "tempo": 1.0, "moves": ["move_gensai_ramrod_1", "move_gensai_ramrod_2", "move_gensai_push", "move_gensai_pistol"]},
+        {"healthBelow": 0.83, "mechanic": "volley_rows", "tempo": 1.0, "moves": ["move_gensai_ramrod_1", "move_gensai_ramrod_2", "move_gensai_push", "move_gensai_pistol"]},
+        {"healthBelow": 0.58, "mechanic": "cannon_misfire", "tempo": 1.0, "moves": ["move_gensai_ramrod_1", "move_gensai_ramrod_2", "move_gensai_push", "move_gensai_cannon"]}
+      ],
+      "moves": [
+        {"id": "move_gensai_ramrod_1", "role": "strike", "startup": 36, "tracking": 24, "active": 4, "recovery": 10, "cancelFrom": 1, "range": 1.9, "lunge": 1.0, "arcDegrees": 100, "damage": 9, "postureDamage": 18, "hitstop": 5, "telegraph": "normal", "keepsGuard": true, "next": "move_gensai_ramrod_2"},
+        {"id": "move_gensai_ramrod_2", "role": "follow_up", "startup": 26, "tracking": 14, "active": 4, "recovery": 44, "range": 1.9, "arcDegrees": 100, "damage": 9, "postureDamage": 18, "hitstop": 5, "telegraph": "normal", "keepsGuard": true, "guardOpen": 44},
+        {"id": "move_gensai_push", "role": "special", "startup": 32, "tracking": 20, "active": 4, "recovery": 40, "cancelFrom": 8, "range": 1.4, "arcDegrees": 100, "damage": 8, "postureDamage": 24, "hitstop": 5, "telegraph": "unparryable", "push": 3.0, "keepsGuard": true, "guardOpen": 20},
+        {"id": "move_gensai_pistol", "role": "special", "startup": 50, "tracking": 36, "active": 2, "recovery": 44, "range": 8, "arcDegrees": 6, "damage": 14, "postureDamage": 26, "hitstop": 6, "telegraph": "projectile", "projectileSpeed": 60, "blockOnly": true},
+        {"id": "move_gensai_cannon", "role": "special", "startup": 112, "tracking": 100, "active": 3, "recovery": 50, "range": 10, "arcDegrees": 40, "damage": 30, "postureDamage": 50, "hitstop": 12, "telegraph": "heavy", "keepsGuard": true, "guardOpen": 50, "breaks": 99}
+      ]
+    }
+  ]
+}

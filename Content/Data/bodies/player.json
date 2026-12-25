@@ -1,0 +1,18 @@
+{
+  "heroes": [
+    {"id": "player", "style": "peasant"},
+    {"id": "player", "style": "spear", "wear": ["SM_DoOkegawa_A"]},
+    {"id": "player", "style": "katana", "mesh": "SK_Sakichi_B", "wear": ["SM_KatanaSaya_A"]},
+    {"id": "player", "style": "katana", "mesh": "SK_Sakichi_C", "wear": ["SM_KatanaSaya_A", "SM_BannerRolled_A"],
+      "clips": {"move_player_flag_plant": "flag_plant", "move_player_flag_pull": "flag_pull"}},
+    {"id": "player", "style": "katana", "mesh": "SK_Sakichi_D", "wear": ["SM_KatanaSaya_A", "SM_BannerRolled_A", "SM_Saihai_A"], "wearAt": {"SM_Saihai_A": "back"},
+      "clips": {"move_player_flag_plant": "flag_plant", "move_player_flag_pull": "flag_pull", "move_player_order_volley": "order_volley", "move_player_order_charge": "order_charge", "move_player_order_shield": "order_guard"}}
+  ],
+  "styles": [
+    {"id": "peasant", "strike": "player_sickle_1"},
+    {"id": "spear", "strike": "player_spear_1"},
+    {"id": "katana", "strike": "ashigaru_slash"},
+    {"id": "bow", "strike": "archer_shot"},
+    {"id": "hub"}
+  ]
+}

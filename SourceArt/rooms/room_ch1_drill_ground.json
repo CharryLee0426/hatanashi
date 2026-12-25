@@ -1,0 +1,43 @@
+{
+ "id": "room_ch1_drill_ground", "map": "/Game/Hata/Maps/Ch1/L_ch1_drill_ground", "kind": "elite", "name": "校场",
+ "design": {
+  "silhouette": "A wide flat yard, three ranks of straw men with their arms out, the drum on its stand against the evening sky.",
+  "landmark": "The war drum on the low platform at the far side.",
+  "fight": "The widest floor on the mountain, made for the charge. The straw men stand in ranks on posts: weave through them and he breaks his line on one. Archers stand by the drum with a clear field.",
+  "story": "The straw men wear sedge hats and farm coats. Orders are shouted behind the wall; the men who answer do not know the words well yet."
+ },
+ "light": {"preset": "dusk", "sun": {"yaw": 96, "pitch": -10}},
+ "ground": {"layers": ["earth", "grass", "gravel", "stone"], "noise": 0.03, "seed": 162, "forest": [0.034, 0.034, 0.020]},
+ "hills": {"start": 32, "rise": 40, "open": [[-20, 24]], "horizon": 0.12},
+ "height": [{"at": [0, 0], "r": 13.0, "soft": 4.0, "to": 0.0}, {"at": [11.4, 0], "r": 2.6, "soft": 1.2, "to": 0.45}, {"path": [[34, -12], [100, -36]], "width": 30, "soft": 20, "by": -3.0}],
+ "paint": [
+  {"area": [[-60, -60], [60, -60], [60, 60], [-60, 60]], "soft": 1, "layer": 1}, {"at": [0, 0], "r": 11.6, "soft": 2.0, "ragged": 1.6, "layer": 0}, {"path": [[-34, 0], [-12, 0]], "width": 3.4, "soft": 1.6, "ragged": 1.0, "layer": 0}, {"path": [[10, -4], [16, -5.6], [28, -9]], "width": 2.0, "soft": 1.4, "ragged": 0.8, "layer": 0}, {"path": [[10, 4], [16, 5.6], [28, 9]], "width": 2.0, "soft": 1.4, "ragged": 0.8, "layer": 0}, {"at": [11.4, 0], "r": 3.0, "soft": 1.2, "layer": 2}, {"path": [[12, 0], [28, 0]], "width": 2.0, "soft": 1.4, "ragged": 0.8, "layer": 0},
+  {"at": [-2.2, -1.0], "r": 1.2, "soft": 2.0, "layer": "wet", "amount": 0.64}, {"at": [5.8, 5.0], "r": 0.9, "soft": 1.6, "layer": "wet", "amount": 0.68}
+ ],
+ "walk": [[-17.8, -2.2], [-13.4, -2.4], [-12.6, -8.0], [-7.6, -12.0], [0, -13.0], [8, -12.0], [12.8, -8.6], [17.8, -8.4], [18.0, 8.4], [12.8, 8.6], [8, 12.0], [0, 13.0], [-7.6, 12.0], [-12.6, 8.0], [-13.4, 2.4], [-17.8, 2.2]],
+ "fight": [-0.4, 0, 11.6],
+ "things": [
+  {"m": "Drum", "at": [11.6, 0], "face": 180, "s": 1.1, "post": 0.9}, {"m": "BannerPole", "at": [12.8, -2.4], "yaw": 180, "s": 1.3, "solid": false}, {"m": "BannerPole", "at": [12.8, 2.4], "yaw": 180, "s": 1.3, "solid": false}, {"m": "FireBasket", "at": [9.4, -2.6], "yaw": 0, "post": 0.35}, {"m": "FireBasket", "at": [9.4, 2.6], "yaw": 40, "post": 0.35},
+  {"m": "SpearRack", "at": [-3.6, -11.6], "face": 94, "post": 0.8}, {"m": "SpearRack", "at": [0.4, -11.9], "face": 90, "post": 0.8}, {"m": "SpearRack", "at": [5.4, 11.2], "face": -98, "post": 0.8}, {"m": "Shield", "at": [6.8, -4.2], "face": 180, "post": 0.45}, {"m": "Shield", "at": [6.8, 4.2], "face": 180, "post": 0.45}, {"m": "RiceBale", "at": [-6.8, 10.4], "yaw": 20, "post": 0.45}, {"m": "RiceBale", "at": [-5.9, 10.8], "yaw": 14, "post": 0.45}, {"m": "RiceBale", "at": [-6.4, 10.6, 0.36], "yaw": 18},
+  {"m": "Jingasa", "at": [-8.6, 9.2, 0.02], "yaw": 40, "solid": false}, {"m": "Jingasa", "at": [2.4, -10.8, 0.02], "yaw": 100, "solid": false}, {"m": "AshigaruSpear", "at": [-1.4, 7.4, 0.04], "yaw": 40, "solid": false}, {"m": "WoodBucket", "at": [7.6, 10.8], "yaw": 0, "solid": false}, {"m": "Tower", "at": [10.4, 14.6], "face": 210}, {"m": "TreeZelkova", "at": [-13.6, -13.0], "yaw": 60}
+ ],
+ "rows": [
+  {"m": "StrawMan", "pts": [[-5.2, -7.0], [-4.6, 0.0], [-5.2, 7.0]], "step": 3.5, "vary": 0.04, "post": 0.3}, {"m": "StrawMan", "pts": [[-0.6, -8.6], [0.0, 0.0], [-0.6, 8.6]], "step": 3.45, "vary": 0.04, "post": 0.3}, {"m": "StrawMan", "pts": [[4.2, -7.0], [4.8, 0.0], [4.2, 7.0]], "step": 3.5, "vary": 0.04, "post": 0.3},
+  {"m": ["Palisade_A", "Palisade_B"], "pts": [[-14.0, 3.0], [-13.4, 8.6], [-8.0, 12.9], [0, 13.9], [8.3, 12.9], [13.2, 9.5]], "step": 2.0, "vary": 0.05, "flip": true, "post": false}, {"m": ["Palisade_B", "Palisade_A"], "pts": [[13.2, -9.5], [8.3, -12.9], [0, -13.9], [-8.0, -12.9], [-13.4, -8.6], [-14.0, -3.0]], "step": 2.0, "vary": 0.05, "flip": true, "post": false},
+  {"m": "Curtain", "pts": [[14.4, -2.2], [14.4, 1.8]], "step": 4.0, "solid": true, "post": false}, {"m": "Palisade_A", "pts": [[13.6, 9.4], [19, 9.2]], "step": 2.0, "post": false}, {"m": "Palisade_A", "pts": [[13.6, -9.4], [19, -9.2]], "step": 2.0, "post": false}
+ ],
+ "sets": [{"set": "fort", "at": [126, -46], "yaw": -20}],
+ "plants": [
+  {"use": "tufts", "on": 1, "area": [[-26, -26], [26, -26], [26, 26], [-26, 26]]}, {"use": "straw", "at": [0, 0], "r": 9, "every": 1.8}, {"use": "susuki", "path": [[-22, -6], [-14, -13], [0, -16], [16, -14]], "width": 3, "clump": 0.35}, {"use": "susuki", "path": [[-22, 6], [-14, 13], [0, 16], [16, 14]], "width": 3, "clump": 0.35}, {"use": "bushes", "path": [[-24, 14], [0, 20], [24, 18]], "width": 6}, {"use": "scrub"}, {"use": "cedars", "ring": [30, 185], "every": 5.6, "open": [[-20, 24]], "clear": true}
+ ],
+ "fires": [{"at": [9.4, -2.6, 1.15], "size": 0.55, "lumens": 9000, "reach": 12}, {"at": [9.4, 2.6, 1.15], "size": 0.55, "lumens": 9000, "reach": 12}],
+ "markers": {
+  "start": [-16.0, 0, 0],
+  "enemies": [[7.4, 0.2, 180], [2.4, 3.6, 180], [2.4, -3.6, 180], [9.6, -5.4, 170], [9.6, 5.4, 190], [2.2, 8.8, 210], [2.2, -9.0, 150], [-2.4, 5.6, 190]],
+  "npcs": [{"id": "民夫", "at": [-12.0, 4.6, -131]}],
+  "doors": [[16.0, -6.4, 180], [16.0, 3.9, 180], [16.0, 7.4, 180]],
+  "look": [{"id": "line_ch1_room_fort_sight_01", "at": [126, -46, 9]}, {"id": "line_ch1_room_straw_men_01", "at": [-4.6, 0, 1.3]}],
+  "reward": [-2.6, 2.0, 0], "listen": [4, 0, 16]
+ },
+ "shots": {"game": [-13.2, 0, 0], "fight": [-3.0, 1.6, -6], "wide": {"eye": [-14, 8.5, 7.5], "look": [4, -2, 0.8], "fov": 74}}
+}

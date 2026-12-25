@@ -1,0 +1,31 @@
+{
+ "id": "room_ch1_peddler", "map": "/Game/Hata/Maps/Ch1/L_ch1_peddler", "kind": "shop", "name": "逃难的行商",
+ "design": {
+  "silhouette": "A cloth awning on four crooked poles beside the road, a warm lamp under it, a bare zelkova arching over both.",
+  "landmark": "The lamp-lit awning.",
+  "fight": "No enemies. A bay beside the road, open to the front so that the goods can be seen from the path, with three ways on.",
+  "story": "The pedlar has spread four rolls of cloth and an account book with more debts than sales. His pack is already half tied: he will not stay the night."
+ },
+ "light": {"preset": "dusk", "sky_scale": 1.55, "ev": 8.6},
+ "ground": {"layers": ["grass", "gravel", "leaves", "stone"], "noise": 0.05, "seed": 173, "forest": [0.034, 0.034, 0.020]},
+ "hills": {"start": 25, "rise": 48, "open": [[-24, 20]], "horizon": 0.12},
+ "height": [{"path": [[-34, -1], [-14, 0], [0, -1.8], [12, -0.6], [34, 0]], "width": 4.0, "soft": 2.6, "to": 0.0}, {"at": [3.2, 3.6], "r": 3.4, "soft": 1.8, "to": 0.05}, {"area": [[-30, 8], [30, 8], [30, 40], [-30, 40]], "soft": 5, "by": 2.2}, {"area": [[-30, -9], [30, -9], [30, -40], [-30, -40]], "soft": 5, "by": -1.8}],
+ "paint": [
+  {"path": [[-34, -1], [-14, 0], [0, -1.8], [12, -0.6], [34, 0]], "width": 3.0, "soft": 1.6, "ragged": 1.0, "layer": 1}, {"at": [2.4, 2.6], "r": 3.6, "soft": 2.0, "ragged": 1.0, "layer": 1, "amount": 0.9}, {"path": [[8, -1.4], [13, -5.2], [24, -9]], "width": 1.5, "soft": 1.4, "ragged": 0.7, "layer": 1, "amount": 0.9}, {"path": [[8, 0], [13, 4.8], [24, 9]], "width": 1.5, "soft": 1.4, "ragged": 0.7, "layer": 1, "amount": 0.9},
+  {"at": [5.8, 6.4], "r": 4.5, "soft": 2.4, "ragged": 1.4, "layer": 2, "amount": 0.9}
+ ],
+ "walk": [[-17.0, -2.6], [-10.6, -3.0], [-7.0, -5.6], [0, -7.0], [6.4, -6.6], [12.2, -7.2], [16.6, -7.2], [16.8, 7.0], [12.2, 7.4], [6.8, 7.4], [0, 7.2], [-5.4, 5.4], [-10.6, 2.8], [-17.0, 2.4]],
+ "fight": [0, 0, 7.4],
+ "things": [
+  {"m": "Awning", "at": [3.4, 4.0], "face": -100, "post": 0.2}, {"m": "ClothHeap", "at": [2.5, 2.9], "yaw": -10, "s": 1.15, "solid": false}, {"m": "ClothHeap", "at": [4.3, 2.8], "yaw": 14, "s": 0.95, "solid": false}, {"m": "PeddlerPack", "at": [4.9, 4.7], "yaw": 200, "post": 0.4}, {"m": "LowTable", "at": [3.4, 3.3], "yaw": -8, "s": 0.9}, {"m": "Register", "at": [3.3, 3.3, 0.27], "yaw": 80, "s": 0.55, "solid": false}, {"m": "CashChest", "at": [1.9, 4.6], "face": -80, "s": 0.8, "post": 0.35}, {"m": "WoodBucket", "at": [1.2, 3.3], "yaw": 0, "solid": false}, {"m": "SandalBundle", "at": [5.5, 3.2], "yaw": 30, "solid": false}, {"m": "SandalBundle", "at": [5.6, 3.6, 0.1], "yaw": 60, "solid": false},
+  {"m": "Lamp", "at": [3.9, 3.5, 0.27], "yaw": 0, "solid": false}, {"m": "TreeZelkova", "at": [6.4, 6.6], "yaw": 160, "s": 1.25, "post": 0.65}, {"m": "StoneBlock_B", "at": [0.0, 5.0, -0.14], "yaw": 40, "s": 0.8, "post": 0.4}, {"m": "StoneBlock_A", "at": [-2.4, 4.8, -0.14], "yaw": 14, "s": 0.7, "post": 0.45}, {"m": "JizoStatue", "at": [8.8, -4.6], "face": 130, "post": 0.35}, {"m": "RockRiver_C", "at": [-5.8, -4.8, -0.3], "yaw": 20}, {"m": "Lantern", "at": [9.4, 1.8], "yaw": 0, "post": 0.35}
+ ],
+ "rows": [{"m": "FenceBamboo", "pts": [[-6, -7.0], [6, -8.0]], "step": 1.9, "s": 0.75}],
+ "sets": [{"set": "fort", "at": [124, -58], "yaw": -25}],
+ "plants": [
+  {"use": "tufts", "on": 0, "area": [[-24, -20], [24, -20], [24, 20], [-24, 20]]}, {"use": "litter", "on": 2, "area": [[-2, 1], [14, 1], [14, 12], [-2, 12]], "every": 0.9}, {"use": "susuki", "path": [[-20, -5], [-8, -8.6], [8, -9.6], [22, -9.6]], "width": 3, "clump": 0.3}, {"use": "susuki", "path": [[-20, 5], [-8, 8], [8, 10], [22, 9.6]], "width": 3, "clump": 0.4}, {"use": "ferns", "path": [[-20, 7], [0, 10], [20, 10]], "width": 5}, {"use": "bushes", "path": [[-22, 9], [0, 13], [22, 13]], "width": 5}, {"use": "bushes", "path": [[-22, -10], [0, -13], [22, -14]], "width": 4}, {"use": "scrub"}, {"use": "cedars", "ring": [19, 185], "every": 5.2, "open": [[-24, 18]], "clear": true}
+ ],
+ "lamps": [{"at": [3.9, 3.5, 0.72], "lumens": 1500, "reach": 8, "source": 0.12}, {"at": [9.4, 1.8, 1.05], "lumens": 420, "reach": 5, "source": 0.10, "shadow": false}],
+ "markers": {"start": [-15.0, 0, -4], "enemies": [], "doors": [[14.8, -5.4, 180], [15.2, -0.2, 180], [14.8, 5.2, 180]], "npcs": [{"id": "行商", "at": [3.4, 4.1, -92], "r": 2.0}], "reward": [0.6, 0.6, 60], "listen": [3, 3, 10]},
+ "shots": {"game": [-10.4, -0.2, 6], "fight": [0.4, -0.6, 52], "wide": {"eye": [-7.4, -5.2, 4.2], "look": [3.6, 2.8, 1.0], "fov": 74}}
+}

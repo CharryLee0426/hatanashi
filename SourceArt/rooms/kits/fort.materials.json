@@ -1,0 +1,4 @@
+{
+ "MI_RoomHide": {"from": "MI_PlasterAged", "tint": [0.56, 0.42, 0.28], "roughness_scale": 0.78, "normal_strength": 0.18, "tone_variation": 0.9, "vary": 0.05},
+ "MI_RoomHideBeaten": {"from": "MI_RoomHide", "roughness_scale": 0.48, "normal_strength": 0.08}
+}

@@ -1,0 +1,31 @@
+{
+  "bosses": [
+    {
+      "id": "boss_twins", "displayName": "望", "title": "双月",
+      "counterHint": "他们两个轮着出刀。别只弹一个人，弹开了这一个，就等另一个的那一刀。",
+      "maxHealth": 1000, "maxPosture": 260, "maxStamina": 100, "moveSpeed": 3.8, "radius": 0.38, "turnDegreesPerSecond": 360,
+      "postureRegenPerSecond": 3, "staminaRegenPerSecond": 20, "parryWindow": 0, "staggerTicks": 18, "brokenTicks": 130, "staggerImmunity": 180,
+      "dodgeTicks": 26, "dodgeIFrameStart": 3, "dodgeIFrames": 13, "dodgeDistance": 3.6, "dodgeCost": 0, "guardPostureScale": 0.15, "guardStaminaPerPosture": 0, "guardMoveScale": 1.0,
+      "tuning": {"beat_even": 45, "beat_short": 30, "beat_long": 60, "rest_ticks": 90, "blow_posture": 0.25, "bolder_after": 4, "bolder_reach": 0.15, "same_man": 0.5, "fill_after": 3, "gap_from": 60, "gap_to": 100, "empty_cut": 55, "empty_harder": 24, "empty_parry": 3},
+      "members": [
+        {"id": "boss_saku", "displayName": "朔", "beside": [0, 1.6],
+          "moves": [
+            {"id": "move_saku_grasp", "role": "strike", "startup": 40, "tracking": 26, "active": 5, "recovery": 50, "range": 1.6, "arcDegrees": 40, "damage": 12, "postureDamage": 20, "hitstop": 5, "telegraph": "unparryable", "hold": 90}
+          ]},
+        {"id": "boss_nozomi", "displayName": "望", "beside": [0, -1.6], "leavesIn": 3, "leaveState": "nozomi_falls"}
+      ],
+      "phases": [
+        {"healthBelow": 1.0, "mechanic": "twin_even", "tempo": 0.8, "moves": ["move_twin_cut", "move_twin_fill"]},
+        {"healthBelow": 0.68, "mechanic": "twin_long_short", "tempo": 0.8, "moves": ["move_twin_cut", "move_twin_fill", "move_twin_cross", "move_twin_water"]},
+        {"healthBelow": 0.46, "mechanic": "twin_empty", "tempo": 1.0, "moves": ["move_twin_cut", "move_twin_cut_2", "move_saku_grasp"]}
+      ],
+      "moves": [
+        {"id": "move_twin_cut", "role": "strike", "startup": 40, "tracking": 28, "active": 4, "recovery": 50, "range": 2.1, "arcDegrees": 90, "damage": 10, "postureDamage": 18, "hitstop": 5, "telegraph": "normal", "unbroken": true, "keepsGuard": true, "guardOpen": 50, "blockScale": 1.5},
+        {"id": "move_twin_cut_2", "role": "special", "startup": 26, "tracking": 14, "active": 4, "recovery": 50, "range": 2.1, "arcDegrees": 90, "damage": 10, "postureDamage": 18, "hitstop": 5, "telegraph": "normal", "unbroken": true, "keepsGuard": true, "guardOpen": 50, "blockScale": 1.5},
+        {"id": "move_twin_cross", "role": "strike", "startup": 46, "tracking": 34, "active": 5, "recovery": 56, "range": 2.4, "arcDegrees": 70, "damage": 20, "postureDamage": 44, "hitstop": 8, "telegraph": "heavy"},
+        {"id": "move_twin_fill", "role": "special", "startup": 34, "tracking": 22, "active": 5, "recovery": 44, "range": 1.2, "arcDegrees": 60, "lunge": 5, "damage": 16, "postureDamage": 28, "hitstop": 6, "telegraph": "charge"},
+        {"id": "move_twin_water", "role": "strike", "startup": 44, "tracking": 30, "active": 6, "recovery": 46, "range": 3.2, "arcDegrees": 220, "damage": 14, "postureDamage": 30, "hitstop": 6, "telegraph": "undodgeable"}
+      ]
+    }
+  ]
+}
