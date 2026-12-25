@@ -3,6 +3,7 @@
 #include "../../Source/Hatanashi/Private/HataFxSweep.h"
 #include "Check.h"
 #include "Hata/Ai.h"
+#include <algorithm>
 #include <filesystem>
 #include <vector>
 using namespace hata;

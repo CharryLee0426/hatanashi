@@ -1,6 +1,7 @@
 // Reads fighters, the player's kits and the things that stand in the rooms.
 #include "Hata/Combat.h"
 #include <algorithm>
+#include <initializer_list>
 #include <iterator>
 #include <string_view>
 

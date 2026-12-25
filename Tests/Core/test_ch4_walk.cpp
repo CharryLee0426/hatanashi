@@ -3,6 +3,7 @@
 // says that the chapter can be walked from its first door to its last. It says nothing about how hard it is.
 // Shards: 4
 #include "FieldCh4.h"
+#include <tuple>
 using namespace ch4;
 
 namespace {

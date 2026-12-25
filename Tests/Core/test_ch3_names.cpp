@@ -4,6 +4,7 @@
 #include "Room.h"
 #include "Chapter3.h"
 #include "../../Source/HataCore/Private/AiShared.h"
+#include <initializer_list>
 using namespace room;
 
 namespace {

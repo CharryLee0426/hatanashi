@@ -1,6 +1,7 @@
 // Every enemy against every order, DESIGN.md 2.6 and 3.7: whom a volley stops, who can be held and what he does then, whose blows end in a bundle. He stands there and does
 // nothing but give the order, so what he loses says what the men take off him. The table is in ARCHITECTURE.md 14.2.
 #include "BotsOrders.h"
+#include <initializer_list>
 using namespace orders;
 
 namespace {

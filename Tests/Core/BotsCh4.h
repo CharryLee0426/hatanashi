@@ -3,6 +3,7 @@
 // idea about one enemy: the right one, or one of the wrong ones of DESIGN.md 3.3. With all of them goes the banner, used well, used badly or left at home
 // (BotsBanner.h). They prove that the rules ask for an answer; how hard it is for a person to find or to give, and how it feels, they cannot tell.
 #include "BotsBanner.h"
+#include <array>
 
 namespace ch4 {
 using ch2::Maker;

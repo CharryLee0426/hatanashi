@@ -3,8 +3,10 @@
 #include "Chapter5.h"
 #include <algorithm>
 #include <functional>
+#include <initializer_list>
 #include <map>
 #include <set>
+#include <tuple>
 using namespace shipped;
 
 namespace {

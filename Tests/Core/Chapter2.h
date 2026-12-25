@@ -6,6 +6,7 @@
 // groups and boons with each other and shows where runs end; how hard the chapter is for a person, and how it feels, it cannot tell.
 #include "BotsCh2.h"
 #include "BotsGensai.h"
+#include <array>
 #include <filesystem>
 
 namespace career {

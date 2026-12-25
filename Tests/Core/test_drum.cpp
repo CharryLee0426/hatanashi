@@ -1,6 +1,7 @@
 // The drum of chapter 4 as the rules have it, DESIGN.md 3.2 and ARCHITECTURE.md 13.2: whoever hears it rests half as long, one more may attack, and after the three strokes
 // everybody lands on the tick that is his. The brain of the drummer (package W3c) only has to say when. The people here are those of the first two chapters.
 #include "FieldCh4.h"
+#include <memory>
 using namespace ch4;
 
 namespace {

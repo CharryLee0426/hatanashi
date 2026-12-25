@@ -6,6 +6,7 @@
 // it all; section 13.2 has the banner, the men who sit and the banner of the field, all of them in Banner.cpp; section 14.2 the baton of command
 // (Orders.cpp) and those who lie there and are called by their names (Muster.cpp).
 #include "Hata/Json.h"
+#include <array>
 #include <utility>
 
 namespace hata {

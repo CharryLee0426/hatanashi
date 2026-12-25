@@ -4,6 +4,7 @@
 // Shards: 107
 #include "BotsGenkei.h"
 #include "Hash.h"
+#include <tuple>
 using namespace genkei;
 
 namespace {

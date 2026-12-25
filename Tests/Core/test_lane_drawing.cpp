@@ -3,6 +3,7 @@
 #include "../../Source/Hatanashi/Private/HataFxLane.h"
 #include "Check.h"
 #include "Hata/Ai.h"
+#include <algorithm>
 #include <string>
 #include <vector>
 using namespace hata;

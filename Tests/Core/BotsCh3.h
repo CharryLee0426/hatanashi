@@ -5,6 +5,7 @@
 // rules ask for an answer; how hard it is for a person to find or to give, and how it feels, they cannot tell.
 #include "Chapter2.h"
 #include "Chapter3.h"
+#include <array>
 
 namespace ch3 {
 using namespace room;

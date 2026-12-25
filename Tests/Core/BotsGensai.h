@@ -3,6 +3,7 @@
 // the same numbers. The programs prove that his rules work and that they can be answered; they say nothing about how the fight feels.
 #include "Bots.h"
 #include "Shipped2.h"
+#include <array>
 #include <map>
 
 namespace gensai {

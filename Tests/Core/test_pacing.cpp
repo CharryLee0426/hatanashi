@@ -7,6 +7,7 @@
 // Shards: 8
 #include "Chapter2.h"
 #include "Judge.h"
+#include <array>
 
 namespace {
 

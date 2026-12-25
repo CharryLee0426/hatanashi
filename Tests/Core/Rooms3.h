@@ -5,6 +5,7 @@
 // whoever comes later comes by the way in that the engine would choose (AHataArena::WayIn). Brains know nothing of walls and walk straight at the player;
 // whoever is held up for a third of a second goes round the corner, as in the engine. Metres; the middle of "fight" is the origin.
 #include "BoonsCh3.h"
+#include <array>
 
 namespace built {
 using namespace room;

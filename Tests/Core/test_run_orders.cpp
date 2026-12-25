@@ -2,6 +2,7 @@
 // enemies there is room for beside his men, and all of it in the save, also in the middle of an order.
 #include "BotsOrders.h"
 #include "Chapter5.h"
+#include <memory>
 using namespace shipped;
 
 namespace {
