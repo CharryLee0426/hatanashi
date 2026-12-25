@@ -223,7 +223,7 @@ void ArrowTurn() {
         for (; f.w.Now() < 40; f.w.Step(true)) for (const CombatEvent& e : f.w.Events()) { if (e.target == 0) what = e.outcome; hits += e.attacker == 0 && e.outcome == HitOutcome::Hit; }
         CHECK(what == (kind == kBall ? HitOutcome::Blocked : HitOutcome::Parried));
         const bool back = owned && kind == kArrow; const Fighter& struck = f.F(between ? b : a);
-        CHECK(hits == back && Near(struck.health, back ? 60.0f : 100.0f) && Near(struck.posture, back ? 120.0f : 0.0f));      // no bonus of his blade is on it: the spear tip would make it 54
+        CHECK(hits == static_cast<int>(back) && Near(struck.health, back ? 60.0f : 100.0f) && Near(struck.posture, back ? 120.0f : 0.0f));      // no bonus of his blade is on it: the spear tip would make it 54
         if (between) CHECK(f.F(a).health == 100.0f);
     }
     {   // a boss gets back what he has sent

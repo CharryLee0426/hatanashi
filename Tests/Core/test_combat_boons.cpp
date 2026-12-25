@@ -120,7 +120,7 @@ void ShadowStitch() {
     for (const float distance : {2.39f, 2.41f}) {                                         // the attack reaches 2 m, the image is as wide as the player
         Fight f({"boon_afterimage", "boon_shadow_stitch"}, hero); const FighterId a = f.Add({distance, 0}); f.Open();
         f.At(1, 0, kDodge); f.Struck(40, a); const bool caught = distance < 2.4f;
-        CHECK(f.F(a).posture == (caught ? 25.0f : 0.0f) && (f.F(a).phase == Phase::Stagger) == caught && f.boons.Afterimage() && f.Count("afterimage_trap") == caught);
+        CHECK(f.F(a).posture == (caught ? 25.0f : 0.0f) && (f.F(a).phase == Phase::Stagger) == caught && f.boons.Afterimage() && f.Count("afterimage_trap") == static_cast<int>(caught));
         if (!caught) continue;
         f.To(40 + 47); CHECK(f.F(a).phase == Phase::Stagger); f.To(40 + 48); CHECK(f.F(a).phase == Phase::Idle && f.F(a).health == 85.0f && f.Me().health == 100.0f);
     }

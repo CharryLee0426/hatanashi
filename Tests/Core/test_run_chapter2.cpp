@@ -142,8 +142,8 @@ void Career(std::uint64_t seed) {
                 const bool waits = !killerMet && depth >= 3 && room.kind == RoomKind::Combat && killer.rfind("enemy_", 0) == 0 && kinds.count(killer);
                 if (waits) { killerMet = true; ++tally.killersMet; expect(door.risk.empty() && plan.veteran >= 0 && group[static_cast<std::size_t>(plan.veteran)] == killer, "his killer has to wait for him"); }
                 else expect((plan.veteran >= 0) == (door.risk == "risk_veteran") && plan.veteran < static_cast<int>(group.size()), "a veteran without a reason");
-                expect(plan.extraAttackers == (door.risk == "risk_three") && (door.risk != "risk_three" || group.size() >= 3), "one more attacker");
-                expect(plan.waves.size() == (door.risk == "risk_second_wave"), "waves");
+                expect(plan.extraAttackers == static_cast<int>(door.risk == "risk_three") && (door.risk != "risk_three" || group.size() >= 3), "one more attacker");
+                expect(plan.waves.size() == static_cast<std::size_t>(door.risk == "risk_second_wave"), "waves");
                 for (const WaveDef& wave : plan.waves) {
                     ++tally.waves;
                     expect(wave.after == 90 && wave.whenLeft == static_cast<int>(group.size()) / 2 && !wave.enemies.empty() && Total(content, wave.enemies) <= 4 && wave.whenLeft + wave.enemies.size() <= 6, "second wave");

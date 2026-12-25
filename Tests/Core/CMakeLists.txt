@@ -15,9 +15,14 @@ add_library(HataCore STATIC ${CORE_SOURCES})
 target_include_directories(HataCore PUBLIC "${ROOT}/Source/HataCore/Public")
 if(MSVC)
   target_compile_options(HataCore PUBLIC /W4 /WX /utf-8 /GR-)
+  target_compile_options(HataCore INTERFACE /wd4456 /wd4457 /wd4458 /wd4459)      # in the tests a name may hide another one; the rules themselves are held to it by Unreal
 else()
   # Unreal builds modules without exceptions or RTTI, so the tests must as well.
   target_compile_options(HataCore PUBLIC -Wall -Wextra -Werror -fno-exceptions -fno-rtti)
+  if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
+    # It dislikes a second statement on the line of an if, and takes every reference that comes out of a function with a text as its parameter for one into that text.
+    target_compile_options(HataCore PUBLIC -Wno-misleading-indentation $<$<VERSION_GREATER_EQUAL:$<CXX_COMPILER_VERSION>,13>:-Wno-dangling-reference>)
+  endif()
   if(HATA_SANITIZE)
     target_compile_options(HataCore PUBLIC -fsanitize=address,undefined -fno-sanitize-recover=all)
     target_link_options(HataCore PUBLIC -fsanitize=address,undefined)

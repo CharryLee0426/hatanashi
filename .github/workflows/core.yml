@@ -16,7 +16,7 @@ jobs:
   core:
     name: ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 15
+    timeout-minutes: 120      # the machines have three or four cores, and thousands of fights are played
     strategy:
       fail-fast: false
       matrix:

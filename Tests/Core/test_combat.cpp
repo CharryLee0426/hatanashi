@@ -1,6 +1,7 @@
 // Combat rules, each checked at its boundary tick.
 #include "Check.h"
 #include "Hata/Combat.h"
+#include <limits>
 using namespace hata;
 
 namespace {
@@ -406,7 +407,7 @@ void InvalidAndDead() {
     }
     w.Submit(a, Attack("move_missing")); w.Submit(a, Attack("")); w.Submit(a, {}); w.Step(true);
     CHECK(w.Find(a)->phase == Phase::Idle && w.Events().empty());
-    const float nan = std::nanf(""), inf = 1.0f / 0.0f;
+    const float nan = std::nanf(""), inf = std::numeric_limits<float>::infinity();
     w.SetTransform(a, {nan, 0}, {0, inf}); w.SetTransform(a, {0, inf}, {0, 0}); w.Submit(a, Do(CommandKind::Move, {nan, nan})); w.Step(true);
     CHECK(w.Find(a)->position.x == 0.0f && w.Find(a)->position.y == 0.0f && w.Find(a)->facing.x == 1.0f);
     w.SetTransform(a, {0, 0}, {5, 0}); CHECK(w.Find(a)->facing.x == 1.0f);

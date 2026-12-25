@@ -209,7 +209,11 @@ private:
         }
         if (!s.falls.empty() && s.falls.back().tick == now) row_ = 0;
     }
-    const Look& LookAt(const Court& s, const Fighter& f) const { return looks_[static_cast<std::size_t>(s.ManOf(f.id))]; }
+    const Look& LookAt(const Court& s, const Fighter& f) const {
+        const int man = s.ManOf(f.id);
+        if (man < 0 || man > 1) { std::printf("  fighter %d is none of the two\n", static_cast<int>(f.id)); std::abort(); }
+        return looks_[static_cast<std::size_t>(man)];
+    }
     bool Noticed(const Court& s, const Fighter& f, Tick now) const { return now - LookAt(s, f).from >= LookAt(s, f).delay; }
     bool Believes() const { return habits_.blind && (habits_.untilCaught == 0 || caught_ < habits_.untilCaught); }
     // The blade that has come down last is the one in the middle of a string of the last phase.
